@@ -17,6 +17,8 @@
   <li><span class="sc-sw sc-moon"></span>Moon night: craters and planets, great for first-timers</li>
   <li><span class="sc-sw sc-late"></span>Dark early, Moon rises later</li>
   <li><span class="sc-sw sc-bright"></span>Bright Moon</li>
+  <li><span class="sc-dot sc-dot-v"></span>Venus after sunset</li>
+  <li><span class="sc-dot sc-dot-m"></span>Mercury after sunset</li>
   <li><span class="sc-sw sc-pick-sw"></span>Top pick</li>
   <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
 </ul>
@@ -37,11 +39,13 @@
 {{- $n := index $sky.nights $date }}
 {{- $isBooked := in $booked $date }}
 {{- $isPick := and (in $picks $date) (not $isBooked) }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ if $isBooked }} Booked.{{ end }}">
+{{- $pl := $n.planets | default slice }}
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }} Booked.{{ end }}">
 <time datetime="{{ $date }}">{{ $d }}</time>
+{{- with $pl }}<span class="sc-pl" aria-hidden="true">{{ if in . "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in . "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
 {{- if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">Top pick</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
-<span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}</span>
+<span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
 {{- if and (eq (mod (add $lead $d) 7) 0) (lt $d $days) }}</tr><tr>{{ end }}
 {{- end }}
@@ -66,6 +70,12 @@
 .sc-cal th{font-weight:600;font-size:.72rem;opacity:.7;padding:0 0 2px;text-align:center;border:0;background:none}
 .sc .sc-cal td{background:transparent;vertical-align:top;height:3.4rem;padding:2px 3px;border:0;border-radius:3px;overflow:hidden;line-height:1.15}
 .sc-cal td time{display:block;font-weight:700;font-size:.82rem}
+.sc .sc-cal td{position:relative}
+.sc-pl{position:absolute;top:3px;right:3px;display:flex;gap:2px}
+.sc-dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;flex:none}
+.sc-dot-v{background:#f5f1e3;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sc-dot-m{background:#e0873a;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sc-legend .sc-dot{width:.7rem;height:.7rem}
 .sc .sc-cal td.sc-dark,.sc-sw.sc-dark{background:var(--sc-dark)!important}
 .sc .sc-cal td.sc-moon,.sc-sw.sc-moon{background:var(--sc-moon)!important}
 .sc .sc-cal td.sc-bright,.sc-sw.sc-bright{background:var(--sc-bright)!important}

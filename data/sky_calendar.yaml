@@ -123,12 +123,16 @@ nights:
     dusk: 7:11 pm
     moon: 97
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-01-21':
     dusk: 7:12 pm
     moon: 100
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-01-22':
@@ -137,42 +141,56 @@ nights:
     - Full Moon
     moon: 99
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-01-23':
     dusk: 7:14 pm
     moon: 96
     note: Dark until 7:36 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-01-24':
     dusk: 7:14 pm
     moon: 91
     note: Dark until 8:45 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-01-25':
     dusk: 7:15 pm
     moon: 83
     note: Dark until 9:51 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-01-26':
     dusk: 7:16 pm
     moon: 74
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-01-27':
     dusk: 7:17 pm
     moon: 64
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-01-28':
     dusk: 7:18 pm
     moon: 54
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-01-29':
@@ -181,48 +199,66 @@ nights:
     - Last quarter
     moon: 44
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-01-30':
     dusk: 7:19 pm
     moon: 34
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-01-31':
     dusk: 7:20 pm
     moon: 25
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-01':
     dusk: 7:21 pm
     moon: 18
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-02':
     dusk: 7:22 pm
     moon: 11
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-03':
     dusk: 7:22 pm
+    events:
+    - Mercury at its best
     moon: 6
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-04':
     dusk: 7:23 pm
     moon: 2
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-05':
     dusk: 7:24 pm
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-02-06':
@@ -231,24 +267,32 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-02-07':
     dusk: 7:26 pm
     moon: 2
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-02-08':
     dusk: 7:26 pm
     moon: 6
     note: Moon sets 8:09 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-02-09':
     dusk: 7:27 pm
     moon: 11
     note: Moon sets 9:06 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-02-10':
@@ -257,18 +301,24 @@ nights:
     - Jupiter at its brightest
     moon: 18
     note: Moon sets 10:04 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-02-11':
     dusk: 7:29 pm
     moon: 27
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-02-12':
     dusk: 7:29 pm
     moon: 37
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-02-13':
@@ -809,24 +859,32 @@ nights:
     dusk: 8:41 pm
     moon: 10
     note: Moon sets 10:06 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-09':
     dusk: 8:42 pm
     moon: 18
     note: Moon sets 11:05 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-10':
     dusk: 8:43 pm
     moon: 27
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-11':
     dusk: 8:44 pm
     moon: 38
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-12':
@@ -835,48 +893,64 @@ nights:
     - First quarter
     moon: 50
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-13':
     dusk: 8:46 pm
     moon: 61
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-14':
     dusk: 8:47 pm
     moon: 71
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-15':
     dusk: 8:48 pm
     moon: 81
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-05-16':
     dusk: 8:49 pm
     moon: 88
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-05-17':
     dusk: 8:50 pm
     moon: 94
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-05-18':
     dusk: 8:51 pm
     moon: 98
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-05-19':
     dusk: 8:52 pm
     moon: 100
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-05-20':
@@ -885,92 +959,123 @@ nights:
     - Full Moon
     moon: 99
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-05-21':
     dusk: 8:54 pm
     moon: 97
     note: Dark until 9:02 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-05-22':
     dusk: 8:55 pm
     moon: 93
     note: Dark until 9:53 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-05-23':
     dusk: 8:56 pm
     moon: 87
     note: Dark until 10:37 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-05-24':
     dusk: 8:57 pm
     moon: 80
     note: Dark until 11:16 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-05-25':
     dusk: 8:58 pm
     moon: 72
     note: Dark until 11:49 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-05-26':
     dusk: 8:59 pm
     moon: 64
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-05-27':
     dusk: 9:00 pm
     moon: 54
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-05-28':
     dusk: 9:00 pm
     events:
     - Last quarter
+    - Mercury at its best
     moon: 44
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-05-29':
     dusk: 9:01 pm
     moon: 35
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-05-30':
     dusk: 9:02 pm
     moon: 25
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-05-31':
     dusk: 9:03 pm
     moon: 17
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-06-01':
     dusk: 9:04 pm
     moon: 9
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-06-02':
     dusk: 9:05 pm
     moon: 4
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-06-03':
     dusk: 9:05 pm
     moon: 1
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-06-04':
@@ -979,42 +1084,56 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-06-05':
     dusk: 9:07 pm
     moon: 3
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-06-06':
     dusk: 9:07 pm
     moon: 8
     note: Moon sets 9:48 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-07':
     dusk: 9:08 pm
     moon: 16
     note: Moon sets 10:35 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-08':
     dusk: 9:09 pm
     moon: 25
     note: Moon sets 11:14 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-09':
     dusk: 9:09 pm
     moon: 36
     note: Moon sets 11:48 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-10':
     dusk: 9:10 pm
     moon: 47
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-11':
@@ -1023,6 +1142,8 @@ nights:
     - First quarter
     moon: 58
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-06-12':
@@ -1551,24 +1672,32 @@ nights:
     dusk: 8:09 pm
     moon: 15
     note: Moon sets 8:23 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-04':
     dusk: 8:08 pm
     moon: 24
     note: Moon sets 8:59 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-05':
     dusk: 8:06 pm
     moon: 34
     note: Moon sets 9:40 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-06':
     dusk: 8:05 pm
     moon: 44
     note: Moon sets 10:25 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-07':
@@ -1577,48 +1706,64 @@ nights:
     - First quarter
     moon: 54
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-08':
     dusk: 8:02 pm
     moon: 63
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-09':
     dusk: 8:01 pm
     moon: 72
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-10':
     dusk: 7:59 pm
     moon: 80
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-09-11':
     dusk: 7:58 pm
     moon: 87
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-09-12':
     dusk: 7:56 pm
     moon: 93
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-09-13':
     dusk: 7:55 pm
     moon: 97
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-09-14':
     dusk: 7:53 pm
     moon: 99
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: true
   '2027-09-15':
@@ -1627,48 +1772,64 @@ nights:
     - Full Moon
     moon: 100
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-09-16':
     dusk: 7:50 pm
     moon: 99
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-09-17':
     dusk: 7:49 pm
     moon: 95
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-09-18':
     dusk: 7:47 pm
     moon: 90
     note: Moon up all evening
+    planets:
+    - Mercury
     sky: bright
     waxing: false
   '2027-09-19':
     dusk: 7:46 pm
     moon: 83
     note: Dark until 8:21 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-09-20':
     dusk: 7:45 pm
     moon: 74
     note: Dark until 9:05 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-09-21':
     dusk: 7:43 pm
     moon: 65
     note: Dark until 9:56 pm
+    planets:
+    - Mercury
     sky: late
     waxing: false
   '2027-09-22':
     dusk: 7:42 pm
     moon: 54
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-23':
@@ -1677,36 +1838,50 @@ nights:
     - Last quarter
     moon: 42
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-24':
     dusk: 7:39 pm
     moon: 31
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-25':
     dusk: 7:38 pm
+    events:
+    - Mercury at its best
     moon: 21
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-26':
     dusk: 7:36 pm
     moon: 12
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-27':
     dusk: 7:35 pm
     moon: 6
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-28':
     dusk: 7:34 pm
     moon: 2
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-29':
@@ -1715,24 +1890,32 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: false
   '2027-09-30':
     dusk: 7:31 pm
     moon: 2
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-10-01':
     dusk: 7:29 pm
     moon: 5
     note: No Moon in the evening
+    planets:
+    - Mercury
     sky: dark
     waxing: true
   '2027-10-02':
     dusk: 7:28 pm
     moon: 11
     note: Moon sets 7:33 pm
+    planets:
+    - Mercury
     sky: moon
     waxing: true
   '2027-10-03':
@@ -1943,12 +2126,16 @@ nights:
     dusk: 6:54 pm
     moon: 38
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-05':
     dusk: 6:53 pm
     moon: 48
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-06':
@@ -1957,42 +2144,56 @@ nights:
     - First quarter
     moon: 57
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-07':
     dusk: 6:52 pm
     moon: 66
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-08':
     dusk: 6:51 pm
     moon: 75
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-09':
     dusk: 6:51 pm
     moon: 83
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-11-10':
     dusk: 6:50 pm
     moon: 90
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-11-11':
     dusk: 6:50 pm
     moon: 95
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-11-12':
     dusk: 6:49 pm
     moon: 98
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-11-13':
@@ -2001,24 +2202,32 @@ nights:
     - Full Moon
     moon: 100
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-11-14':
     dusk: 6:48 pm
     moon: 99
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: false
   '2027-11-15':
     dusk: 6:48 pm
     moon: 95
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: false
   '2027-11-16':
     dusk: 6:47 pm
     moon: 89
     note: Dark until 7:45 pm
+    planets:
+    - Venus
     sky: late
     waxing: false
   '2027-11-17':
@@ -2027,18 +2236,24 @@ nights:
     - Leonid meteors
     moon: 81
     note: Dark until 8:53 pm
+    planets:
+    - Venus
     sky: late
     waxing: false
   '2027-11-18':
     dusk: 6:47 pm
     moon: 72
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-19':
     dusk: 6:46 pm
     moon: 61
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-20':
@@ -2047,42 +2262,56 @@ nights:
     - Last quarter
     moon: 50
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-21':
     dusk: 6:46 pm
     moon: 38
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-22':
     dusk: 6:46 pm
     moon: 28
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-23':
     dusk: 6:45 pm
     moon: 18
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-24':
     dusk: 6:45 pm
     moon: 11
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-25':
     dusk: 6:45 pm
     moon: 5
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-26':
     dusk: 6:45 pm
     moon: 1
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-27':
@@ -2091,48 +2320,64 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-11-28':
     dusk: 6:45 pm
     moon: 1
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: true
   '2027-11-29':
     dusk: 6:45 pm
     moon: 4
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: true
   '2027-11-30':
     dusk: 6:45 pm
     moon: 9
     note: Moon sets 7:31 pm
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-01':
     dusk: 6:45 pm
     moon: 15
     note: Moon sets 8:29 pm
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-02':
     dusk: 6:45 pm
     moon: 22
     note: Moon sets 9:27 pm
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-03':
     dusk: 6:45 pm
     moon: 30
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-04':
     dusk: 6:45 pm
     moon: 39
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-05':
@@ -2141,48 +2386,64 @@ nights:
     - First quarter
     moon: 49
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-06':
     dusk: 6:45 pm
     moon: 58
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-07':
     dusk: 6:45 pm
     moon: 68
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-08':
     dusk: 6:46 pm
     moon: 77
     note: Moon up all evening
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-09':
     dusk: 6:46 pm
     moon: 85
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-12-10':
     dusk: 6:46 pm
     moon: 91
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-12-11':
     dusk: 6:46 pm
     moon: 97
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-12-12':
     dusk: 6:47 pm
     moon: 99
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: true
   '2027-12-13':
@@ -2192,42 +2453,56 @@ nights:
     - Geminid meteors
     moon: 100
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: false
   '2027-12-14':
     dusk: 6:47 pm
     moon: 97
     note: Moon up all evening
+    planets:
+    - Venus
     sky: bright
     waxing: false
   '2027-12-15':
     dusk: 6:48 pm
     moon: 92
     note: Dark until 7:49 pm
+    planets:
+    - Venus
     sky: late
     waxing: false
   '2027-12-16':
     dusk: 6:48 pm
     moon: 85
     note: Dark until 9:01 pm
+    planets:
+    - Venus
     sky: late
     waxing: false
   '2027-12-17':
     dusk: 6:48 pm
     moon: 75
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-18':
     dusk: 6:49 pm
     moon: 65
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-19':
     dusk: 6:49 pm
     moon: 54
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-20':
@@ -2236,42 +2511,56 @@ nights:
     - Last quarter
     moon: 42
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-21':
     dusk: 6:50 pm
     moon: 32
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-22':
     dusk: 6:51 pm
     moon: 22
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-23':
     dusk: 6:51 pm
     moon: 14
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-24':
     dusk: 6:52 pm
     moon: 8
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-25':
     dusk: 6:52 pm
     moon: 3
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-26':
     dusk: 6:53 pm
     moon: 1
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: false
   '2027-12-27':
@@ -2280,30 +2569,40 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: true
   '2027-12-28':
     dusk: 6:54 pm
     moon: 1
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: true
   '2027-12-29':
     dusk: 6:55 pm
     moon: 5
     note: No Moon in the evening
+    planets:
+    - Venus
     sky: dark
     waxing: true
   '2027-12-30':
     dusk: 6:55 pm
     moon: 9
     note: Moon sets 8:14 pm
+    planets:
+    - Venus
     sky: moon
     waxing: true
   '2027-12-31':
     dusk: 6:56 pm
     moon: 16
     note: Moon sets 9:09 pm
+    planets:
+    - Venus
     sky: moon
     waxing: true
 place: Tucson, Arizona

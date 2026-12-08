@@ -38,8 +38,8 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 
 ## How to pick a night
 
-- **Dark-sky nights** (blue) are best for the Milky Way, star clusters, nebulae and galaxies, and for night vision.
-- **Moon nights** (gold) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
+- **Dark-sky nights** (violet) are best for the Milky Way, star clusters, nebulae and galaxies, and for night vision.
+- **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
 - **Venus and Mercury** (white and orange dots) are up low in the west for a short while after sunset, so they're seen at the very start of the night.
 - **Top picks** (red outline) are the Fridays and Saturdays I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
 - **Booked nights** are greyed out. Everything else is open, weeknights included.

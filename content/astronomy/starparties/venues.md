@@ -123,7 +123,7 @@ From 2027 my 24" telescope is available too, at a higher rate. It can come by it
 
 ## Best nights in 2027
 
-These are the Fridays and Saturdays I would pick. Weeknights are open too.
+These are the Fridays and Saturdays I would pick. Weeknights are open too. Every night of the year, with booked nights greyed out, is on the [2027 stargazing calendar](/astronomy/starparties/calendar/).
 
 | | Dark evenings, for the Milky Way, nebulae and galaxies | Moon nights, best for big, casual crowds |
 |---|---|---|

@@ -1,0 +1,29 @@
+# Nights that are already taken. They show greyed out as "Booked" on the
+# stargazing calendar (/astronomy/starparties/calendar/). Dates only, no names.
+# Add a date when a booking is confirmed; remove it if one cancels.
+dates:
+  - "2027-01-01"
+  - "2027-01-05"
+  - "2027-01-09"
+  - "2027-02-05"
+  # away Feb 7-12
+  - "2027-02-07"
+  - "2027-02-08"
+  - "2027-02-09"
+  - "2027-02-10"
+  - "2027-02-11"
+  - "2027-02-12"
+  # away Mar 5-8
+  - "2027-03-05"
+  - "2027-03-06"
+  - "2027-03-07"
+  - "2027-03-08"
+  - "2027-03-12"
+  # Texas Star Party, May 2-8
+  - "2027-05-02"
+  - "2027-05-03"
+  - "2027-05-04"
+  - "2027-05-05"
+  - "2027-05-06"
+  - "2027-05-07"
+  - "2027-05-08"

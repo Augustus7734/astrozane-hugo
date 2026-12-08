@@ -1,0 +1,85 @@
+{{- /*
+  Stargazing calendar: every night of the year, shaded by how dark the evening
+  sky is, with the recommended nights marked and booked nights greyed out.
+  Usage:  {{< sky-calendar >}}
+  Data:   data/sky_calendar.yaml   (made by tools/sky_calendar.py)
+          data/best_nights.yaml    (Top pick nights, same as the venues page table)
+          data/booked_dates.yaml   (nights already taken)
+*/ -}}
+{{- $sky := site.Data.sky_calendar -}}
+{{- $booked := site.Data.booked_dates.dates | default slice -}}
+{{- $picks := union (site.Data.best_nights.dark | default slice) (site.Data.best_nights.moon | default slice) -}}
+{{- $year := $sky.year -}}
+{{- $labels := dict "dark" "Dark sky" "moon" "Moon night" "bright" "Bright Moon" "late" "Dark early, Moon later" -}}
+<div class="sc">
+<ul class="sc-legend" aria-label="Key">
+  <li><span class="sc-sw sc-dark"></span>Dark sky: Milky Way, nebulae, galaxies</li>
+  <li><span class="sc-sw sc-moon"></span>Moon night: craters and planets, great for first-timers</li>
+  <li><span class="sc-sw sc-late"></span>Dark early, Moon rises later</li>
+  <li><span class="sc-sw sc-bright"></span>Bright Moon</li>
+  <li><span class="sc-sw sc-pick-sw"></span>Top pick</li>
+  <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
+</ul>
+<div class="sc-months">
+{{- range $m := seq 12 }}
+{{- $first := time (printf "%d-%02d-01" $year $m) }}
+{{- $days := ($first.AddDate 0 1 -1).Day }}
+{{- $lead := int $first.Weekday }}
+{{- $req := or (eq $m 6) (eq $m 7) }}
+<section class="sc-month{{ if $req }} sc-request{{ end }}" id="{{ lower ($first.Format "January-2006") }}">
+<table class="sc-cal">
+<caption>{{ $first.Format "January 2006" }}{{ if $req }} <span class="sc-cap-note">by request only</span>{{ end }}</caption>
+<thead><tr><th scope="col" abbr="Sunday">S</th><th scope="col" abbr="Monday">M</th><th scope="col" abbr="Tuesday">T</th><th scope="col" abbr="Wednesday">W</th><th scope="col" abbr="Thursday">T</th><th scope="col" abbr="Friday">F</th><th scope="col" abbr="Saturday">S</th></tr></thead>
+<tbody><tr>
+{{- if gt $lead 0 }}{{ range seq $lead }}<td class="sc-x"></td>{{ end }}{{ end }}
+{{- range $d := seq $days }}
+{{- $date := printf "%d-%02d-%02d" $year $m $d }}
+{{- $n := index $sky.nights $date }}
+{{- $isBooked := in $booked $date }}
+{{- $isPick := and (in $picks $date) (not $isBooked) }}
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ if $isBooked }} Booked.{{ end }}">
+<time datetime="{{ $date }}">{{ $d }}</time>
+{{- if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">Top pick</span>{{ end }}
+{{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
+<span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}</span>
+</td>
+{{- if and (eq (mod (add $lead $d) 7) 0) (lt $d $days) }}</tr><tr>{{ end }}
+{{- end }}
+{{- $tail := mod (sub 7 (mod (add $lead $days) 7)) 7 }}
+{{- if gt $tail 0 }}{{ range seq $tail }}<td class="sc-x"></td>{{ end }}{{ end }}
+</tr></tbody>
+</table>
+</section>
+{{- end }}
+</div>
+<p class="sc-foot">Evening sky from Tucson, worked out for the three hours after full dark. Phoenix and the rest of southern Arizona are within a few minutes of it. Weather is the one thing this calendar can't promise: cloudy nights are rescheduled at no charge.</p>
+</div>
+<style>
+.sc{--sc-dark:rgba(46,78,170,.28);--sc-moon:rgba(226,166,40,.30);--sc-bright:rgba(226,166,40,.10);--sc-line:color-mix(in srgb,currentColor 18%,transparent);margin:1.25rem 0 1.75rem}
+.sc-legend{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.45rem 1.1rem;font-size:.85rem}
+.sc-legend li{display:flex;align-items:center;gap:.4rem}
+.sc-sw{display:inline-block;width:1.05rem;height:1.05rem;border-radius:3px;border:1px solid var(--sc-line)}
+.sc-months{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.1rem 1.25rem}
+.sc-cal{width:100%;border-collapse:separate;border-spacing:2px;table-layout:fixed;margin:0;font-size:.8rem}
+.sc-cal caption{text-align:left;font-weight:700;font-size:1.05rem;padding:0 0 .35rem}
+.sc-cap-note{font-weight:400;font-size:.8rem;opacity:.75}
+.sc-cal th{font-weight:600;font-size:.72rem;opacity:.7;padding:0 0 2px;text-align:center;border:0;background:none}
+.sc .sc-cal td{background:transparent;vertical-align:top;height:3.4rem;padding:2px 3px;border:0;border-radius:3px;overflow:hidden;line-height:1.15}
+.sc-cal td time{display:block;font-weight:700;font-size:.82rem}
+.sc .sc-cal td.sc-dark,.sc-sw.sc-dark{background:var(--sc-dark)!important}
+.sc .sc-cal td.sc-moon,.sc-sw.sc-moon{background:var(--sc-moon)!important}
+.sc .sc-cal td.sc-bright,.sc-sw.sc-bright{background:var(--sc-bright)!important}
+.sc .sc-cal td.sc-late,.sc-sw.sc-late{background:linear-gradient(135deg,var(--sc-dark) 50%,var(--sc-moon) 50%)!important}
+.sc-pick{box-shadow:inset 0 0 0 2px #CF3B33}
+.sc-pick-sw{box-shadow:inset 0 0 0 2px #CF3B33}
+.sc .sc-cal td.sc-booked,.sc-booked-sw{background:repeating-linear-gradient(135deg,rgba(128,128,128,.38) 0 5px,rgba(128,128,128,.22) 5px 10px)!important}
+.sc-booked time{text-decoration:line-through;opacity:.6}
+.sc-tag{display:block;font-size:.62rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.sc-pick .sc-tag{color:#CF3B33}
+.sc-booked .sc-tag{opacity:.75}
+.sc-ev{display:block;font-size:.6rem;opacity:.85;margin-top:1px;hyphens:auto;overflow-wrap:break-word}
+.sc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sc-request .sc-cal{opacity:.6}
+.sc-foot{font-size:.85rem;opacity:.8;margin-top:1rem}
+@media (max-width:480px){.sc-cal td{height:2.6rem}.sc-ev{display:none}.sc-tag{font-size:.52rem}}
+</style>

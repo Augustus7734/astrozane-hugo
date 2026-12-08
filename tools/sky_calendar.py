@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Build data/sky_calendar.yaml: what the evening sky looks like from Tucson
+on every night of a year, for the stargazing calendar page.
+
+    pip install ephem pyyaml
+    python3 tools/sky_calendar.py 2027 > data/sky_calendar.yaml
+
+Each night is judged over the three hours after astronomical dusk (when a
+star party is actually running):
+  dark    Moon below the horizon the whole time, or a thin sliver
+  moon    Moon up at dusk, a quarter to about 85% lit: craters and planets
+  bright  Moon up at dusk and nearly full
+  late    Moon rises during the evening: dark first, then moonlight
+Times are Arizona time (MST, no daylight saving).
+"""
+import sys
+import datetime as dt
+import ephem
+import yaml
+
+YEAR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
+LAT, LON, ELEV = "32.22", "-110.97", 730  # Tucson
+UTC_OFFSET = dt.timedelta(hours=-7)       # MST all year
+
+# Fixed, well-known evening events for the year. Meteor peaks are the night
+# of best viewing (evening date); oppositions are when a planet is up all night.
+EVENTS = {
+    2027: {
+        "01-03": "Quadrantid meteors",
+        "02-10": "Jupiter at its brightest",
+        "02-19": "Mars at its brightest",
+        "04-22": "Lyrid meteors",
+        "05-05": "Eta Aquariid meteors",
+        "08-12": "Perseid meteors",
+        "10-17": "Saturn at its brightest",
+        "10-21": "Orionid meteors",
+        "11-17": "Leonid meteors",
+        "12-13": "Geminid meteors",
+    }
+}
+
+
+def local(d):
+    return (ephem.Date(d).datetime() + UTC_OFFSET)
+
+
+def hhmm(t):
+    s = t.strftime("%-I:%M %p").lower().replace(" am", " am").replace(" pm", " pm")
+    return s
+
+
+def main():
+    obs = ephem.Observer()
+    obs.lat, obs.lon, obs.elevation = LAT, LON, ELEV
+    obs.pressure = 0
+    moon, sun = ephem.Moon(), ephem.Sun()
+
+    nights = {}
+    day = dt.date(YEAR, 1, 1)
+    while day.year == YEAR:
+        noon_utc = dt.datetime(day.year, day.month, day.day, 12) - UTC_OFFSET
+        obs.date = ephem.Date(noon_utc)
+        obs.horizon = "-18"
+        dusk = obs.next_setting(sun, use_center=True)
+        obs.horizon = "0"
+
+        samples = []
+        for k in range(13):  # every 15 minutes for 3 hours
+            obs.date = ephem.Date(dusk + k * 15 * ephem.minute)
+            moon.compute(obs)
+            samples.append(float(moon.alt) > 0)
+        obs.date = dusk
+        moon.compute(obs)
+        illum = round(moon.phase)
+        waxing = ephem.next_full_moon(dusk) < ephem.next_new_moon(dusk)
+
+        up_at_dusk = samples[0]
+        if not any(samples) or illum < 6:
+            cls, note = "dark", "No Moon in the evening"
+        elif up_at_dusk and not all(samples):
+            cls, note = ("moon" if illum < 85 else "bright"), "Moon sets " + hhmm(local(obs.next_setting(moon)))
+        elif up_at_dusk:
+            cls = "moon" if illum < 85 else "bright"
+            note = "Moon up all evening"
+        else:
+            cls = "late"
+            note = "Dark until " + hhmm(local(obs.next_rising(moon)))
+        if cls == "moon" and not waxing:
+            cls = "late"  # an old Moon up at dusk is rare; treat as mixed
+        nights[day.isoformat()] = {
+            "sky": cls,
+            "moon": illum,
+            "waxing": bool(waxing),
+            "note": note,
+            "dusk": hhmm(local(dusk)),
+        }
+        day += dt.timedelta(days=1)
+
+    # Moon phases on the local date they happen
+    phases = {}
+    for name, fn in (("New Moon", ephem.next_new_moon), ("First quarter", ephem.next_first_quarter_moon),
+                     ("Full Moon", ephem.next_full_moon), ("Last quarter", ephem.next_last_quarter_moon)):
+        d = ephem.Date(f"{YEAR - 1}/12/25")
+        while True:
+            d = fn(d)
+            t = local(d)
+            if t.year > YEAR:
+                break
+            if t.year == YEAR:
+                phases.setdefault(t.date().isoformat(), []).append(name)
+            d = ephem.Date(d + 1)
+
+    events = {}
+    for k, v in phases.items():
+        events.setdefault(k, []).extend(v)
+    for md, v in EVENTS.get(YEAR, {}).items():
+        events.setdefault(f"{YEAR}-{md}", []).append(v)
+    for k, v in events.items():
+        nights[k]["events"] = v
+
+    yaml.safe_dump({"year": YEAR, "place": "Tucson, Arizona", "nights": nights},
+                   sys.stdout, sort_keys=True, allow_unicode=True, width=120)
+
+
+if __name__ == "__main__":
+    main()

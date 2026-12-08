@@ -18,7 +18,7 @@ zl_faq:
   - q: "When can you see Venus and Mercury in the evening in 2027?"
     a: "Venus is a morning planet from January into early May 2027, rising in the east before dawn, so it isn't up during an evening star party. It returns to the evening sky in early November, low in the west after sunset, and stays there through the end of the year. Mercury has three evening windows: about January 20 to February 12 (best around February 3), May 8 to June 11 (best around May 28, its best evening showing of the year) and September 3 to October 2 (best around September 25, but low). Mercury is only up for about an hour after sunset, so it's a twilight target at the start of the night. Its morning windows, before dawn, are late February through March, July, and late October to late November."
   - q: "Which nights can I book for a star party in 2027?"
-    a: "Any night not greyed out on the calendar, from January to May and from August to December. Weeknights work as well as weekends. June and July are by request only, because it isn't fully dark until after 9 pm and monsoon storms cancel a lot of nights."
+    a: "Any night that isn't greyed out or crossed out on the calendar, from January to May and from August to December. Weeknights work as well as weekends. June and July are by request only, because it isn't fully dark until after 9 pm and monsoon storms cancel a lot of nights."
   - q: "What happens if it's cloudy?"
     a: "I watch the forecast in the days before, and a cloudy night is moved to another date at no charge. It's a good idea to pick a backup date when you book, especially in August and September."
 ---
@@ -42,7 +42,7 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 - **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
 - **Venus and Mercury** (white and orange dots) are up low in the west for a short while after sunset, so they're seen at the very start of the night.
 - **Top picks** (red outline) are the Fridays and Saturdays I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
-- **Booked nights** are greyed out. Everything else is open, weeknights included.
+- **Booked nights** are greyed out, and nights I'm not available are crossed out. Everything else is open, weeknights included.
 
 ## Common questions
 

@@ -8,6 +8,7 @@
 */ -}}
 {{- $sky := site.Data.sky_calendar -}}
 {{- $booked := site.Data.booked_dates.dates | default slice -}}
+{{- $away := site.Data.booked_dates.away | default slice -}}
 {{- $picks := union (site.Data.best_nights.dark | default slice) (site.Data.best_nights.moon | default slice) -}}
 {{- $year := $sky.year -}}
 {{- $labels := dict "dark" "Dark sky" "moon" "Moon night" "bright" "Bright Moon" "late" "Dark early, Moon later" -}}
@@ -21,6 +22,7 @@
   <li><span class="sc-dot sc-dot-m"></span>Mercury after sunset</li>
   <li><span class="sc-sw sc-pick-sw"></span>Top pick</li>
   <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
+  <li><span class="sc-sw sc-away-sw"></span>Not available</li>
 </ul>
 <div class="sc-months">
 {{- range $m := seq 12 }}
@@ -37,13 +39,14 @@
 {{- range $d := seq $days }}
 {{- $date := printf "%d-%02d-%02d" $year $m $d }}
 {{- $n := index $sky.nights $date }}
-{{- $isBooked := in $booked $date }}
-{{- $isPick := and (in $picks $date) (not $isBooked) }}
+{{- $isAway := in $away $date }}
+{{- $isBooked := and (in $booked $date) (not $isAway) }}
+{{- $isPick := and (in $picks $date) (not $isBooked) (not $isAway) }}
 {{- $pl := $n.planets | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }} Booked.{{ end }}">
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }} Booked.{{ end }}{{ if $isAway }} Not available.{{ end }}">
 <time datetime="{{ $date }}">{{ $d }}</time>
 {{- with $pl }}<span class="sc-pl" aria-hidden="true">{{ if in . "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in . "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
-{{- if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">Top pick</span>{{ end }}
+{{- if $isAway }}<span class="sc-sr">Not available</span>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">Top pick</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
 <span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
@@ -84,6 +87,9 @@
 .sc-pick-sw{box-shadow:inset 0 0 0 2px #CF3B33}
 .sc .sc-cal td.sc-booked,.sc-booked-sw{background:repeating-linear-gradient(135deg,rgba(128,128,128,.38) 0 5px,rgba(128,128,128,.22) 5px 10px)!important}
 .sc-booked time{text-decoration:line-through;opacity:.6}
+.sc .sc-cal td.sc-away,.sc-away-sw{background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),linear-gradient(to top left,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),rgba(128,128,128,.14)!important}
+.sc-away time{text-decoration:line-through;opacity:.55}
+.sc-away .sc-ev,.sc-away .sc-pl{opacity:.45}
 .sc-tag{display:block;font-size:.62rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:clip}
 .sc-pick .sc-tag{color:#CF3B33}
 .sc-booked .sc-tag{opacity:.75}

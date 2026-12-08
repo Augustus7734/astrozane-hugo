@@ -127,7 +127,7 @@ These are the Fridays and Saturdays I would pick. Weeknights are open too. Every
 
 | | Dark evenings, for the Milky Way, nebulae and galaxies | Moon nights, best for big, casual crowds |
 |---|---|---|
-| January to May | January 2, 8 and 29-30, February 6 and 26-27, March 26-27, April 2-3, 9-10 and 30, May 1 and 28-29 | January 15-16, February 13, March 13, April 16-17, May 14-15 |
+| January to May | January 8 and 29-30, February 6 and 26-27, March 26-27, April 2-3, 9-10 and 30, May 1 and 28-29 | January 15-16, February 13, March 13, April 16-17, May 14-15 |
 | August to December | August 27-28, September 3-4 and 24-25, October 1-2, 22-23 and 29-30, November 19-20 and 26-27, December 17-18 | August 13-14, September 10-11, October 8-9, November 5-6, December 3-4 |
 
 February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through April. The Orion Nebula is up all winter and into early April. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.

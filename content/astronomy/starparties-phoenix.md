@@ -62,7 +62,7 @@ sidebar_hide: true
 
 A star party is a private, guided stargazing tour that comes to you. I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort anywhere in the Valley, or meet you at a dark-sky site outside it. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
 
-**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only.
+**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
 {{< book-cta title="Check your date" subject="Phoenix star party" link="/astronomy/starparties/pricing/" linktext="See all prices" >}}
 

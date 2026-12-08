@@ -99,7 +99,7 @@ Larger groups run two hours or longer.
 - Travel within the Tucson and Phoenix areas.
 - Rescheduling at no charge if it is cloudy.
 
-The final price depends on the date, the location, the size of the group and anything extra you would like. A deposit is required to hold a date.
+The final price depends on the date, the location, the size of the group and anything extra you would like. A deposit is required to hold a date. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
 {{< book-cta title="Get a firm quote" text="Send me your date, your group size and where you will be, and I will reply with a firm price." subject="Star party quote" >}}
 

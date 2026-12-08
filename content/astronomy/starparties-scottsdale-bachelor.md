@@ -57,7 +57,7 @@ Trade one night of bottle service for a sky full of stars. I bring the telescope
 {{< promoslide img="/images/starparty-milky-way.jpg" alt="Dark dust lanes threading the Milky Way, photographed by AstroZane from a dark-sky site" kicker="Dark-sky trips" title="This is what the drive is for" text="An hour outside the city, the Milky Way's dust lanes are plain to the naked eye. Tell me where you're starting and I'll pick the spot." >}}
 {{< /promo >}}
 
-**Now booking January through May 2027 and August through December 2027.** June and July are by request only.
+**Now booking January through May 2027 and August through December 2027.** June and July are by request only. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
 {{< book-cta title="Check your date" subject="Bachelor or bachelorette star party" link="/astronomy/starparties/pricing/" linktext="See all prices" >}}
 

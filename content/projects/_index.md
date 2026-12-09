@@ -8,11 +8,11 @@ description: "Zane Landers is a telescope maker in Tucson, Arizona. His hand-bui
 
 I have been building telescopes since I was a teenager. I ground my first mirror, for a 6-inch f/4.3 Newtonian, in 2017, and it won first place in the junior category at Stellafane, the long-running telescope makers' convention in Vermont, in 2018. Since then I have built Dobsonians up to 24 inches across, restored classic telescopes, and owned and tested more than 500 telescopes. My telescopes and outreach have been covered by TIME, National Geographic, The Guardian and Sky & Telescope.
 
-## In use now
+## My telescopes
 
 - **[14.7-inch f/2.9 Dobsonian](/projects/147-inch-f29/).** My main telescope and the one I bring to [star parties](/astronomy/starparties/), built around a quartz mirror by Steve Dodds of Nova Optical. It is low enough to use from a chair and tracks the sky on an equatorial platform.
-- **[24-inch f/4 Dobsonian](/projects/24-inch-f4/).** A 2009 Eric Allen telescope I am rebuilding around its original mirror, to be finished in 2027.
 - **[6-inch f/4.3 Newtonian](/projects/6inch-f4/).** My first homemade telescope, with the mirror I ground myself. It still comes along as a second telescope.
+- **[24-inch f/4 Dobsonian](/projects/24-inch-f4/), in progress.** A 2009 Eric Allen telescope I am rebuilding around its original mirror, to be finished in 2027.
 
 ## Restorations
 

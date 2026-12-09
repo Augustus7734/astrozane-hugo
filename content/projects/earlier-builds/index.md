@@ -7,7 +7,7 @@ aliases: ["/projects/24-inch/", "/projects/22inch-f28/", "/projects/other-telesc
 draft: false
 ---
 
-The telescopes I am using now are the [14.7-inch f/2.9](/projects/147-inch-f29/), the [24-inch f/4](/projects/24-inch-f4/) I am rebuilding and my first homemade telescope, the [6-inch f/4.3](/projects/6inch-f4/). These are the ones that came before them, plus a mirror that is waiting its turn.
+The telescopes I use now are the [14.7-inch f/2.9](/projects/147-inch-f29/) and my first homemade telescope, the [6-inch f/4.3](/projects/6inch-f4/), and I am rebuilding a [24-inch f/4](/projects/24-inch-f4/). These are the ones that came before them, plus a mirror that is waiting its turn.
 
 ## 24-Inch f/3.5 Dobsonian {#24-inch-f35}
 

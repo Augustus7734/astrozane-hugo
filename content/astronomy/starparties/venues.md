@@ -123,12 +123,14 @@ From 2027 my 24" telescope is available too, at a higher rate. It can come by it
 
 ## Best nights in 2027
 
-These are the Fridays and Saturdays I would pick. Weeknights are open too. Every night of the year, with booked nights greyed out, is on the [2027 stargazing calendar](/astronomy/starparties/calendar/).
+These are the weekends and Thursdays I would pick. Other weeknights are open too. Every night of the year, with booked nights greyed out, is on the [2027 stargazing calendar](/astronomy/starparties/calendar/).
 
-| | Dark evenings, for the Milky Way, nebulae and galaxies | Moon nights, best for big, casual crowds |
-|---|---|---|
-| January to May | January 8 and 29-30, February 6 and 26-27, March 26-27, April 2-3 and 9, May 28-29 | January 15, February 14, April 16-17, May 14-15 |
-| August to December | August 27-28, September 3-4 and 24-25, October 1-2, 22-23 and 29-30, November 19-20 and 26-27, December 17-18 | August 13-14, September 10-11, October 8-9, November 5-6, December 3-4 |
+| | Dark-sky weekends, for the Milky Way, nebulae and galaxies | Moon weekends, best for big, casual crowds | Top Thursdays |
+|---|---|---|---|
+| January to May | January 8 and 29, February 5 and 26, March 26, April 2 and 9, May 28 | January 15, April 16, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 11 and 25, April 1 and 8, May 13 and 27 |
+| August to December | August 27, September 3 and 24, October 1, 22 and 29, November 19 and 26, December 17 | August 13, September 10, October 8, November 5, December 3 | August 26, September 2 and 23, October 21 and 28, November 18, December 16 |
+
+Weekends are listed by their Friday.
 
 February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through April. The Orion Nebula is up all winter and into early April. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
 

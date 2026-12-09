@@ -17,14 +17,20 @@ dates:
   - "2027-04-10"
 lodge: ["2027-01-16", "2027-02-27", "2027-03-13", "2027-04-10"]
 # Star parties I am attending. Their nights (not the travel days around them) show the
-# star party's name, linked to its website, instead of a plain cross.
+# star party's name, linked to its website. Nights that are also in the away list are crossed out.
 events:
   - name: "Texas Star Party"
     url: "https://texasstarparty.org/"
     dates: ["2027-05-02", "2027-05-03", "2027-05-04", "2027-05-05", "2027-05-06", "2027-05-07", "2027-05-08", "2027-05-09"]
   - name: "Okie-Tex Star Party"
     url: "https://www.okie-tex.com/"
-    dates: ["2027-09-26", "2027-09-27", "2027-09-28", "2027-09-29", "2027-09-30"]
+    dates: ["2027-09-24", "2027-09-25", "2027-09-26", "2027-09-27", "2027-09-28", "2027-09-29", "2027-09-30",
+            "2027-10-01", "2027-10-02"]
+  # Not crossed out: labelled only (not in the away list).
+  - name: "Grand Canyon Star Party"
+    url: "https://www.nps.gov/grca/planyourvisit/grand-canyon-star-party.htm"
+    dates: ["2027-05-29", "2027-05-30", "2027-05-31", "2027-06-01", "2027-06-02", "2027-06-03", "2027-06-04",
+            "2027-06-05"]
 away:
   - "2027-01-02"
   - "2027-01-03"
@@ -52,7 +58,7 @@ away:
   - "2027-05-08"
   - "2027-05-09"
   - "2027-05-10"
-  # Okie-Tex Star Party, plus travel and rest days: Sep 22 - Oct 4
+  # Okie-Tex Star Party (Sep 24 - Oct 2), plus two travel days on each end: Sep 22 - Oct 4
   - "2027-09-22"
   - "2027-09-23"
   - "2027-09-24"

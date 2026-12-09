@@ -44,7 +44,7 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 - **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
 - **Venus and Mercury** (white and orange dots) are up low in the west for a short while after sunset, so they're seen at the very start of the night.
 - **Best weekends, top Thursdays and Valentine's Day** (red outline) are the nights I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
-- **Booked nights** are greyed out, and nights I'm not available are crossed out. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets.
+- **Booked nights** are greyed out, and nights I'm not available are crossed out. Nights I'm away at the Texas Star Party or Okie-Tex, and the Grand Canyon and Oregon star parties, link to those star parties. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets.
 
 ## Common questions
 

@@ -10,6 +10,8 @@
 {{- $sky := site.Data.sky_calendar -}}
 {{- $booked := site.Data.booked_dates.dates | default slice -}}
 {{- $away := site.Data.booked_dates.away | default slice -}}
+{{- $lodge := site.Data.booked_dates.lodge | default slice -}}
+{{- $lodgeURL := "https://mountlemmonlodge.com/mount-lemmon-event-calender/" -}}
 {{- $bn := site.Data.best_nights -}}
 {{- $weekend := slice -}}
 {{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
@@ -32,6 +34,9 @@
   <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
   <li><span class="sc-sw sc-away-sw"></span>Not available</li>
 </ul>
+<nav class="sc-jump" aria-label="Jump to a month">
+{{- range $m := seq 12 }}{{ $f := time (printf "%d-%02d-01" $year $m) }}<a href="#{{ lower ($f.Format "January-2006") }}">{{ $f.Format "Jan" }}</a>{{ end }}
+</nav>
 <div class="sc-months">
 {{- range $m := seq 12 }}
 {{- $first := time (printf "%d-%02d-01" $year $m) }}
@@ -55,11 +60,11 @@
 {{- $isPick := and $open (ne $tag "") }}
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }} Booked.{{ end }}{{ if $isAway }} Not available.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}">
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
 {{- with $pl }}<span class="sc-pl" aria-hidden="true">{{ if in . "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in . "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
-{{- if $isAway }}<span class="sc-sr">Not available</span>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
+{{- if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
 <span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
@@ -71,6 +76,12 @@
 </table>
 </section>
 {{- end }}
+</div>
+<div class="sc-detail" role="dialog" aria-live="polite" hidden>
+  <button type="button" class="sc-detail-x" aria-label="Close">×</button>
+  <p class="sc-detail-date"></p>
+  <p class="sc-detail-sky"></p>
+  <a class="sc-detail-btn" href="#">Ask about this night</a>
 </div>
 <p class="sc-foot">Evening sky from Tucson, worked out for the three hours after full dark. Phoenix and the rest of southern Arizona are within a few minutes of it. Weather is the one thing this calendar can't promise: cloudy nights are rescheduled at no charge.</p>
 </div>
@@ -108,9 +119,37 @@
 .sc-booked .sc-tag{opacity:.75}
 .sc-ev{display:block;font-size:.6rem;opacity:.85;margin-top:1px;hyphens:auto;overflow-wrap:break-word}
 .sc-a{position:absolute;inset:0;z-index:1;border-radius:3px}
+a.sc-lodge{position:relative;z-index:2;color:inherit;text-decoration:underline;white-space:normal}
+.sc-jump{display:flex;flex-wrap:wrap;gap:.3rem;margin:0 0 1rem;font-size:.85rem}
+.sc-jump a{padding:.2rem .55rem;border:1px solid var(--sc-line);border-radius:4px;text-decoration:none;color:inherit}
+.sc-jump a:hover,.sc-jump a:focus{border-color:#CF3B33}
+.sc-month{scroll-margin-top:1rem}
+.sc-detail{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:50;width:min(26rem,calc(100% - 2rem));padding:1rem 1.1rem;border:1px solid rgba(207,59,51,.6);border-left:4px solid #CF3B33;border-radius:8px;background:#1b1418;color:#f3eef5;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.sc-detail p{margin:0 0 .5rem}
+.sc-detail-date{font-weight:700;font-size:1.05rem;padding-right:1.5rem}
+.sc-detail-sky{font-size:.9rem;opacity:.9}
+.sc-detail a.sc-detail-btn{display:inline-block;margin-top:.25rem;padding:.55rem 1rem;border-radius:4px;background:#CF3B33;color:#fff;font-weight:700;text-decoration:none}
+.sc-detail-x{position:absolute;top:.4rem;right:.5rem;border:0;background:none;color:inherit;font-size:1.4rem;line-height:1;cursor:pointer;opacity:.8}
 .sc-a:hover,.sc-a:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
 .sc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sc-request .sc-cal{opacity:.6}
 .sc-foot{font-size:.85rem;opacity:.8;margin-top:1rem}
 @media (max-width:480px){.sc-cal td{height:2.6rem}.sc-ev{display:none}.sc-tag{font-size:.52rem}}
 </style>
+<script>
+(function(){
+  var cal=document.querySelector('.sc'); if(!cal||cal.dataset.ready)return; cal.dataset.ready='1';
+  var box=cal.querySelector('.sc-detail'), d=box.querySelector('.sc-detail-date'), k=box.querySelector('.sc-detail-sky'), btn=box.querySelector('.sc-detail-btn');
+  cal.addEventListener('click',function(e){
+    var a=e.target.closest('.sc-a'); if(!a)return;
+    e.preventDefault();
+    var td=a.closest('td');
+    d.textContent=a.getAttribute('aria-label').replace(/^Ask about /,'');
+    k.textContent=td.getAttribute('title');
+    btn.href=a.getAttribute('href');
+    box.hidden=false; btn.focus({preventScroll:true});
+  });
+  box.querySelector('.sc-detail-x').addEventListener('click',function(){box.hidden=true;});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')box.hidden=true;});
+})();
+</script>

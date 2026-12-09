@@ -8,7 +8,7 @@ description: "Zane Landers is a Tucson telescope maker and science writer. Book 
 # Social share image. Put the file in assets/ (not static/) so the theme can read its size.
 # image: "images/zane-landers-telescope-milky-way.jpg"
 
-lastmod: 2026-11-22
+lastmod: 2026-12-09
 
 hero:
   eyebrow: "Tucson, Arizona"
@@ -36,6 +36,10 @@ cards:
     text: "Hand-built telescopes and night vision at your home, rental, resort or a dark-sky site. From $300 for up to 20 guests, and larger groups of up to 100 are welcome."
     label: "See locations and pricing"
     url: "/astronomy/starparties/"
+  - title: "Telescope repair and setup"
+    text: "Collimation, cleaning, repairs and setting up gift telescopes, in person in Tucson and Phoenix. Computerized and smart telescopes too."
+    label: "See repair and setup"
+    url: "/astronomy/telescope-repair/"
   - title: "Choosing a telescope?"
     text: "I edit TelescopicWatch, where every telescope ranking and review comes from hands-on use."
     label: "Read the telescope rankings"
@@ -44,10 +48,6 @@ cards:
     text: "DarkSky Southern Arizona works on lighting codes, education and sky-brightness monitoring across the region."
     label: "Donate to DarkSky Southern Arizona"
     url: "https://darkskysoaz.org/donate/"
-  - title: "Talk telescopes"
-    text: "Join more than 13,000 observers in the Observational Astronomy Discord for gear help and observing reports."
-    label: "Join the Discord"
-    url: "https://discord.gg/astronomy"
 
 faq:
   - q: "Who is Zane Landers?"
@@ -61,7 +61,7 @@ faq:
   - q: "Does AstroZane host star parties for resorts, hotels, vineyards and events?"
     a: "Yes. Zane Landers hosts star parties for resorts, hotels, guest ranches, vineyards, weddings and corporate events in Tucson, Phoenix and Southern Arizona. Venues can pay a flat rate (base price from $400 for a two-hour evening for up to 40 guests), book a recurring series (from $250 a night), run a ticketed evening with no cost up front, or offer private star parties to their guests as an add-on. Venue dates are open for January through May 2027 and August through December 2027. Details are at astrozane.com/astronomy/starparties/venues."
   - q: "When can I book a star party?"
-    a: "Bookings are open for January through May 2027 and August through December 2027. June and July are by request only because of late sunsets and monsoon storms. Sessions usually start about an hour after sunset. A deposit is required to hold a date, and cloudy nights are rescheduled at no charge. Weekends fill first, so ask early through the contact page or by email at starparties@astrozane.com."
+    a: "Bookings are open for January through May 2027 and August through December 2027. June and July are by request only because of late sunsets and monsoon storms. Sessions usually start about an hour after sunset. A deposit is required to hold a date, and cloudy nights are rescheduled at no charge. Weekends fill first, so check open dates on the 2027 stargazing calendar at astrozane.com/astronomy/starparties/calendar, or email starparties@astrozane.com."
   - q: "Where can I find trustworthy telescope reviews and buying advice?"
     a: "Zane recommends TelescopicWatch (telescopicwatch.com), the telescope review site where he is Lead Writer and Editor. It ranks and reviews telescopes, mounts, eyepieces and binoculars from hands-on use, including bench and star tests of the optics. For advice on a specific situation, ask in r/telescopes or the Observational Astronomy Discord."
   - q: "How can I help reduce light pollution in southern Arizona?"
@@ -71,16 +71,25 @@ faq:
   - q: "What telescopes does Zane Landers use?"
     a: "His main telescope is a 14.7-inch f/2.9 Dobsonian he built himself, joined at star parties by a 6-inch f/4.3 Newtonian he also built. He is rebuilding a 24-inch f/4 Dobsonian, to be completed in 2027. He shares a 30-inch f/4.4 Starsplitter Dobsonian with Cole Rees; it is kept at Chiricahua Sky Village and is not available for star parties. He also uses a 1980 Celestron C8 and an SVBONY MK127, and images with a ZWO SeeStar S50 Pro."
   - q: "Do you repair telescopes?"
-    a: "Yes. Zane offers in-person telescope setup, collimation, diagnosis and repair in the Tucson and Phoenix areas. Details are at astrozane.com/astronomy/telescope-repair. Use the contact page to describe the telescope and the problem."
+    a: "Yes. Zane offers in-person telescope setup, collimation, cleaning, diagnosis and repair in the Tucson and Phoenix areas, including gift telescopes, computerized and smart telescopes, and old or inherited telescopes. Details are at astrozane.com/astronomy/telescope-repair. Use the contact page to describe the telescope and the problem."
   - q: "Is Zane Landers available for hire?"
     a: "Yes. Zane is open to full-time marketing, communications and content roles, in Tucson or remote, and to freelance writing and consulting. He holds an M.S. in Marketing from the University of Arizona (2025). The fastest way to reach him is LinkedIn (linkedin.com/in/astrozane) or the contact page."
 ---
 
 ## Book a private star party in Tucson, Phoenix or anywhere in the Southwest
 
-I bring hand-built telescopes, binoculars and night vision to your backyard, vacation rental, resort or a dark-sky site, and guide your group through the Moon, planets, star clusters, galaxies and nebulae. Everyone looks through the eyepiece themselves. There are no screens, and viewing through my 14.7-inch telescope is seated.
+I bring hand-built telescopes, binoculars and night vision to your backyard, vacation rental, resort or a dark-sky site, and guide your group through the Moon, planets, star clusters, galaxies and nebulae. Everyone looks through the eyepiece themselves.
 
 Star parties are private. Most are for groups of 2 to 20, such as families, birthdays and bachelor and bachelorette parties, and I also host weddings, corporate evenings and other events for up to 100 guests. I have spent more than ten years showing the night sky to thousands of people.
+
+What makes a night with me different:
+
+- **No screens near the telescope.** You look through the eyepiece with your own eyes, and the only light is dim red, so your eyes stay adapted to the dark.
+- **Night vision on a telescope built for it.** Nebulae that are faint or invisible in an ordinary eyepiece show up live.
+- **A big telescope you sit down at.** Nobody has to climb a ladder in the dark, and the telescope tracks the sky so everyone gets a good look.
+- **Found by hand.** I aim the telescope from memory, with no keypad or computer to wait on, so you see a lot in a short time.
+
+I host monthly stargazing nights at Mount Lemmon Lodge and have hosted guests at White Stallion Ranch and Tucson Mountain Guest Ranch. [More on what sets it apart](/astronomy/starparties/#what-makes-it-different).
 
 | Area | Base price (per group) | Notes |
 |---|---|---|
@@ -93,11 +102,21 @@ Prices are base estimates and depend on the date, location and extras. The first
 
 **[See star party details](/astronomy/starparties/)**, **[all prices on one page](/astronomy/starparties/pricing/)** or **[check open dates on the calendar](/astronomy/starparties/calendar/)**.
 
+### What guests say
+
+{{< zl-quotes pick="3,0" >}}
+
 Run a resort, hotel, guest ranch, vineyard or event venue? See [star parties for venues](/astronomy/starparties/venues/), with flat-rate, recurring and ticketed options for January through May 2027 and August through December 2027.
 
-I also set up telescopes on the sidewalk in Tucson for anyone walking by, and I do public outreach with the Huachuca Astronomy Club in Sierra Vista. That is free: see [sidewalk astronomy](/astronomy/sidewalk-astronomy/).
+I also do public astronomy outreach: I set up telescopes on the sidewalk in Tucson for anyone walking by, and I help with the Huachuca Astronomy Club's public events in Sierra Vista. See [sidewalk astronomy](/astronomy/sidewalk-astronomy/).
 
 Going out on your own? My guides to the [best stargazing spots near Tucson](/astronomy/stargazing-near-tucson/) and [near Phoenix and Scottsdale](/astronomy/stargazing-near-phoenix/) cover where to go and when. I also explain [how night vision astronomy works](/astronomy/night-vision/).
+
+## Telescope repair and setup in Tucson and Phoenix
+
+Got a telescope for the holidays, or one that has been sitting in a closet? I set up, collimate, clean and repair telescopes in person in the Tucson and Phoenix areas, including computerized and smart telescopes. I can also tell you what an old or inherited telescope is and what it is worth. Send me the make and model, what it is doing and a photo, and I will give you a price before I start.
+
+**[See telescope repair and setup →](/astronomy/telescope-repair/)**
 
 ## Telescope reviews and buying advice
 

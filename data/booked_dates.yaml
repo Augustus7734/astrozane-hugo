@@ -3,6 +3,7 @@
 #   dates: confirmed bookings, shown greyed out as "Booked"
 #   away:  nights I'm unavailable (trips, star parties), shown crossed out
 # Add a date when a booking is confirmed; remove it if one cancels.
+#   lodge: booked nights that are Mount Lemmon Lodge stargazing nights; they link to the Lodge's events calendar
 dates:
   - "2027-01-01"
   - "2027-01-05"
@@ -13,6 +14,7 @@ dates:
   - "2027-03-12"
   - "2027-03-13"
   - "2027-04-10"
+lodge: ["2027-01-16", "2027-03-13", "2027-04-10"]
 away:
   - "2027-01-02"
   - "2027-01-03"

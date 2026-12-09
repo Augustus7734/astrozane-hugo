@@ -1,9 +1,12 @@
 {{/*
   Guest quotes from data/starparty_quotes.yaml.
-  Usage:  {{< zl-quotes >}}
+  Usage:  {{< zl-quotes >}}            all quotes
+          {{< zl-quotes pick="3,0" >}}   only these, by position in the file (first is 0), in this order
   Hidden site-wide when params.show_testimonials is false (hugo.toml).
 */}}
-{{ if site.Params.show_testimonials }}{{ with site.Data.starparty_quotes }}
+{{ $all := site.Data.starparty_quotes }}{{ $list := $all }}
+{{ with .Get "pick" }}{{ $list = slice }}{{ range split . "," }}{{ with index $all (int (trim . " ")) }}{{ $list = $list | append . }}{{ end }}{{ end }}{{ end }}
+{{ if site.Params.show_testimonials }}{{ with $list }}
 <div class="zl-quotes">
 {{ range . }}<figure class="zl-quote"><blockquote>{{ .quote }}</blockquote><figcaption><strong>{{ .who }}</strong>{{ with .context }} · {{ . }}{{ end }}</figcaption></figure>
 {{ end }}</div>

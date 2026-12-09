@@ -1,0 +1,7 @@
+{{- /* /projects/ (overrides the theme's paginated list): shows the section's own text (content/projects/_index.md) instead of a dated list. */ -}}
+{{ define "main" -}}
+<div class="post">
+  <div class="info"><h1 class="post-title"><a href="{{ .Permalink }}">{{ .Params.heading | default .Title }}</a></h1></div>
+  {{ .Content }}
+</div>
+{{- end }}

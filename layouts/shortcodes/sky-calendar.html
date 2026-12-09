@@ -12,6 +12,8 @@
 {{- $away := site.Data.booked_dates.away | default slice -}}
 {{- $lodge := site.Data.booked_dates.lodge | default slice -}}
 {{- $lodgeURL := "https://mountlemmonlodge.com/mount-lemmon-event-calender/" -}}
+{{- $events := dict -}}
+{{- range site.Data.booked_dates.events | default slice }}{{ $ev := . }}{{ range .dates }}{{ $events = merge $events (dict . $ev) }}{{ end }}{{ end -}}
 {{- $bn := site.Data.best_nights -}}
 {{- $weekend := slice -}}
 {{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
@@ -60,11 +62,13 @@
 {{- $isPick := and $open (ne $tag "") }}
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}">
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
 {{- with $pl }}<span class="sc-pl" aria-hidden="true">{{ if in . "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in . "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
-{{- if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
+{{- $sp := index $events $date }}
+{{- if and $isAway $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>
+{{- else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
 <span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
@@ -119,7 +123,8 @@
 .sc-booked .sc-tag{opacity:.75}
 .sc-ev{display:block;font-size:.6rem;opacity:.85;margin-top:1px;hyphens:auto;overflow-wrap:break-word}
 .sc-a{position:absolute;inset:0;z-index:1;border-radius:3px}
-a.sc-lodge{position:relative;z-index:2;color:inherit;text-decoration:underline;white-space:normal}
+a.sc-lodge,a.sc-evlink{position:relative;z-index:2;color:inherit;text-decoration:underline;white-space:normal}
+.sc-away a.sc-evlink{opacity:.9;font-weight:700}
 .sc-jump{display:flex;flex-wrap:wrap;gap:.3rem;margin:0 0 1rem;font-size:.85rem}
 .sc-jump a{padding:.2rem .55rem;border:1px solid var(--sc-line);border-radius:4px;text-decoration:none;color:inherit}
 .sc-jump a:hover,.sc-jump a:focus{border-color:#CF3B33}

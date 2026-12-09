@@ -22,11 +22,13 @@
 
 ## Telescopes and astrophotography
 
+- [Telescopes I have built](https://astrozane.com/projects/): overview of Zane Landers' telescope making.
 - [Current telescopes](https://astrozane.com/astronomy/telescopes/)
 - [14.7-inch f/2.9 Dobsonian](https://astrozane.com/projects/147-inch-f29/): hand-built main telescope with a quartz mirror by Steve Dodds of Nova Optical.
 - [24-inch f/4 Dobsonian](https://astrozane.com/projects/24-inch-f4/): a 2009 Eric Allen telescope being rebuilt, to be completed in 2027.
 - 30-inch f/4.4 Starsplitter Dobsonian: built for Gary Myers, with a prototype ServoCAT; shared with Cole Rees and kept at Chiricahua Sky Village. Not available for star parties.
 - Also in use: a 1980 Celestron C8, an SVBONY MK127 and a ZWO SeeStar S50 Pro.
+- [Earlier telescope builds](https://astrozane.com/projects/earlier-builds/): a 24-inch f/3.5 Dobsonian, a 20.5-inch, a 16-inch, a 10-inch f/3.2 Newtonian and others, plus a shelved 22-inch f/2.8 meniscus mirror.
 - [Telescope restorations](https://astrozane.com/projects/restoration-projects/): a 1931 J.W. Fecker 3.5-inch refractor, a 1972 Celestron C8 and a 1959 Criterion RV-6, with before and after photos.
 - Earlier builds: a 20.5-inch f/4.5 Dobsonian with a spray-silvered mirror, a 16-inch f/4.9 Dobsonian, a 10-inch f/3.2 Newtonian, and design work on the 3D-printed Hadley 114.
 - Smart telescopes: has owned and reviewed nearly every smart telescope on the market for TelescopicWatch, including ZWO Seestar, Dwarf and Vaonis Vespera models.

@@ -116,6 +116,8 @@ Going out on your own? My guides to the [best stargazing spots near Tucson](/ast
 
 Got a telescope for the holidays, or one that has been sitting in a closet? I set up, collimate, clean and repair telescopes in person in the Tucson and Phoenix areas, including computerized and smart telescopes. I can also tell you what an old or inherited telescope is and what it is worth. Send me the make and model, what it is doing and a photo, and I will give you a price before I start.
 
+I have also restored classic telescopes, including a 1931 J.W. Fecker refractor: see my [restoration projects](/projects/restoration-projects/).
+
 **[See telescope repair and setup →](/astronomy/telescope-repair/)**
 
 ## Telescope reviews and buying advice
@@ -150,16 +152,17 @@ For hands-on help, I do [telescope repair and setup](/astronomy/telescope-repair
 
 - [14.7-inch f/2.9 Dobsonian](/projects/147-inch-f29/): My main telescope, built around a quartz mirror by Steve Dodds of Nova Optical.
 - [24-inch f/4 Dobsonian](/projects/24-inch-f4/): My newest telescope project, to be completed 2027
-- [24-inch f/3.5 Dobsonian](/projects/24-inch/): My previous big telescope. I sold it while living in a studio apartment, and it now lives in California.
+- [22-inch f/2.8 meniscus mirror](/projects/earlier-builds/#22-inch-f28): On the shelf for now. It will eventually be used alongside the 24-inch f/4.
+- [24-inch f/3.5 Dobsonian](/projects/earlier-builds/#24-inch-f35): My previous big telescope. I sold it while living in a studio apartment, and it now lives in California.
 - [6-inch f/4.3 Newtonian](/projects/6inch-f4/): My first homemade telescope, with a mirror I ground myself. It won an award at Stellafane 2018 for optical quality.
-- [20.5-inch f/4.5 Dobsonian](/projects/other-telescope-projects/#205-inch-f45-dobsonian-telescope): Built around a spray-silvered mirror.
-- 16-inch f/4.9 Dobsonian: My first large Dob.
-- [10-inch f/3.2 Newtonian](/projects/other-telescope-projects/#10-inch-f32-newtonian-telescope): The first telescope I built faster than f/4.
+- [20.5-inch f/4.5 Dobsonian](/projects/earlier-builds/#20-5-inch-f45): Built around a spray-silvered mirror.
+- [16-inch f/4.9 Dobsonian](/projects/earlier-builds/#16-inch-f49): My first large Dob.
+- [10-inch f/3.2 Newtonian](/projects/earlier-builds/#10-inch-f32): The first telescope I built faster than f/4.
 - [Hadley 114](https://www.printables.com/model/224383-astronomical-telescope-hadley-an-easy-assembly-hig): A 3D-printed 114mm Newtonian that I helped design.
 
 I also regularly use a 30" f/4.4 Starsplitter that I share with Cole Rees, an 8" f/6 Dobsonian built by John Dobson himself, a Celestron orange tube C8 built in 1980, and an SVBONY MK127 for viewing. The 30" lives at Chiricahua Sky Village and is not available for star parties. I currently image with a ZWO SeeStar S50 Pro.
 
-See [all current telescopes](/astronomy/telescopes/), [more projects](/projects/), my [astrophotography](/astronomy/astrophotography/) and my [telescope calculators](/calculators/) for field of view and limiting magnitude.
+See [all current telescopes](/astronomy/telescopes/), [everything I have built](/projects/), my [astrophotography](/astronomy/astrophotography/) and my [telescope calculators](/calculators/) for field of view and limiting magnitude.
 
 ## Hire me: marketing, communications and content
 

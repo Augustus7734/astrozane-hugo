@@ -27,7 +27,7 @@ images: ["/images/starparty-hero-wide.jpg"]
 
 **Most people have never really seen the night sky. One night at a big telescope fixes that.**
 
-A star party is a private, guided stargazing tour that comes to you. I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort, or meet you at a dark-sky site. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
+A star party is a private, guided stargazing tour that comes to you. I'm Zane Landers, a Tucson astronomer and telescope maker, and I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort, or meet you at a dark-sky site. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
 
 **Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only: it isn't fully dark until after 9 pm, and monsoon storms cancel a lot of nights. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 

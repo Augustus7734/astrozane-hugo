@@ -104,7 +104,7 @@ Prices are base estimates and depend on the date, location and extras. The first
 
 ### What guests say
 
-{{< zl-quotes pick="3,0" >}}
+{{< zl-quotes pick="3,4" >}}
 
 Run a resort, hotel, guest ranch, vineyard or event venue? See [star parties for venues](/astronomy/starparties/venues/), with flat-rate, recurring and ticketed options for January through May 2027 and August through December 2027.
 

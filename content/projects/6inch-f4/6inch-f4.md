@@ -3,6 +3,7 @@ title: "6-inch F4.3 Newtonian Telescope"
 weight: 5
 layout: "single"
 url: "/projects/6inch-f4/"
+description: "The 6-inch f/4.3 Newtonian Zane Landers ground and polished at 14, which won a junior award at Stellafane 2018, now his wide-field telescope at star parties."
 ---
 
 ![Mk V](images/6inb.JPEG)

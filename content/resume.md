@@ -2,6 +2,7 @@
 title: "Resume"
 layout: "single"
 url: "/resume/"
+description: "Resume of Zane Landers, Tucson-based digital marketing and communications specialist with an M.S. in Marketing from the University of Arizona."
 ---
 
 ## **Work History**

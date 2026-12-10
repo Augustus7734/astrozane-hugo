@@ -6,6 +6,20 @@ sidebar_hide: true
 summary: "Private stargazing tours and guided star parties in Tucson, Phoenix, and across Southern Arizona for families, bachelor and bachelorette parties, and small groups — plus star parties for resorts, vineyards, and venues, and telescope repair. Now booking January through May and August through December 2027."
 layout: "single"
 url: "/astronomy/starparties/"
+zl_service:
+  name: "Private stargazing tours and star parties in Arizona"
+  type: "Private stargazing tour and guided star party"
+  provider: "business"
+  audience: "Families, couples, bachelor and bachelorette parties, birthday parties, corporate groups, resorts and venues"
+  areas: ["Tucson", "Oro Valley", "Marana", "Vail", "Green Valley", "Sierra Vista", "Phoenix", "Scottsdale", "Tempe", "Mesa", "Fountain Hills", "Cave Creek"]
+  offers:
+    - { name: "Tucson and Southern Arizona star party", description: "Private guided star party for up to 20 guests in the Tucson area.", min_price: 300 }
+    - { name: "Phoenix and Scottsdale star party", description: "Private guided star party for up to 20 guests in the Phoenix area, two-hour minimum, travel included.", min_price: 500 }
+    - { name: "Star party for a resort, hotel or venue", description: "Flat-rate two-hour evening for up to 40 guests; recurring and ticketed options too.", min_price: 400 }
+    - { name: "Destination star party", description: "Star party at a dark-sky destination in the Southwest, quoted individually.", min_price: 600 }
+zl_breadcrumb:
+  - { name: "Zane Landers", url: "/" }
+  - { name: "Book A Star Party", url: "/astronomy/starparties/" }
 description: "Private stargazing tours and expert-guided star parties in Tucson and Phoenix for families, bachelor and bachelorette parties, and small groups, plus star parties for resorts, vineyards, and venues, and telescope repair."
 images: ["/images/starparty-hero-wide.jpg"]
 ---
@@ -108,3 +122,5 @@ Run a venue of your own? See [star parties for venues](/astronomy/starparties/ve
 Beyond star parties, I also repair telescopes and help people set theirs up, in person in the Tucson and Phoenix areas: collimation, troubleshooting, repairs, and a second opinion before you buy.
 
 **[See telescope repair and setup help →](/astronomy/telescope-repair/)**
+
+{{< zl-schema >}}

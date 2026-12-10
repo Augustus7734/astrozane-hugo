@@ -12,7 +12,10 @@
   {{ .Scratch.Set "title" (.Params.seo_title | default $.Site.Params.brand) }}
   {{ .Scratch.Set "description" (.Params.description | default .Site.Params.Description) }}
 {{ else }}
-  {{ .Scratch.Set "description" .Description }}
+  {{/* astrozane.com change: pages without a description fall back to the start of their text,
+       then to the site description, so no page goes out with an empty meta description. */}}
+  {{ $fallback := trim (.Summary | plainify | htmlUnescape | replaceRE `\s+` " ") " " | truncate 155 }}
+  {{ .Scratch.Set "description" (.Description | default $fallback | default .Site.Params.Description) }}
 {{ end }}
 
 {{/* astrozane.com change: the page's own title comes first in the <title> tag and the site name last,

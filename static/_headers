@@ -1,0 +1,7 @@
+# Cloudflare Pages headers. The site lives at astrozane.com; its *.pages.dev copies
+# (production and preview) should never show up in search or AI answers.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

@@ -123,14 +123,16 @@ From 2027 my 24" telescope is available too, at a higher rate. It can come by it
 
 ## Best nights in 2027
 
-These are the weekends and Thursdays I would pick. Other weeknights are open too. Every night of the year, with booked nights greyed out, is on the [2027 stargazing calendar](/astronomy/starparties/calendar/).
+These are the weekends and Thursdays I would pick, and other weeknights are open too. To see every night of the year, with the Moon, the planets and the nights already booked, use the calendar.
+
+**[See the 2027 stargazing calendar →](/astronomy/starparties/calendar/)**
 
 | | Dark-sky weekends, for the Milky Way, nebulae and galaxies | Moon weekends, best for big, casual crowds | Top Thursdays |
 |---|---|---|---|
 | January to May | January 8, February 5 and 26, March 26, April 2 and 9, May 28 | January 15, April 16, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 11 and 25, April 1 and 8, May 13 and 27 |
 | August to December | August 27, September 3, October 22 and 29, November 19 and 26, December 17 | August 13, September 10, October 8, November 5, December 3 | August 26, September 2, October 21 and 28, November 18, December 16 |
 
-Weekends are listed by their Friday.
+Weekends are listed by their Friday. Some of these nights may already be booked: the [calendar](/astronomy/starparties/calendar/) is always up to date.
 
 February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through April. The Orion Nebula is up all winter and into early April. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
 

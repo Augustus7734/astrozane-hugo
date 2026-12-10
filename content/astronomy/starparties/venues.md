@@ -134,7 +134,7 @@ These are the weekends and Thursdays I would pick, and other weeknights are open
 
 Weekends are listed by their Friday. Some of these nights may already be booked: the [calendar](/astronomy/starparties/calendar/) is always up to date.
 
-February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through April. The Orion Nebula is up all winter and into early April, and the Lyrid meteor shower peaks around April 22, when the sky stays dark until the Moon rises around 9 to 11 pm. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
+February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through June. The Orion Nebula is up all winter and into early April, and the Lyrid meteor shower peaks around April 22, when the sky stays dark until the Moon rises around 9 to 11 pm. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
 
 **Summer.** August and September are monsoon season, so pick a backup date when you book. June and July are by request only: it isn't fully dark until after 9 pm, and storms cancel a lot of nights.
 

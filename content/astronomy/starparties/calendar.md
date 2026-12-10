@@ -35,8 +35,20 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 - **Winter into early April:** the Orion Nebula is high in the evening sky.
 - **August and September:** the summer Milky Way is overhead after dark. It's monsoon season, so pick a backup date.
 - **October to December:** Saturn is at its best, with opposition on October 17.
+- **Planets:** colored dots mark the evenings when Mars, Jupiter or Saturn is at least 30 degrees high as it gets dark, or climbs that high before 10 pm. Jupiter and Mars are up on evenings from February through June, and Saturn from late September through December.
 - **Venus and Mercury:** Venus is a morning planet until early May and returns low in the west after sunset from early November to the end of the year. Mercury is best after sunset around February 3, May 28 (its best evening showing of 2027) and September 25. Both are marked with a dot on the nights they're up after sunset.
-- **Meteor showers:** the Lyrids peak on April 22. The Moon doesn't rise until after 9 pm that week, so the early evening is dark, and the weekend of April 23 is a good night to catch a few. The Geminids peak on December 13 under a full Moon this year, so only the brightest meteors will show. The Quadrantids on January 3 fall on a dark night, but they are best before dawn.
+- **Meteor showers:** dates are the evening to watch, from the International Meteor Organization's 2027 calendar.
+  - **Quadrantids, January 3:** a dark night with only a thin Moon, though they're best before dawn.
+  - **Lyrids, April 22:** the Moon doesn't rise until after 9 pm that week, so the early evening is dark, and the weekend of April 23 is a good night to catch a few.
+  - **Eta Aquariids, May 5:** almost no Moon, but they're a before-dawn shower.
+  - **Southern Delta Aquariids, July 30:** a dark night with a thin Moon.
+  - **Perseids, August 12:** a bright Moon is up in the evening and sets around 2 am, leaving a couple of dark hours before dawn.
+  - **Draconids, October 8:** one of the few showers that's best in the evening, though a bright Moon will wash out the faint ones.
+  - **Orionids, October 21:** the evening is dark, and the Moon doesn't rise until late in the night.
+  - **Southern Taurids, November 5, and Northern Taurids, November 12:** slow, sometimes bright meteors, under a half Moon on the 5th and a nearly full Moon on the 12th.
+  - **Leonids, November 17:** dark until the Moon rises around 9 pm.
+  - **Geminids, December 14:** under a full Moon this year, so only the brightest meteors will show.
+  - **Ursids, December 22:** a dark sky for a smaller shower just before Christmas.
 
 ## How to pick a night
 

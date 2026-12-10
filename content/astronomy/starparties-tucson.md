@@ -42,7 +42,7 @@ faq:
 sidebar_hide: true
 ---
 
-# Private Star Parties in Tucson & Southern Arizona
+## Private Star Parties in Tucson & Southern Arizona
 
 {{< promo id="starparty-promo" label="AstroZane star party photos" >}}
 {{< promoslide img="/images/starparty-silhouette-telescope-starry-sky.jpg" eager="true" alt="Silhouette of a guest seated at a telescope under a sky full of stars at an AstroZane star party in Arizona" kicker="Now booking · 2027" title="Your own night under the Tucson stars" text="Private, guided star parties for 2 to 100 guests across Tucson and Southern Arizona." >}}

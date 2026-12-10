@@ -79,7 +79,7 @@ I also host private events all over Southern Arizona. Venue dates are open for *
 
 {{< zl-img src="/images/zane-landers-at-telescope.jpg" alt="Zane Landers looking through a telescope on a Tucson sidewalk at night" caption="Me at one of my sidewalk astronomy nights in Tucson." width="420" >}}
 
-I'm Zane Landers, a Tucson astronomer and telescope maker. I built my first telescope at 12, and I've owned and reviewed hundreds since. I'm Lead Writer at [TelescopicWatch](https://telescopicwatch.com/), I write for [Live Science](https://www.livescience.com/author/zane-landers), and I'm a founding board member of [DarkSky Southern Arizona](https://darkskysoaz.org/). I host every star party personally, and I've spent most of my life showing the sky to people on sidewalks and at public events, so first-timers are my favorite audience. More about me and my press coverage is on my [press page](/about/press/).
+I'm Zane Landers, a Tucson astronomer and telescope maker. I started building telescopes at 12, ground my first mirror at 14, and have owned and reviewed hundreds since. I'm Lead Writer at [TelescopicWatch](https://telescopicwatch.com/), I write for [Live Science](https://www.livescience.com/author/zane-landers), and I'm a founding board member of [DarkSky Southern Arizona](https://darkskysoaz.org/). I host every star party personally, and I've spent most of my life showing the sky to people on sidewalks and at public events, so first-timers are my favorite audience. More about me and my press coverage is on my [press page](/about/press/).
 
 {{< book-cta title="Check your dates" text="Tell me about your property and the season you have in mind." subject="Venue star party" >}}
 

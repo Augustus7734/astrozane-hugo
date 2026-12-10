@@ -10,7 +10,7 @@ description: "Private stargazing tours and expert-guided star parties in Tucson 
 images: ["/images/starparty-hero-wide.jpg"]
 ---
 
-# Star Party Bookings
+## Star Party Bookings
 
 {{< promo id="starparty-promo" label="AstroZane star party photos" >}}
 {{< promoslide img="/images/starparty-hero.jpg" eager="true" alt="Three guests beside a hand-built Dobsonian telescope under the Milky Way at a private AstroZane star party in Arizona" kicker="Now booking · 2027" title="Your own night under the stars" text="Private, guided star parties for 2 to 100 guests across Tucson, Phoenix, and Southern Arizona." >}}

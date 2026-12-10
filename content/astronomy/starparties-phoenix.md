@@ -44,7 +44,7 @@ faq:
 sidebar_hide: true
 ---
 
-# Private Star Parties in Phoenix & Scottsdale
+## Private Star Parties in Phoenix & Scottsdale
 
 {{< promo id="starparty-promo" label="AstroZane star party photos" >}}
 {{< promoslide img="/images/starparty-timelapse-guests-poster.jpg" eager="true" alt="Timelapse of guests taking turns at the telescope under the stars at a star party at Picketpost Trailhead near Phoenix" video="/videos/starparty-timelapse-guests.mp4" pos="50% 86%" kicker="Now booking · 2027" title="Your own night under the desert stars" text="A star party at Picketpost Trailhead, an hour east of the Valley. Private, guided nights for 2 to 100 guests in Phoenix and Scottsdale." >}}

@@ -6,7 +6,6 @@ weight: 1
 draft: false
 ---
 
-# 24-Inch f/4 Dobsonian Telescope
 
 Not to be confused with my [old 24" f/3.5](/projects/earlier-builds/#24-inch-f35), which I sold and which lives in California now. I didn't make this one from scratch.
 

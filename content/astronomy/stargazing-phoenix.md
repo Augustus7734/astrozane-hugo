@@ -92,7 +92,7 @@ Remote, northwest of Phoenix, and one of the darkest places in Arizona you can r
 
 ## Getting the most out of a night
 
-- **Check the Moon first.** A bright Moon washes out the Milky Way and faint objects. For dark-sky viewing, go within about a week of new Moon.
+- **Check the Moon first.** A bright Moon washes out the Milky Way and faint objects. For dark-sky viewing, go within about a week of new Moon. My [2027 stargazing calendar](/astronomy/starparties/calendar/) marks every night by how dark the evening sky is.
 - **Give your eyes time.** It takes 20 to 30 minutes to adapt to the dark, and one look at a white phone screen undoes it. Use a red light.
 - **Know the season.** The bright summer Milky Way is in the evening sky from about June through October. Winter has Orion, the Pleiades and the brightest stars of the year.
 - **Skip the worst of summer.** From late June through early September it is not fully dark until after 9 pm, it is still hot at midnight, and monsoon storms cancel a lot of nights.

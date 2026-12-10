@@ -3,6 +3,7 @@
   sky is, with the recommended nights marked and booked nights greyed out.
   Usage:  {{< sky-calendar >}}
   Data:   data/sky_calendar.yaml   (made by tools/sky_calendar.py)
+          data/sky_calendar.yaml   (also lists evening planets: Mars, Jupiter, Saturn)
           data/best_nights.yaml    (best weekends, top Thursdays and special nights, same as the venues page table)
   Every open night links to an email with that date filled in.
           data/booked_dates.yaml   (nights already taken)
@@ -30,8 +31,10 @@
   <li><span class="sc-sw sc-moon"></span>Moon night: craters and planets, great for first-timers</li>
   <li><span class="sc-sw sc-late"></span>Dark early, Moon rises later</li>
   <li><span class="sc-sw sc-bright"></span>Bright Moon</li>
+  <li><span class="sc-dot sc-dot-r"></span>Mars</li>
+  <li><span class="sc-dot sc-dot-j"></span>Jupiter</li>
+  <li><span class="sc-dot sc-dot-s"></span>Saturn</li>
   <li><span class="sc-dot sc-dot-v"></span>Venus after sunset</li>
-  <li><span class="sc-dot sc-dot-m"></span>Mercury after sunset</li>
   <li><span class="sc-sw sc-pick-sw"></span>Best weekends, top Thursdays and Valentine's Day</li>
   <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
   <li><span class="sc-sw sc-away-sw"></span>Not available</li>
@@ -62,15 +65,16 @@
 {{- $isPick := and $open (ne $tag "") }}
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
+{{- $ev := $n.evening | default slice }}
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
-{{- with $pl }}<span class="sc-pl" aria-hidden="true">{{ if in . "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in . "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
+{{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}</span>{{ end }}
 {{- $sp := index $events $date }}
 {{- if and $isAway $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>
 {{- else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
-<span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
+<span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $ev }}, {{ delimit . ", " " and " }} up in the evening{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
 {{- if and (eq (mod (add $lead $d) 7) 0) (lt $d $days) }}</tr><tr>{{ end }}
 {{- end }}
@@ -102,10 +106,12 @@
 .sc .sc-cal td{background:transparent;vertical-align:top;height:3.4rem;padding:2px 3px;border:0;border-radius:3px;overflow:hidden;line-height:1.15}
 .sc-cal td time{display:block;font-weight:700;font-size:.82rem}
 .sc .sc-cal td{position:relative}
-.sc-pl{position:absolute;top:3px;right:3px;display:flex;gap:2px}
-.sc-dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;flex:none}
+.sc-pl{position:absolute;top:4px;right:2px;display:flex;gap:1px}
+.sc-dot{display:inline-block;width:.36rem;height:.36rem;border-radius:50%;flex:none}
 .sc-dot-v{background:#f5f1e3;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
-.sc-dot-m{background:#e0873a;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sc-dot-r{background:#d1442f;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sc-dot-j{background:#d9b48c;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.sc-dot-s{background:#f0d36b;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 .sc-legend .sc-dot{width:.7rem;height:.7rem}
 .sc .sc-cal td.sc-dark,.sc-sw.sc-dark{background:var(--sc-dark)!important}
 .sc .sc-cal td.sc-moon,.sc-sw.sc-moon{background:var(--sc-moon)!important}
@@ -118,7 +124,7 @@
 .sc .sc-cal td.sc-away,.sc-away-sw{background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),linear-gradient(to top left,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),rgba(128,128,128,.14)!important}
 .sc-away time{text-decoration:line-through;opacity:.55}
 .sc-away .sc-ev,.sc-away .sc-pl{opacity:.45}
-.sc-tag{display:block;font-size:.6rem;font-weight:700;line-height:1.05;overflow-wrap:normal}
+.sc-tag{display:block;font-size:.55rem;font-weight:700;line-height:1.05;hyphens:auto;overflow-wrap:normal}
 .sc-pick .sc-tag{color:#CF3B33}
 .sc-booked .sc-tag{opacity:.75}
 .sc-ev{display:block;font-size:.6rem;opacity:.85;margin-top:1px;hyphens:auto;overflow-wrap:break-word}

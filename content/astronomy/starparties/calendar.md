@@ -14,13 +14,19 @@ zl_faq:
   - q: "When are the best nights for stargazing in Tucson in 2027?"
     a: "The darkest evenings fall in the week around each new Moon. In 2027 the new Moons are on January 7, February 6, March 8, April 6, May 6, June 4, July 3, August 2, August 31, September 29, October 29, November 27 and December 27. For first-timers, the nights a few days after each new Moon are just as good: the Moon is up early as a crescent or half Moon, and its craters and the planets are easy to see."
   - q: "When can you see Saturn, Jupiter and Mars in the same evening in 2027?"
-    a: "In February 2027. Jupiter is at opposition on February 10 and Mars on February 19, so both are at their brightest and closest, and Saturn is still low in the west after dark. Jupiter and Mars stay well placed through April. Saturn returns to the evening sky in late summer and is at opposition on October 17."
-  - q: "When can you see Venus and Mercury in the evening in 2027?"
-    a: "Venus is a morning planet from January into early May 2027, rising in the east before dawn, so it isn't up during an evening star party. It returns to the evening sky in early November, low in the west after sunset, and stays there through the end of the year. Mercury has three evening windows: about January 20 to February 12 (best around February 3), May 8 to June 11 (best around May 28, its best evening showing of the year) and September 3 to October 2 (best around September 25, but low). Mercury is only up for about an hour after sunset, so it's a twilight target at the start of the night. Its morning windows, before dawn, are late February through March, July, and late October to late November."
+    a: "In February 2027. Jupiter is at opposition on February 10 and Mars on February 19, so both are at their brightest and closest, and Saturn is still low in the west after dark. Jupiter and Mars stay well placed through June. Saturn returns to the evening sky in late summer and is at opposition on October 17."
+  - q: "When can you see Venus in the evening in 2027?"
+    a: "Venus is a morning planet from January into early May 2027, rising in the east before dawn, so it isn't up during an evening star party. It returns to the evening sky in early November, low in the west after sunset, and stays there through the end of the year."
+  - q: "Can you see Pluto through a telescope from Tucson in 2027?"
+    a: "Yes, it's possible with Zane Landers' 14.7-inch telescope on a dark night, but it's a challenge rather than a showpiece. In 2027 Pluto is around magnitude 14.5 in Capricornus, and from Tucson it never gets much more than 35 degrees above the southern horizon. It's best placed in the evening from mid-August through October. Through the eyepiece it looks like one more faint star, and you need a chart to know which dot it is. If you'd like to try for it at your star party, ask ahead and pick a dark-sky night in that window."
+  - q: "Can you see Uranus through a telescope in 2027?"
+    a: "Yes. Uranus is in Taurus, not far from the Pleiades, and is up in the evening from January into early April and again from late October through December, with its closest approach around November 30. It's bright enough to find easily, and through a telescope it shows as a tiny, pale blue-green disk instead of a point of light. It isn't on the star party calendar, but Zane Landers is happy to show it on request."
+  - q: "Can you see Neptune through a telescope in 2027?"
+    a: "Yes, though it's harder than Uranus. Neptune is in Pisces, around magnitude 7.8, too faint to see without a telescope. It's up in the evening in January and again from mid-September through December, with its closest approach around September 29. Through a telescope it's a very small blue dot, so it's one for curious guests rather than a highlight of the night. Ask ahead if you'd like to see it."
   - q: "Which nights can I book for a star party in 2027?"
     a: "Any night that isn't greyed out or crossed out on the calendar, from January to May and from August to December. Weeknights work as well as weekends. June and July are by request only, because it isn't fully dark until after 9 pm and monsoon storms cancel a lot of nights."
   - q: "What happens if it's cloudy?"
-    a: "I watch the forecast in the days before, and a cloudy night is moved to another date at no charge. It's a good idea to pick a backup date when you book, especially in August and September."
+    a: "Zane Landers watches the forecast in the days before, and a cloudy night is moved to another date at no charge. It's a good idea to pick a backup date when you book, especially in August and September."
 ---
 
 The best nights to stargaze in 2027 fall around each new Moon, when the evening sky is dark enough for the Milky Way, nebulae and galaxies. The easiest nights for first-timers come a few days later, when a crescent or half Moon and the planets are up right after sunset. This calendar shows every night of 2027 from Tucson, which nights I recommend for a star party, and which are already booked.
@@ -35,14 +41,26 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 - **Winter into early April:** the Orion Nebula is high in the evening sky.
 - **August and September:** the summer Milky Way is overhead after dark. It's monsoon season, so pick a backup date.
 - **October to December:** Saturn is at its best, with opposition on October 17.
-- **Venus and Mercury:** Venus is a morning planet until early May and returns low in the west after sunset from early November to the end of the year. Mercury is best after sunset around February 3, May 28 (its best evening showing of 2027) and September 25. Both are marked with a dot on the nights they're up after sunset.
-- **Meteor showers:** the Geminids peak on December 13 under a full Moon this year, so only the brightest meteors will show. The Quadrantids on January 3 fall on a dark night, but they are best before dawn.
+- **Planets:** colored dots mark the evenings when Mars, Jupiter or Saturn is at least 30 degrees high as it gets dark, or climbs that high before 10 pm. Jupiter and Mars are up on evenings from February through June, and Saturn from late September through December.
+- **Venus:** a morning planet until early May, it returns low in the west after sunset from early November to the end of the year. It's marked with a white dot on the nights it's up after sunset.
+- **Meteor showers:** dates are the evening to watch, from the International Meteor Organization's 2027 calendar.
+  - **Quadrantids, January 3:** a dark night with only a thin Moon, though they're best before dawn.
+  - **Lyrids, April 22:** the Moon doesn't rise until after 9 pm that week, so the early evening is dark, and the weekend of April 23 is a good night to catch a few.
+  - **Eta Aquariids, May 5:** almost no Moon, but they're a before-dawn shower.
+  - **Southern Delta Aquariids, July 30:** a dark night with a thin Moon.
+  - **Perseids, August 12:** a bright Moon is up in the evening and sets around 2 am, leaving a couple of dark hours before dawn.
+  - **Draconids, October 8:** one of the few showers that's best in the evening, though a bright Moon will wash out the faint ones.
+  - **Orionids, October 21:** the evening is dark, and the Moon doesn't rise until late in the night.
+  - **Southern Taurids, November 5, and Northern Taurids, November 12:** slow, sometimes bright meteors, under a half Moon on the 5th and a nearly full Moon on the 12th.
+  - **Leonids, November 17:** dark until the Moon rises around 9 pm.
+  - **Geminids, December 14:** under a full Moon this year, so only the brightest meteors will show.
+  - **Ursids, December 22:** a dark sky for a smaller shower just before Christmas.
 
 ## How to pick a night
 
 - **Dark-sky nights** (violet) are best for the Milky Way, star clusters, nebulae and galaxies, and for night vision.
 - **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
-- **Venus and Mercury** (white and orange dots) are up low in the west for a short while after sunset, so they're seen at the very start of the night.
+- **Planets** (colored dots): red for Mars, tan for Jupiter and gold for Saturn on the evenings they're well up. A white dot marks Venus, which is low in the west for a short while after sunset.
 - **Best weekends, top Thursdays and Valentine's Day** (red outline) are the nights I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
 - **Booked nights** are greyed out, and nights I'm not available are crossed out. Nights I'm away at the Texas Star Party or Okie-Tex, and the Grand Canyon and Oregon star parties, link to those star parties. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets.
 

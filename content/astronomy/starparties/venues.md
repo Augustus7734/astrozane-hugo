@@ -37,13 +37,13 @@ zl_faq:
   - q: "Can I hire an astronomer for a hotel, wedding or corporate event in Arizona?"
     a: "Yes. Zane Landers of AstroZane brings telescopes and night vision to resorts, hotels, guest ranches, vineyards, weddings and corporate events in Tucson, Phoenix and across Southern Arizona, and runs a guided stargazing evening for up to 100 guests. Flat-rate evenings start at $400 for two hours for up to 40 guests."
   - q: "How much does a star party cost for a venue?"
-    a: "In the Tucson area a flat-rate 2-hour evening for up to 40 guests starts at $400, and a recurring series of four or more nights starts at $250 a night. A ticketed evening costs nothing up front: ticket sales are split 50/50, with a $200 minimum to me per night. Venues around Sonoita, Elgin, Sierra Vista and Willcox add a $75 travel fee, and Phoenix and Scottsdale venues start at $500."
+    a: "In the Tucson area, a flat-rate 2-hour evening with Zane Landers for up to 40 guests starts at $400, and a recurring series of four or more nights starts at $250 a night. A ticketed evening costs nothing up front: ticket sales are split 50/50, with a $200 minimum to Zane per night. Venues around Sonoita, Elgin, Sierra Vista and Willcox add a $75 travel fee, and Phoenix and Scottsdale venues start at $500."
   - q: "What if it is cloudy?"
-    a: "We move the date at no charge. If your guests can't come back another night, I can give an indoor talk instead."
+    a: "Zane Landers moves the date at no charge. If your guests can't come back another night, he can give an indoor talk instead."
   - q: "How many guests can come?"
-    a: "A 2-hour evening works well for up to about 40 people. For 40 to 100 I bring more telescopes, so nobody spends the night in line. Tell me the number and I will plan around it."
-  - q: "Where do you host venue star parties?"
-    a: "Tucson and the rest of Southern Arizona, including Sonoita, Elgin, Sierra Vista and Willcox, plus Phoenix and Scottsdale."
+    a: "A 2-hour evening works well for up to about 40 people. For 40 to 100, Zane Landers brings more telescopes, so nobody spends the night in line. Tell him the number and he will plan around it."
+  - q: "Where does Zane Landers host venue star parties?"
+    a: "In Tucson and the rest of Southern Arizona, including Sonoita, Elgin, Sierra Vista and Willcox, plus Phoenix and Scottsdale."
   - q: "When are venue dates available?"
     a: "January through May 2027 and August through December 2027. June and July are by request only because of late sunsets and monsoon storms. Dark evenings are best for the Milky Way, nebulae and galaxies, and Moon nights are best for big, casual crowds."
   - q: "How far ahead should we book?"
@@ -129,12 +129,12 @@ These are the weekends and Thursdays I would pick, and other weeknights are open
 
 | | Dark-sky weekends, for the Milky Way, nebulae and galaxies | Moon weekends, best for big, casual crowds | Top Thursdays |
 |---|---|---|---|
-| January to May | January 8, February 5 and 26, March 5 and 26, April 2 and 9, May 28 | January 15, April 16, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 4, 11 and 25, April 1 and 8, May 13 and 27 |
+| January to May | January 8, February 5 and 26, March 5 and 26, April 2, 9 and 23, May 28 | January 15, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 4, 11 and 25, April 1, 8 and 22, May 13 and 27 |
 | August to December | August 27, September 3, October 22 and 29, November 19 and 26, December 17 | August 13, September 10, October 8, November 5, December 3 | August 26, September 2, October 21 and 28, November 18, December 16 |
 
 Weekends are listed by their Friday. Some of these nights may already be booked: the [calendar](/astronomy/starparties/calendar/) is always up to date.
 
-February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through April. The Orion Nebula is up all winter and into early April. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
+February is the only month this season with Saturn, Jupiter and Mars all up in the same evening, and Jupiter and Mars are at their closest to Earth. Both stay well placed through June. The Orion Nebula is up all winter and into early April, and the Lyrid meteor shower peaks around April 22, when the sky stays dark until the Moon rises around 9 to 11 pm. In August and September the summer Milky Way is high after dark, and Saturn is at its best from October through December.
 
 **Summer.** August and September are monsoon season, so pick a backup date when you book. June and July are by request only: it isn't fully dark until after 9 pm, and storms cancel a lot of nights.
 

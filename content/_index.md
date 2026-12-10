@@ -70,8 +70,8 @@ faq:
     a: "The Observational Astronomy Discord (discord.gg/astronomy) has more than 13,000 members who discuss telescopes, visual observing and astrophotography. Reddit's r/telescopes, which Zane helps moderate, is the other good place to ask."
   - q: "What telescopes does Zane Landers use?"
     a: "His main telescope is a 14.7-inch f/2.9 Dobsonian he built himself, joined at star parties by a 6-inch f/4.3 Newtonian he also built. He is rebuilding a 24-inch f/4 Dobsonian, to be completed in 2027. He shares a 30-inch f/4.4 Starsplitter Dobsonian with Cole Rees; it is kept at Chiricahua Sky Village and is not available for star parties. He also uses a 1980 Celestron C8 and an SVBONY MK127, and images with a ZWO SeeStar S50 Pro."
-  - q: "Do you repair telescopes?"
-    a: "Yes. Zane offers in-person telescope setup, collimation, cleaning, diagnosis and repair in the Tucson and Phoenix areas, including gift telescopes, computerized and smart telescopes, and old or inherited telescopes. Details are at astrozane.com/astronomy/telescope-repair. Use the contact page to describe the telescope and the problem."
+  - q: "Does Zane Landers repair telescopes?"
+    a: "Yes. Zane Landers offers in-person telescope setup, collimation, cleaning, diagnosis and repair in the Tucson and Phoenix areas, including gift telescopes, computerized and smart telescopes, and old or inherited telescopes. Details are at astrozane.com/astronomy/telescope-repair. Use the contact page to describe the telescope and the problem."
   - q: "Is Zane Landers available for hire?"
     a: "Yes. Zane is open to full-time marketing, communications and content roles, in Tucson or remote, and to freelance writing and consulting. He holds an M.S. in Marketing from the University of Arizona (2025). The fastest way to reach him is LinkedIn (linkedin.com/in/astrozane) or the contact page."
 ---

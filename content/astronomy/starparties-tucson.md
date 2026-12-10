@@ -24,13 +24,13 @@ faq:
       - q: "Is pricing per person?"
         a: |
           No. Pricing is for the group, covering up to 20 guests, so the cost per person drops fast: at the base rate, a two-hour night for a family of five works out to about $80 each, and for a party of ten about $40 each.
-      - q: "Can you host more than 20 guests?"
+      - q: "Can Zane Landers host more than 20 guests?"
         a: |
-          Yes, up to 100. For 20 to 40 guests, sessions run two hours or longer and start at about $500. For 40 to 100 guests I bring more telescopes, starting at about $700 for 40 to 70 guests and $999 for 70 to 100. Resorts, hotels, vineyards, and event venues have their own options on the venues page.
+          Yes, up to 100. For 20 to 40 guests, sessions run two hours or longer and start at about $500. For 40 to 100 guests Zane Landers brings more telescopes, starting at about $700 for 40 to 70 guests and $999 for 70 to 100. Resorts, hotels, vineyards, and event venues have their own options on the venues page.
       - q: "Is a deposit required?"
         a: |
           Yes. A deposit is required to hold your date.
-      - q: "Where in the Tucson area do you do star parties?"
+      - q: "Where in the Tucson area does Zane Landers host star parties?"
         a: |
           Anywhere in Tucson, Oro Valley, Marana, the Catalina Foothills, Vail, Green Valley, Sahuarita, and Sierra Vista — your backyard, a park, a resort, a business, or a wedding venue — plus dark-sky sites outside town.
       - q: "Where is the best stargazing near Tucson?"

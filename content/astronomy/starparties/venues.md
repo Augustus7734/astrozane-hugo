@@ -129,7 +129,7 @@ These are the weekends and Thursdays I would pick, and other weeknights are open
 
 | | Dark-sky weekends, for the Milky Way, nebulae and galaxies | Moon weekends, best for big, casual crowds | Top Thursdays |
 |---|---|---|---|
-| January to May | January 8, February 5 and 26, March 26, April 2 and 9, May 28 | January 15, April 16, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 11 and 25, April 1 and 8, May 13 and 27 |
+| January to May | January 8, February 5 and 26, March 5 and 26, April 2 and 9, May 28 | January 15, April 16, May 14, plus Valentine's Day (February 14) | January 7 and 28, February 4 and 25, March 4, 11 and 25, April 1 and 8, May 13 and 27 |
 | August to December | August 27, September 3, October 22 and 29, November 19 and 26, December 17 | August 13, September 10, October 8, November 5, December 3 | August 26, September 2, October 21 and 28, November 18, December 16 |
 
 Weekends are listed by their Friday. Some of these nights may already be booked: the [calendar](/astronomy/starparties/calendar/) is always up to date.

@@ -163,8 +163,6 @@ nights:
     - Saturn
     moon: 97
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-01-21':
@@ -173,8 +171,6 @@ nights:
     - Saturn
     moon: 100
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-01-22':
@@ -186,8 +182,6 @@ nights:
     - Full Moon
     moon: 99
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-01-23':
@@ -197,8 +191,6 @@ nights:
     - Saturn
     moon: 96
     note: Dark until 7:36 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-01-24':
@@ -208,8 +200,6 @@ nights:
     - Saturn
     moon: 91
     note: Dark until 8:45 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-01-25':
@@ -219,8 +209,6 @@ nights:
     - Saturn
     moon: 83
     note: Dark until 9:51 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-01-26':
@@ -230,8 +218,6 @@ nights:
     - Saturn
     moon: 74
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-01-27':
@@ -241,8 +227,6 @@ nights:
     - Saturn
     moon: 64
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-01-28':
@@ -252,8 +236,6 @@ nights:
     - Saturn
     moon: 54
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-01-29':
@@ -265,8 +247,6 @@ nights:
     - Last quarter
     moon: 44
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-01-30':
@@ -276,8 +256,6 @@ nights:
     - Saturn
     moon: 34
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-01-31':
@@ -287,8 +265,6 @@ nights:
     - Saturn
     moon: 25
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-01':
@@ -298,8 +274,6 @@ nights:
     - Saturn
     moon: 18
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-02':
@@ -309,8 +283,6 @@ nights:
     - Saturn
     moon: 11
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-03':
@@ -318,12 +290,8 @@ nights:
     evening:
     - Jupiter
     - Saturn
-    events:
-    - Mercury at its best
     moon: 6
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-04':
@@ -334,8 +302,6 @@ nights:
     - Saturn
     moon: 2
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-05':
@@ -346,8 +312,6 @@ nights:
     - Saturn
     moon: 0
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-02-06':
@@ -360,8 +324,6 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-02-07':
@@ -372,8 +334,6 @@ nights:
     - Saturn
     moon: 2
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-02-08':
@@ -384,8 +344,6 @@ nights:
     - Saturn
     moon: 6
     note: Moon sets 8:09 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-02-09':
@@ -396,8 +354,6 @@ nights:
     - Saturn
     moon: 11
     note: Moon sets 9:06 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-02-10':
@@ -410,8 +366,6 @@ nights:
     - Jupiter at its brightest
     moon: 18
     note: Moon sets 10:04 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-02-11':
@@ -422,8 +376,6 @@ nights:
     - Saturn
     moon: 27
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-02-12':
@@ -434,8 +386,6 @@ nights:
     - Saturn
     moon: 37
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-02-13':
@@ -1235,8 +1185,6 @@ nights:
     - Jupiter
     moon: 10
     note: Moon sets 10:06 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-09':
@@ -1246,8 +1194,6 @@ nights:
     - Jupiter
     moon: 18
     note: Moon sets 11:05 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-10':
@@ -1257,8 +1203,6 @@ nights:
     - Jupiter
     moon: 27
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-11':
@@ -1268,8 +1212,6 @@ nights:
     - Jupiter
     moon: 38
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-12':
@@ -1281,8 +1223,6 @@ nights:
     - First quarter
     moon: 50
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-13':
@@ -1292,8 +1232,6 @@ nights:
     - Jupiter
     moon: 61
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-14':
@@ -1303,8 +1241,6 @@ nights:
     - Jupiter
     moon: 71
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-15':
@@ -1314,8 +1250,6 @@ nights:
     - Jupiter
     moon: 81
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-05-16':
@@ -1325,8 +1259,6 @@ nights:
     - Jupiter
     moon: 88
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-05-17':
@@ -1336,8 +1268,6 @@ nights:
     - Jupiter
     moon: 94
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-05-18':
@@ -1347,8 +1277,6 @@ nights:
     - Jupiter
     moon: 98
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-05-19':
@@ -1358,8 +1286,6 @@ nights:
     - Jupiter
     moon: 100
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-05-20':
@@ -1371,8 +1297,6 @@ nights:
     - Full Moon
     moon: 99
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-05-21':
@@ -1382,8 +1306,6 @@ nights:
     - Jupiter
     moon: 97
     note: Dark until 9:02 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-05-22':
@@ -1393,8 +1315,6 @@ nights:
     - Jupiter
     moon: 93
     note: Dark until 9:53 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-05-23':
@@ -1404,8 +1324,6 @@ nights:
     - Jupiter
     moon: 87
     note: Dark until 10:37 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-05-24':
@@ -1415,8 +1333,6 @@ nights:
     - Jupiter
     moon: 80
     note: Dark until 11:16 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-05-25':
@@ -1426,8 +1342,6 @@ nights:
     - Jupiter
     moon: 72
     note: Dark until 11:49 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-05-26':
@@ -1437,8 +1351,6 @@ nights:
     - Jupiter
     moon: 64
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-05-27':
@@ -1448,8 +1360,6 @@ nights:
     - Jupiter
     moon: 54
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-05-28':
@@ -1459,11 +1369,8 @@ nights:
     - Jupiter
     events:
     - Last quarter
-    - Mercury at its best
     moon: 44
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-05-29':
@@ -1473,8 +1380,6 @@ nights:
     - Jupiter
     moon: 35
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-05-30':
@@ -1484,8 +1389,6 @@ nights:
     - Jupiter
     moon: 25
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-05-31':
@@ -1495,8 +1398,6 @@ nights:
     - Jupiter
     moon: 17
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-06-01':
@@ -1506,8 +1407,6 @@ nights:
     - Jupiter
     moon: 9
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-06-02':
@@ -1517,8 +1416,6 @@ nights:
     - Jupiter
     moon: 4
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-06-03':
@@ -1528,8 +1425,6 @@ nights:
     - Jupiter
     moon: 1
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-06-04':
@@ -1541,8 +1436,6 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-06-05':
@@ -1552,8 +1445,6 @@ nights:
     - Jupiter
     moon: 3
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-06-06':
@@ -1563,8 +1454,6 @@ nights:
     - Jupiter
     moon: 8
     note: Moon sets 9:48 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-07':
@@ -1574,8 +1463,6 @@ nights:
     - Jupiter
     moon: 16
     note: Moon sets 10:35 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-08':
@@ -1585,8 +1472,6 @@ nights:
     - Jupiter
     moon: 25
     note: Moon sets 11:14 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-09':
@@ -1596,8 +1481,6 @@ nights:
     - Jupiter
     moon: 36
     note: Moon sets 11:48 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-10':
@@ -1607,8 +1490,6 @@ nights:
     - Jupiter
     moon: 47
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-11':
@@ -1620,8 +1501,6 @@ nights:
     - First quarter
     moon: 58
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-06-12':
@@ -2220,32 +2099,24 @@ nights:
     dusk: 8:09 pm
     moon: 15
     note: Moon sets 8:23 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-04':
     dusk: 8:08 pm
     moon: 24
     note: Moon sets 8:59 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-05':
     dusk: 8:06 pm
     moon: 34
     note: Moon sets 9:40 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-06':
     dusk: 8:05 pm
     moon: 44
     note: Moon sets 10:25 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-07':
@@ -2254,64 +2125,48 @@ nights:
     - First quarter
     moon: 54
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-08':
     dusk: 8:02 pm
     moon: 63
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-09':
     dusk: 8:01 pm
     moon: 72
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-10':
     dusk: 7:59 pm
     moon: 80
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-09-11':
     dusk: 7:58 pm
     moon: 87
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-09-12':
     dusk: 7:56 pm
     moon: 93
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-09-13':
     dusk: 7:55 pm
     moon: 97
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-09-14':
     dusk: 7:53 pm
     moon: 99
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: true
   '2027-09-15':
@@ -2320,64 +2175,48 @@ nights:
     - Full Moon
     moon: 100
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-09-16':
     dusk: 7:50 pm
     moon: 99
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-09-17':
     dusk: 7:49 pm
     moon: 95
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-09-18':
     dusk: 7:47 pm
     moon: 90
     note: Moon up all evening
-    planets:
-    - Mercury
     sky: bright
     waxing: false
   '2027-09-19':
     dusk: 7:46 pm
     moon: 83
     note: Dark until 8:21 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-09-20':
     dusk: 7:45 pm
     moon: 74
     note: Dark until 9:05 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-09-21':
     dusk: 7:43 pm
     moon: 65
     note: Dark until 9:56 pm
-    planets:
-    - Mercury
     sky: late
     waxing: false
   '2027-09-22':
     dusk: 7:42 pm
     moon: 54
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-23':
@@ -2386,28 +2225,20 @@ nights:
     - Last quarter
     moon: 42
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-24':
     dusk: 7:39 pm
     moon: 31
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-25':
     dusk: 7:38 pm
     evening:
     - Saturn
-    events:
-    - Mercury at its best
     moon: 21
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-26':
@@ -2416,8 +2247,6 @@ nights:
     - Saturn
     moon: 12
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-27':
@@ -2426,8 +2255,6 @@ nights:
     - Saturn
     moon: 6
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-28':
@@ -2436,8 +2263,6 @@ nights:
     - Saturn
     moon: 2
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-29':
@@ -2448,8 +2273,6 @@ nights:
     - New Moon
     moon: 0
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: false
   '2027-09-30':
@@ -2458,8 +2281,6 @@ nights:
     - Saturn
     moon: 2
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-10-01':
@@ -2468,8 +2289,6 @@ nights:
     - Saturn
     moon: 5
     note: No Moon in the evening
-    planets:
-    - Mercury
     sky: dark
     waxing: true
   '2027-10-02':
@@ -2478,8 +2297,6 @@ nights:
     - Saturn
     moon: 11
     note: Moon sets 7:33 pm
-    planets:
-    - Mercury
     sky: moon
     waxing: true
   '2027-10-03':

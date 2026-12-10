@@ -11,9 +11,8 @@ star party is actually running):
   moon    Moon up at dusk, a quarter to about 85% lit: craters and planets
   bright  Moon up at dusk and nearly full
   late    Moon rises during the evening: dark first, then moonlight
-It also lists which of Venus and Mercury are up after sunset (at least 8 and
-5 degrees high at the end of civil twilight), and marks Mercury's best
-evening dates (greatest eastern elongation). Mars, Jupiter and Saturn count as
+It also lists when Venus is up after sunset (at least 8 degrees high at the
+end of civil twilight). Mars, Jupiter and Saturn count as
 evening planets when they are at least 30 degrees high at the start of
 astronomical twilight (Sun 12 degrees down) or climb that high before 10 pm.
 Times are Arizona time (MST, no daylight saving).
@@ -65,7 +64,7 @@ def main():
     obs.lat, obs.lon, obs.elevation = LAT, LON, ELEV
     obs.pressure = 0
     moon, sun = ephem.Moon(), ephem.Sun()
-    venus, mercury = ephem.Venus(), ephem.Mercury()
+    venus = ephem.Venus()
     outer = ((ephem.Mars(), "Mars"), (ephem.Jupiter(), "Jupiter"), (ephem.Saturn(), "Saturn"))
 
     nights = {}
@@ -85,7 +84,7 @@ def main():
         obs.horizon = "0"
         obs.date = civil
         planets = []
-        for body, name, low in ((venus, "Venus", 8), (mercury, "Mercury", 5)):
+        for body, name, low in ((venus, "Venus", 8),):
             body.compute(obs)
             if float(body.alt) * 57.2958 >= low:
                 planets.append(name)
@@ -150,18 +149,6 @@ def main():
             if t.year == YEAR:
                 phases.setdefault(t.date().isoformat(), []).append(name)
             d = ephem.Date(d + 1)
-
-    # Mercury's greatest eastern elongations: its best evening showings
-    elong = []
-    d0 = ephem.Date(f"{YEAR}/1/1")
-    for i in range(-1, 368):
-        mercury.compute(ephem.Date(d0 + i))
-        elong.append(float(mercury.elong))
-    for i in range(1, len(elong) - 1):
-        if elong[i] > 0 and elong[i] > elong[i - 1] and elong[i] >= elong[i + 1]:
-            day = (ephem.Date(d0 + i - 1).datetime()).date()
-            if day.year == YEAR:
-                phases.setdefault(day.isoformat(), []).append("Mercury at its best")
 
     events = {}
     for k, v in phases.items():

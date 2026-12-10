@@ -35,7 +35,6 @@
   <li><span class="sc-dot sc-dot-j"></span>Jupiter</li>
   <li><span class="sc-dot sc-dot-s"></span>Saturn</li>
   <li><span class="sc-dot sc-dot-v"></span>Venus after sunset</li>
-  <li><span class="sc-dot sc-dot-m"></span>Mercury after sunset</li>
   <li><span class="sc-sw sc-pick-sw"></span>Best weekends, top Thursdays and Valentine's Day</li>
   <li><span class="sc-sw sc-booked-sw"></span>Booked</li>
   <li><span class="sc-sw sc-away-sw"></span>Not available</li>
@@ -70,7 +69,7 @@
 <td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
-{{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}{{ if in $pl "Mercury" }}<i class="sc-dot sc-dot-m"></i>{{ end }}</span>{{ end }}
+{{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}</span>{{ end }}
 {{- $sp := index $events $date }}
 {{- if and $isAway $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>
 {{- else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
@@ -110,7 +109,6 @@
 .sc-pl{position:absolute;top:3px;right:3px;display:flex;gap:2px}
 .sc-dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;flex:none}
 .sc-dot-v{background:#f5f1e3;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
-.sc-dot-m{background:#a9b0b8;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 .sc-dot-r{background:#d1442f;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 .sc-dot-j{background:#d9b48c;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 .sc-dot-s{background:#f0d36b;box-shadow:0 0 0 1px rgba(0,0,0,.35)}

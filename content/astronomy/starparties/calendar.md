@@ -36,7 +36,7 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 - **August and September:** the summer Milky Way is overhead after dark. It's monsoon season, so pick a backup date.
 - **October to December:** Saturn is at its best, with opposition on October 17.
 - **Venus and Mercury:** Venus is a morning planet until early May and returns low in the west after sunset from early November to the end of the year. Mercury is best after sunset around February 3, May 28 (its best evening showing of 2027) and September 25. Both are marked with a dot on the nights they're up after sunset.
-- **Meteor showers:** the Geminids peak on December 13 under a full Moon this year, so only the brightest meteors will show. The Quadrantids on January 3 fall on a dark night, but they are best before dawn.
+- **Meteor showers:** the Lyrids peak on April 22. The Moon doesn't rise until after 9 pm that week, so the early evening is dark, and the weekend of April 23 is a good night to catch a few. The Geminids peak on December 13 under a full Moon this year, so only the brightest meteors will show. The Quadrantids on January 3 fall on a dark night, but they are best before dawn.
 
 ## How to pick a night
 

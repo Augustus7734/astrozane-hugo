@@ -16,22 +16,22 @@ zl_breadcrumb:
   - {name: "Astronomy", url: "/astronomy/"}
   - {name: "Telescope Repair and Setup Help", url: "/astronomy/telescope-repair/"}
 zl_faq:
-  - q: "Where do you repair telescopes?"
-    a: "In person, in the Tucson and Phoenix areas."
+  - q: "Where does Zane Landers repair telescopes?"
+    a: "Zane Landers repairs telescopes in person, in the Tucson and Phoenix areas."
   - q: "How much does telescope repair cost?"
-    a: "It depends on the telescope and what is wrong with it. Send me the make and model, what it is doing, and a photo if you can. I will give you a price before I start."
-  - q: "Can you collimate my telescope?"
-    a: "Yes. I collimate Newtonians, Dobsonians and Schmidt-Cassegrains, and I will show you how to do it yourself."
+    a: "It depends on the telescope and what is wrong with it. Send Zane Landers the make and model, what it is doing, and a photo if you can. He will give you a price before he starts."
+  - q: "Can Zane Landers collimate my telescope?"
+    a: "Yes. Zane Landers collimates Newtonians, Dobsonians and Schmidt-Cassegrains, and he will show you how to do it yourself."
   - q: "Is my telescope worth fixing?"
-    a: "Some are not. If yours is one of them, I will say so."
-  - q: "Can you set up a telescope I got as a gift?"
-    a: "Yes. I will put it together properly, align the finder, check the optics, and take you through a first night with it so you can find things on your own afterward."
-  - q: "Do you make house calls?"
-    a: "Yes, in the Tucson and Phoenix areas. For setup help and a first night out, your own backyard is the best place to do it."
-  - q: "Do you work on computerized and smart telescopes?"
-    a: "Yes. That includes GoTo mounts that will not align or track, and smart telescopes. I have owned and reviewed nearly every smart telescope on the market."
-  - q: "Can you tell me what an old or inherited telescope is worth?"
-    a: "Yes. Send me photos and any names or numbers on it. I have owned more than 500 telescopes and sell them regularly, so I can tell you what it is, what it is worth, and whether it is worth cleaning up before you sell or use it."
+    a: "Some are not. If yours is one of them, Zane Landers will say so."
+  - q: "Can Zane Landers set up a telescope I got as a gift?"
+    a: "Yes. Zane Landers will put it together properly, align the finder, check the optics, and take you through a first night with it so you can find things on your own afterward."
+  - q: "Does Zane Landers make house calls?"
+    a: "Yes, Zane Landers makes house calls in the Tucson and Phoenix areas. For setup help and a first night out, your own backyard is the best place to do it."
+  - q: "Does Zane Landers work on computerized and smart telescopes?"
+    a: "Yes. That includes GoTo mounts that will not align or track, and smart telescopes. Zane Landers has owned and reviewed nearly every smart telescope on the market."
+  - q: "Can Zane Landers tell me what an old or inherited telescope is worth?"
+    a: "Yes. Send him photos and any names or numbers on it. Zane Landers has owned more than 500 telescopes and sells them regularly, so he can tell you what it is, what it is worth, and whether it is worth cleaning up before you sell or use it."
 ---
 
 I fix telescopes and help people get theirs working, in person, in the Tucson and Phoenix areas.

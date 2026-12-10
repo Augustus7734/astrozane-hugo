@@ -36,7 +36,7 @@ zl_faq:
   - q: "What time does it start, and how long does it take?"
     a: "About an hour after sunset, and two hours is the minimum in the Phoenix area. In winter that can mean starting as early as 6:30 pm, which leaves the rest of the night free."
   - q: "Can we get photos of the group?"
-    a: "Yes. On request I set up a camera for a group portrait under the stars, with the Milky Way behind you when it is up and the site is dark enough, or a timelapse of the night."
+    a: "Yes. On request, Zane Landers sets up a camera for a group portrait under the stars, with the Milky Way behind you when it is up and the site is dark enough, or a timelapse of the night."
   - q: "How far ahead should we book?"
     a: "As early as you can for a weekend date. Bookings are open for January through May 2027 and August through December 2027. June and July are by request only."
 ---

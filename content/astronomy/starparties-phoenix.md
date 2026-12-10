@@ -19,20 +19,20 @@ faq:
     items:
       - q: "How much does a private stargazing tour or star party in Phoenix or Scottsdale cost?"
         a: |
-          Base pricing starts at about $500 for two hours, $600 for three hours, and $700 for four hours, for a group of up to 20 guests in the Phoenix metro area, with a two-hour minimum. That includes my travel from Tucson. These are estimates rather than fixed prices: every event is quoted individually based on group size, location, and specifics.
+          Base pricing starts at about $500 for two hours, $600 for three hours, and $700 for four hours, for a group of up to 20 guests in the Phoenix metro area, with a two-hour minimum. That includes Zane Landers' travel from Tucson. These are estimates rather than fixed prices: every event is quoted individually based on group size, location, and specifics.
       - q: "Is pricing per person?"
         a: |
           No. Pricing is for the group, covering up to 20 guests. At the base rate, a two-hour night for a party of ten works out to about $50 each.
-      - q: "Can you host more than 20 guests?"
+      - q: "Can Zane Landers host more than 20 guests?"
         a: |
-          Yes, up to 100. For 20 to 40 guests, sessions run two hours or longer and start at about $600. For 40 to 100 guests I bring more telescopes, starting at about $800 for 40 to 70 guests and $1,100 for 70 to 100. Resorts, hotels, vineyards, and event venues have their own options on the venues page.
+          Yes, up to 100. For 20 to 40 guests, sessions run two hours or longer and start at about $600. For 40 to 100 guests Zane Landers brings more telescopes, starting at about $800 for 40 to 70 guests and $1,100 for 70 to 100. Resorts, hotels, vineyards, and event venues have their own options on the venues page.
       - q: "Is a deposit required?"
         a: |
           Yes. A deposit is required to hold your date.
       - q: "Why does Phoenix cost more than Tucson?"
         a: |
-          I'm based in Tucson, so a Phoenix-area event adds several hours of driving with a truckload of telescopes. The Phoenix base rate and two-hour minimum account for that travel.
-      - q: "Where in the Phoenix area do you do star parties?"
+          Zane Landers is based in Tucson, so a Phoenix-area event adds several hours of driving with a truckload of telescopes. The Phoenix base rate and two-hour minimum account for that travel.
+      - q: "Where in the Phoenix area does Zane Landers host star parties?"
         a: |
           Anywhere in the Valley — Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Fountain Hills, and Cave Creek — at your home, rental, resort, or venue, plus dark-sky sites outside the metro area.
       - q: "Where is the best stargazing near Phoenix?"

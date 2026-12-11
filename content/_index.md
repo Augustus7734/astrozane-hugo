@@ -172,6 +172,8 @@ I am open to full-time marketing, communications and content roles, in Tucson or
 - Grew TelescopicWatch to 1.75 million monthly impressions through keyword research, content strategy and editing.
 - Ran digital marketing for the EUEC conference, bringing in 500 registrants and beating the attendance target by 35 percent.
 - Raised social engagement 45 percent at Universal Avionics and worked in science communications at NSF NOIRLab.
-- Current consulting includes marketing and e-commerce for [Farpoint Astro](https://farpointastro.com/).
+- Grew [@astro_zane on Instagram](https://instagram.com/astro_zane) to 10,500 followers and more than 1.3 million Reel views.
+- Built and marketed my own star party business, which now brings in 10 to 15 inquiries a week.
+- I also handle customer service and back-end e-commerce for [Farpoint Astro](https://farpointastro.com/).
 
-**[Connect on LinkedIn](https://linkedin.com/in/astrozane)** or **[contact me](/links/contact/)** for a resume and work samples.
+**[See my resume](/resume/)**, **[connect on LinkedIn](https://linkedin.com/in/astrozane)** or **[contact me](/links/contact/)** for work samples.

@@ -16,7 +16,7 @@ Marketing and communications specialist with an M.S. in Marketing from the Unive
 
 - **Search and AI visibility.** Grew TelescopicWatch to 1.75 million monthly Google impressions through keyword research, content strategy and editing. Built and optimized astrozane.com for Google and AI search (ChatGPT, Perplexity, Google AI answers), with structured data, llms.txt and answer-first content.
 - **Demand generation.** My own marketing now brings in 10 to 15 real inquiries a week for star parties and telescope services.
-- **Social video.** Grew [@astro_zane on Instagram](https://instagram.com/astro_zane) to 10,500 followers, with more than 1.3 million views on Reels.
+- **Social video.** Grew [@astro_zane on Instagram](https://instagram.com/astro_zane) to more than 10,000 followers, with more than 1.3 million views on Reels.
 - **Events.** Ran digital marketing for the EUEC conference, bringing in 500 registrants and beating the attendance target by 35 percent.
 - **Engagement.** Raised social media engagement 45 percent at Universal Avionics.
 

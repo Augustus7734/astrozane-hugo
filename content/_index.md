@@ -138,7 +138,7 @@ More on [what is threatening Tucson's dark skies, and who does what about it](/a
 
 My telescopes and outreach have been covered by TIME, National Geographic, The Guardian and Sky & Telescope. I give talks to astronomy clubs, star parties and conferences on telescope making, night vision astronomy, public outreach and smart telescopes. See [press and speaking](/about/press/) for coverage, recorded talks and how to book one.
 
-I share what I see through my telescopes with about 10,500 followers on [Instagram](https://instagram.com/astro_zane).
+I also post what I see through my telescopes on [Instagram](https://instagram.com/astro_zane).
 
 ## Ask a telescope question
 

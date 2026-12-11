@@ -91,8 +91,11 @@
 {{ end -}}
 
 <!-- Search Engine Crawler Tags -->
-<meta name="robots" content="index,follow" />
-<meta name="googlebot" content="index,follow" />
+{{- /* astrozane.com change: section pages with no text of their own (/astronomy/, /calculators/,
+     /links/) are just auto-generated link lists, so they stay out of search. */ -}}
+{{- $thinList := and .IsSection (not .Content) }}
+<meta name="robots" content="{{ if $thinList }}noindex,follow{{ else }}index,follow{{ end }}" />
+<meta name="googlebot" content="{{ if $thinList }}noindex,follow{{ else }}index,follow{{ end }}" />
 
 <!-- Social Media Tags -->
 {{if (or (ne .Site.Params.twitter_url nil) (ne .Site.Params.x_url nil))}}

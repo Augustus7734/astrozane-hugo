@@ -37,6 +37,12 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 
 {{< sky-calendar >}}
 
+## Ticketed nights at Mount Lemmon Lodge
+
+Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lodge](https://mountlemmonlodge.com/mount-lemmon-event-calender/) in Summerhaven, at about 7,700 feet in the Santa Catalina Mountains above Tucson. Tickets are sold by the Lodge.
+
+{{< lodge-nights >}}
+
 ## Highlights of 2027
 
 - **February:** Saturn, Jupiter and Mars are all up in the same evening. Jupiter is at opposition on February 10 and Mars on February 19.

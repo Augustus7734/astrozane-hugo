@@ -138,6 +138,8 @@ February is the only month this season with Saturn, Jupiter and Mars all up in t
 
 **Summer.** August and September are monsoon season, so pick a backup date when you book. June and July are by request only: it isn't fully dark until after 9 pm, and storms cancel a lot of nights.
 
+**For your website.** Your guests can check the sky every night with my [stargazing forecast for your website](/astronomy/starparties/sky-widget/): tonight's sky, the Moon, the planets and the next seven nights, in a box you paste onto any page.
+
 ## Common questions
 
 {{< zl-faq style="dropdown" >}}

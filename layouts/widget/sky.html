@@ -1,0 +1,95 @@
+{{- /*
+  Embeddable "tonight's sky" box for venues, rentals and hosts: /widgets/sky/
+  Data: data/sky_widget.json (tools/sky_widget.py), data/best_nights.yaml, data/booked_dates.yaml
+  Options in the URL: ?place=Tucson (heading), ?theme=light (default dark) and ?cta=off (hides the booking button).
+  The page is noindexed; the embed code on /astronomy/starparties/sky-widget/ adds a plain link back.
+*/ -}}
+{{- $bn := site.Data.best_nights -}}
+{{- $taken := union (site.Data.booked_dates.dates | default slice) (site.Data.booked_dates.away | default slice) -}}
+{{- $picks := dict -}}
+{{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
+  {{- $picks = merge $picks (dict . "Best weekend" ((time .).AddDate 0 0 1 | time.Format "2006-01-02") "Best weekend") -}}
+{{- end -}}
+{{- range $bn.thursdays | default slice }}{{ $picks = merge $picks (dict . "Top pick") }}{{ end -}}
+{{- range $k, $v := $bn.special | default dict }}{{ $picks = merge $picks (dict $k (replace $v "­" "")) }}{{ end -}}
+{{- $open := dict -}}
+{{- range $k, $v := $picks }}{{ if not (in $taken $k) }}{{ $open = merge $open (dict $k $v) }}{{ end }}{{ end -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Tonight's sky over Southern Arizona | Zane Landers</title>
+<link rel="canonical" href="https://astrozane.com/astronomy/starparties/calendar/">
+<style>
+:root{--bg:#141216;--fg:#f1eef6;--mute:#b9b3c4;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05);
+  --dark:rgba(104,58,190,.55);--moon:rgba(214,196,242,.32);--bright:rgba(214,196,242,.12);--accent:#e0473f}
+.light{--bg:#fff;--fg:#1c1a22;--mute:#5d5868;--line:rgba(0,0,0,.12);--card:rgba(0,0,0,.035);
+  --dark:rgba(104,58,190,.75);--moon:rgba(150,120,210,.35);--bright:rgba(150,120,210,.12);--accent:#c0332c}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{padding:14px 14px 10px;max-width:440px}
+.k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:19px;margin:2px 0 10px;font-weight:700}
+.now{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;gap:12px;align-items:flex-start}
+.sw{width:42px;height:42px;border-radius:8px;flex:none;border:1px solid var(--line)}
+.dark{background:var(--dark)}.moon{background:var(--moon)}.bright{background:var(--bright)}
+.late{background:linear-gradient(135deg,var(--dark) 50%,var(--moon) 50%)}
+.now b{font-size:17px;display:block}
+.now p{margin:3px 0 0;color:var(--mute);font-size:14px}
+.tag{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;color:var(--accent)}
+.ev{color:var(--fg)!important;font-weight:600}
+ul{list-style:none;margin:4px 0 0;padding:0}
+li{display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--line);font-size:13.5px}
+li .d{width:88px;flex:none;color:var(--mute);white-space:nowrap}
+li .s{width:14px;height:14px;border-radius:3px;flex:none;border:1px solid var(--line)}
+li .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+li .p{color:var(--accent);font-weight:700;font-size:12px;flex:none}
+.cta{display:block;margin-top:12px;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:8px;padding:9px 10px;font-size:14px}
+.by{margin-top:8px;font-size:12px;color:var(--mute);text-align:center}
+.by a{color:inherit}
+</style>
+</head>
+<body>
+<div class="w" id="w">
+  <div class="k">Stargazing forecast</div>
+  <h1 id="h">Tonight's sky over Southern Arizona</h1>
+  <div class="now" id="now"></div>
+  <div class="k" style="margin-top:12px">Next 7 nights</div>
+  <ul id="list" aria-label="The next seven nights"></ul>
+  <a class="cta" id="cta" href="https://astrozane.com/astronomy/starparties/?utm_source=sky_widget" target="_blank" rel="noopener">See it through a telescope: book a private star party</a>
+  <div class="by">Sky data by <a href="https://astrozane.com/astronomy/starparties/calendar/?utm_source=sky_widget" target="_blank" rel="noopener">Zane Landers, Tucson astronomer</a></div>
+</div>
+<script>
+(function(){
+  var D={{ site.Data.sky_widget | jsonify | safeJS }};
+  var P={{ $open | jsonify | safeJS }};
+  var q=new URLSearchParams(location.search);
+  if(q.get('theme')==='light')document.documentElement.className='light';
+  if(q.get('cta')==='off')document.getElementById('cta').style.display='none';
+  var place=(q.get('place')||'').replace(/[^\w .,'-]/g,'').slice(0,40);
+  if(place)document.getElementById('h').textContent="Tonight's sky over "+place;
+  var L={dark:'Dark sky',moon:'Moon night',late:'Dark early, Moon later',bright:'Bright Moon'};
+  var S={dark:'Best for the Milky Way, star clusters, nebulae and galaxies.',
+         moon:'The Moon’s craters and the bright planets, right after sunset.',
+         late:'Dark in the early evening for faint objects, then the Moon rises.',
+         bright:'The Moon and bright planets look great; faint objects are washed out.'};
+  function az(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Phoenix',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
+  function add(iso,n){var t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)}
+  function nice(iso,long){return new Date(iso+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric'}).replace(',','')}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function extras(n){var x=[];if(n[3]&&n[3].length)x.push(n[3].join(', '));if(n[4]&&n[4].length)x.push(n[4].join(', ')+' up');return x}
+  var today=az(new Date()), n=D.nights[today], now=document.getElementById('now');
+  if(!n){now.innerHTML='<div><b>Check the 2027 calendar</b><p>The forecast here covers '+esc(D.start)+' to '+esc(D.end)+'.</p></div>';return}
+  var x=extras(n), moon=n[0]==='dark'?'No Moon in the evening.':'Moon '+n[1]+'% lit. '+esc(n[2])+'.';
+  now.innerHTML='<div class="sw '+n[0]+'"></div><div><b>'+L[n[0]]+'</b><p>'+S[n[0]]+'</p><p>'+moon+'</p>'+
+    (x.length?'<p class="ev">'+esc(x.join(' · '))+'</p>':'')+(P[today]?'<span class="tag">'+esc(P[today])+'</span>':'')+'</div>';
+  var ul=document.getElementById('list'),h='';
+  for(var i=1;i<=7;i++){var d=add(today,i),m=D.nights[d];if(!m)break;var ev=m[3]&&m[3].length?m[3].join(', '):L[m[0]];
+    h+='<li><span class="d">'+nice(d)+'</span><span class="s '+m[0]+'" title="'+L[m[0]]+'"></span><span class="t">'+esc(ev)+'</span>'+(P[d]?'<span class="p">'+esc(P[d])+'</span>':'')+'</li>'}
+  ul.innerHTML=h;
+})();
+</script>
+</body>
+</html>

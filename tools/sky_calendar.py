@@ -30,6 +30,10 @@ UTC_OFFSET = dt.timedelta(hours=-7)       # MST all year
 # of best viewing (the evening date in Arizona), from the IMO 2027 Meteor Shower
 # Calendar; oppositions are when a planet is up all night.
 EVENTS = {
+    2026: {
+        "12-13": "Geminid meteors",
+        "12-21": "Ursid meteors",
+    },
     2027: {
         "01-03": "Quadrantid meteors",
         "02-10": "Jupiter at its brightest",

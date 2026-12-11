@@ -1,0 +1,14 @@
+# Ticketed stargazing nights at Mount Lemmon Lodge, listed on the stargazing calendar page
+# and published as Event structured data (layouts/shortcodes/lodge-nights.html).
+# Tickets are sold by the Lodge. Times are Arizona time. Remove a night if it's cancelled.
+venue:
+  name: "Mount Lemmon Lodge"
+  street: "12833 N Sabino Canyon Park"
+  town: "Summerhaven"
+  zip: "85619"
+  url: "https://mountlemmonlodge.com/mount-lemmon-event-calender/"
+nights:
+  - { date: "2027-01-16", start: "18:30" }
+  - { date: "2027-02-27", start: "19:00" }
+  - { date: "2027-03-13", start: "19:00" }
+  - { date: "2027-04-10", start: "19:30" }

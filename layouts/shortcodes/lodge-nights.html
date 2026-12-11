@@ -1,0 +1,32 @@
+{{- /* Ticketed Mount Lemmon Lodge nights: a visible list plus Event JSON-LD. Data: data/lodge_nights.yaml */ -}}
+{{- $d := site.Data.lodge_nights -}}
+{{- $v := $d.venue -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $upcoming := where $d.nights "date" "ge" $today -}}
+{{- with $upcoming }}
+<ul>
+{{- range . }}
+{{- $t := time (printf "%sT%s:00-07:00" .date .start) }}
+<li><strong>{{ $t.Format "Monday, January 2" }}</strong>, {{ (replace (replace ($t.Format "3:04 pm") ":00 " " ") " pm" " pm") }}</li>
+{{- end }}
+</ul>
+{{- $events := slice }}
+{{- range . }}
+{{- $t := time (printf "%sT%s:00-07:00" .date .start) }}
+{{- $events = $events | append (dict
+  "@type" "Event"
+  "name" "Stargazing night with Zane Landers at Mount Lemmon Lodge"
+  "description" "A guided night of stargazing at Mount Lemmon Lodge in Summerhaven, high in the Santa Catalina Mountains above Tucson, with astronomer Zane Landers, his hand-built 14.7-inch telescope and night vision. Tickets through Mount Lemmon Lodge."
+  "startDate" ($t.Format "2006-01-02T15:04:05-07:00")
+  "eventStatus" "https://schema.org/EventScheduled"
+  "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+  "image" (slice "https://astrozane.com/images/starparty-telescope-set-up-at-lodge.jpg")
+  "url" $v.url
+  "location" (dict "@type" "Place" "name" $v.name "address" (dict "@type" "PostalAddress" "streetAddress" $v.street "addressLocality" $v.town "addressRegion" "AZ" "postalCode" $v.zip "addressCountry" "US"))
+  "organizer" (dict "@type" "Organization" "name" $v.name "url" "https://mountlemmonlodge.com/")
+  "performer" (dict "@type" "Person" "@id" "https://astrozane.com/#zane-landers" "name" "Zane Landers")
+  "offers" (dict "@type" "Offer" "url" $v.url "availability" "https://schema.org/InStock")
+) }}
+{{- end }}
+{{ printf `<script type="application/ld+json">%s</script>` (dict "@context" "https://schema.org" "@graph" $events | jsonify) | safeHTML }}
+{{- end -}}

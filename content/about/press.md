@@ -31,7 +31,7 @@ I am an amateur astronomer, telescope maker and science writer in Tucson, Arizon
 - **Work on dark skies.** I am a founding board member of [DarkSky Southern Arizona](https://darkskysoaz.org/). More on [protecting dark skies](/astronomy/dark-skies/).
 - **Help other observers.** I help moderate [r/telescopes](https://www.reddit.com/r/telescopes/), and I point people with questions to the [Observational Astronomy Discord](https://discord.gg/astronomy).
 
-I have a Master of Science in Marketing from the University of Arizona and a Bachelor of Arts in Communications from the University of Connecticut, and I am open to marketing, communications and content roles. My [resume](/resume/) is here.
+I have a Master of Science in Marketing from the University of Arizona and a Bachelor of Arts in Communications from the University of Connecticut. My [resume](/resume/) covers my marketing and writing work.
 
 ## In the press
 

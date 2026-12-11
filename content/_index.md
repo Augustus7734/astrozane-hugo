@@ -72,8 +72,6 @@ faq:
     a: "His main telescope is a 14.7-inch f/2.9 Dobsonian he built himself, joined at star parties by a 6-inch f/4.3 Newtonian he also built. He is rebuilding a 24-inch f/4 Dobsonian, to be completed in 2027. He shares a 30-inch f/4.4 Starsplitter Dobsonian with Cole Rees; it is kept at Chiricahua Sky Village and is not available for star parties. He also uses a 1980 Celestron C8 and an SVBONY MK127, and images with a ZWO SeeStar S50 Pro."
   - q: "Does Zane Landers repair telescopes?"
     a: "Yes. Zane Landers offers in-person telescope setup, collimation, cleaning, diagnosis and repair in the Tucson and Phoenix areas, including gift telescopes, computerized and smart telescopes, and old or inherited telescopes. Details are at astrozane.com/astronomy/telescope-repair. Use the contact page to describe the telescope and the problem."
-  - q: "Is Zane Landers available for hire?"
-    a: "Yes. Zane is open to full-time marketing, communications and content roles, in Tucson or remote, and to freelance writing and consulting. He holds an M.S. in Marketing from the University of Arizona (2025). The fastest way to reach him is LinkedIn (linkedin.com/in/astrozane) or the contact page."
 ---
 
 ## Book a private star party in Tucson, Phoenix or anywhere in the Southwest
@@ -140,6 +138,8 @@ More on [what is threatening Tucson's dark skies, and who does what about it](/a
 
 My telescopes and outreach have been covered by TIME, National Geographic, The Guardian and Sky & Telescope. I give talks to astronomy clubs, star parties and conferences on telescope making, night vision astronomy, public outreach and smart telescopes. See [press and speaking](/about/press/) for coverage, recorded talks and how to book one.
 
+I share what I see through my telescopes with about 10,500 followers on [Instagram](https://instagram.com/astro_zane).
+
 ## Ask a telescope question
 
 The [Observational Astronomy Discord](https://discord.gg/astronomy) is where I point people who want real-time help. More than 13,000 members trade advice on telescopes, visual observing and astrophotography, and beginners are welcome.
@@ -163,17 +163,3 @@ For hands-on help, I do [telescope repair and setup](/astronomy/telescope-repair
 I also regularly use a 30" f/4.4 Starsplitter that I share with Cole Rees, an 8" f/6 Dobsonian built by John Dobson himself, a Celestron orange tube C8 built in 1980, and an SVBONY MK127 for viewing. The 30" lives at Chiricahua Sky Village and is not available for star parties. I currently image with a ZWO SeeStar S50 Pro.
 
 See [all current telescopes](/astronomy/telescopes/), [everything I have built](/projects/), my [astrophotography](/astronomy/astrophotography/) and my [telescope calculators](/calculators/) for field of view and limiting magnitude.
-
-## Hire me: marketing, communications and content
-
-I am open to full-time marketing, communications and content roles, in Tucson or remote.
-
-- M.S. in Marketing, University of Arizona (2025), and B.A. in Communications, University of Connecticut (2022).
-- Grew TelescopicWatch to 1.75 million monthly impressions through keyword research, content strategy and editing.
-- Ran digital marketing for the EUEC conference, bringing in 500 registrants and beating the attendance target by 35 percent.
-- Raised social engagement 45 percent at Universal Avionics and worked in science communications at NSF NOIRLab.
-- Grew [@astro_zane on Instagram](https://instagram.com/astro_zane) to 10,500 followers and more than 1.3 million Reel views.
-- Built and marketed my own star party business, which now brings in 10 to 15 inquiries a week.
-- I also handle customer service and back-end e-commerce for [Farpoint Astro](https://farpointastro.com/).
-
-**[See my resume](/resume/)**, **[connect on LinkedIn](https://linkedin.com/in/astrozane)** or **[contact me](/links/contact/)** for work samples.

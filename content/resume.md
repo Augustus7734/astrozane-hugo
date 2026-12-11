@@ -2,6 +2,10 @@
 title: "Resume"
 layout: "single"
 url: "/resume/"
+description: "Resume of Zane Landers, a Tucson marketing and communications specialist with an M.S. in Marketing, SEO and AI search results, social video reach and his own astronomy business."
+zl_faq:
+  - q: "Is Zane Landers available for hire?"
+    a: "Yes. Zane is open to full-time marketing, communications and content roles, in Tucson or remote, and to freelance writing and consulting. He holds an M.S. in Marketing from the University of Arizona (2025). The fastest way to reach him is LinkedIn (linkedin.com/in/astrozane) or the contact page."
 ---
 
 **Zane Landers** · Tucson, Arizona · Marketing, communications and content

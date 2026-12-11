@@ -20,7 +20,7 @@ zl_faq:
     a: "Amateur telescope making and fast Dobsonian design, night vision astronomy, sidewalk astronomy and public outreach, and smart telescopes from a visual observer's point of view."
 ---
 
-I am an amateur astronomer, telescope maker and science writer in Tucson, Arizona. I started building telescopes at 12, ground my first mirror at 14, and have owned more than 500 telescopes since.
+I am an amateur astronomer, telescope maker and science writer in Tucson, Arizona. I started building telescopes at 13, ground my first mirror at 14, and have owned more than 500 telescopes since.
 
 ## What I do
 

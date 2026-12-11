@@ -98,7 +98,7 @@ I host monthly stargazing nights at Mount Lemmon Lodge and have hosted guests at
 | [Destination star parties](/astronomy/starparties/) | From $600 | Sedona, Flagstaff, Grand Canyon, Cosmic Campground, City of Rocks and beyond |
 | [Large groups](/astronomy/starparties/) | From $500 | 20 to 100 guests, with extra telescopes above 40 |
 
-Prices are base estimates and depend on the date, location and extras. The first three rows are for up to 20 guests. Bookings are open for **January through May 2027 and August through December 2027**. June and July are by request only. A deposit is required to hold a date, and cloudy nights are rescheduled at no charge.
+Prices are base estimates and depend on the date, location and extras. The first three rows are for up to 20 guests. Bookings are open for **January through May 2027 and August through December 2027**. June and July are by request only: it isn't fully dark until after 9 pm, and with monsoon storms on top of that, most nights don't work. A deposit is required to hold a date, and cloudy nights are rescheduled at no charge.
 
 **[See star party details](/astronomy/starparties/)**, **[all prices on one page](/astronomy/starparties/pricing/)** or **[check open dates on the calendar](/astronomy/starparties/calendar/)**.
 

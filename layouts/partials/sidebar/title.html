@@ -1,0 +1,27 @@
+{{- /* astrozane.com copy of the Poison theme's sidebar title. The site name was an <h1> on every page,
+     so each page had two; it is now a styled <div>, leaving the page's own title as its only <h1>. */ -}}
+<style>
+.sidebar-about .brand{font-family:"abril fatface",serif;font-weight:300;font-size:1.5em;line-height:1.25;margin:0;color:var(--sidebar-h1-color)}
+.sidebar-about .brand-name{font-size:1.5em;line-height:1.25;margin:0 0 .5rem;color:var(--sidebar-h1-color)}
+</style>
+<div class="sidebar-about">
+    <div class="brand">
+        {{ if .Site.Params.remote_brand_image }}
+            <a href="{{ .Site.BaseURL }}">
+                <img src="{{ .Site.Params.remote_brand_image }}" alt="brand image">
+            </a>
+        {{ else if .Site.Params.brand_image }}
+            <a href="{{ .Site.BaseURL }}">
+                <img src="{{ .Site.Params.brand_image }}" alt="Zane Landers">
+            </a>
+        {{ end }}
+        {{ if .Site.Params.brand }}
+            <a href="{{ .Site.BaseURL }}">
+                <div class="brand-name">{{ .Site.Params.brand }}</div>
+            </a>
+        {{ end }}
+    </div>
+    <p class="lead">
+    {{ with .Site.Params.description }}{{. | safeHTML}}{{end}}
+    </p>
+</div>

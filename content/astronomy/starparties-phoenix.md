@@ -44,7 +44,7 @@ faq:
 sidebar_hide: true
 ---
 
-# Private Star Parties in Phoenix & Scottsdale
+## Private Star Parties in Phoenix & Scottsdale
 
 {{< promo id="starparty-promo" label="AstroZane star party photos" >}}
 {{< promoslide img="/images/starparty-timelapse-guests-poster.jpg" eager="true" alt="Timelapse of guests taking turns at the telescope under the stars at a star party at Picketpost Trailhead near Phoenix" video="/videos/starparty-timelapse-guests.mp4" pos="50% 86%" kicker="Now booking · 2027" title="Your own night under the desert stars" text="A star party at Picketpost Trailhead, an hour east of the Valley. Private, guided nights for 2 to 100 guests in Phoenix and Scottsdale." >}}
@@ -60,9 +60,9 @@ sidebar_hide: true
 
 **The lights of the Valley hide most of the night sky. A big telescope, or an hour's drive, gets it back.**
 
-A star party is a private, guided stargazing tour that comes to you. I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort anywhere in the Valley, or meet you at a dark-sky site outside it. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
+A star party is a private, guided stargazing tour that comes to you. I'm Zane Landers, a Tucson astronomer and telescope maker, and I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort anywhere in the Valley, or meet you at a dark-sky site outside it. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
 
-**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
+**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only: it isn't fully dark until after 9 pm, and with monsoon storms on top of that, most nights don't work. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
 {{< book-cta title="Check your date" subject="Phoenix star party" link="/astronomy/starparties/pricing/" linktext="See all prices" >}}
 

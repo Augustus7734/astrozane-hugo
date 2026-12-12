@@ -94,6 +94,8 @@
 {{- /* astrozane.com change: section pages with no text of their own (/astronomy/, /calculators/,
      /links/) are just auto-generated link lists, so they stay out of search. */ -}}
 {{- $thinList := and .IsSection (not .Content) }}
+{{- /* The 404 page should never be indexed either. */ -}}
+{{- $thinList = or $thinList (eq .Kind "404") }}
 <meta name="robots" content="{{ if $thinList }}noindex,follow{{ else }}index,follow{{ end }}" />
 <meta name="googlebot" content="{{ if $thinList }}noindex,follow{{ else }}index,follow{{ end }}" />
 

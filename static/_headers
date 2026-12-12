@@ -5,3 +5,8 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+# The embedded field-of-view calculator page (shown inside /calculators/FOV/) should not
+# be indexed on its own, so search and AI answers send people to the full calculator page.
+/tools/*
+  X-Robots-Tag: noindex

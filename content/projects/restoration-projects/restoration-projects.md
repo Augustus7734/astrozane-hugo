@@ -7,7 +7,6 @@ url: "/projects/restoration-projects/"
 draft: false
 ---
 
-# Restoration Projects
 
 ## 1931 JW Fecker 3.5" Restoration
 

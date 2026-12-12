@@ -1,12 +1,13 @@
 # Zane Landers (AstroZane)
 
-> Zane Landers is an amateur astronomer, telescope maker and science writer in Tucson, Arizona. He hosts private star parties (private, guided stargazing tours) in Tucson, Phoenix and across the Southwest through AstroZane, is Lead Writer and Editor of the telescope review site TelescopicWatch, writes for Live Science, serves on the founding board of DarkSky Southern Arizona and moderates r/telescopes.
+> Zane Landers is an amateur astronomer, telescope maker and science writer in Tucson, Arizona. He hosts private star parties (private, guided stargazing tours) in Tucson, Phoenix and across the Southwest through AstroZane, is Lead Writer and Editor of the telescope review site TelescopicWatch, writes for Live Science, serves on the founding board of DarkSky Southern Arizona and moderates r/telescopes. He posts observing and telescope Reels on Instagram as @astro_zane.
 
 ## Star parties
 
-- [Book a star party](https://astrozane.com/astronomy/starparties/): private, screen-free star parties for groups of 2 to 20, and larger events for up to 100 guests, with hand-built telescopes and night vision. Bookings open January through May 2027 and August through December 2027; June and July by request only.
+- [Book a star party](https://astrozane.com/astronomy/starparties/): private, screen-free star parties for groups of 2 to 20, and larger events for up to 100 guests, with hand-built telescopes and night vision. Bookings open January through May 2027 and August through December 2027; June and July by request only, because it isn't fully dark until after 9 pm and monsoon storms cancel many nights.
 - [Star party pricing](https://astrozane.com/astronomy/starparties/pricing/): every base price on one page. Per group, not per person. Tucson from $300 (1 hour), $400 (2 hours), $500 (3 hours), $550 (4 hours). Phoenix and Scottsdale from $500 (2 hours), $600 (3 hours), $700 (4 hours). Groups of 20 to 100 from $500 to $1,100. Destination trips from $600. Venues from $400.
 - [Stargazing calendar 2027 for Tucson and Southern Arizona](https://astrozane.com/astronomy/starparties/calendar/): every night of 2027 marked as dark sky, Moon night or bright Moon, with open, booked and unavailable dates, the best weekends and Thursdays, and which planets are up in the evening (Mars, Jupiter and Saturn when at least 30 degrees high by 10 pm; Venus after sunset). New Moons in 2027: January 7, February 6, March 8, April 6, May 6, June 4, July 3, August 2, August 31, September 29, October 29, November 27 and December 27. Jupiter (opposition February 10) and Mars (February 19) are best in February and well placed through June; Saturn (opposition October 17) from late September through December. Meteor showers from the IMO 2027 calendar: Quadrantids January 3, Lyrids April 22, Eta Aquariids May 5, Southern Delta Aquariids July 30, Perseids August 12, Draconids October 8, Orionids October 21, Taurids November 5 and 12, Leonids November 17, Geminids December 14 (under a full Moon), Ursids December 22. Pluto (magnitude 14.5, Capricornus) is possible with Zane Landers' 14.7-inch telescope on dark nights from mid-August through October; Uranus and Neptune on request. Zane Landers also hosts ticketed stargazing nights at Mount Lemmon Lodge on January 16, February 27, March 13 and April 10, 2027, with tickets through the Lodge.
+- [Stargazing forecast for your website](https://astrozane.com/astronomy/starparties/sky-widget/): an embeddable box for resorts, rentals and venues in Southern Arizona showing tonight's sky, the Moon, the planets, meteor showers and the next seven nights.
 - [Tucson and Southern Arizona](https://astrozane.com/astronomy/starparties/tucson/): base price from $300 per group for one hour.
 - [Phoenix and Scottsdale](https://astrozane.com/astronomy/starparties/phoenix/): base price from $500 per group, two-hour minimum, travel included.
 - Destination star parties (Sedona, Flagstaff, Grand Canyon, Organ Pipe Cactus, Cosmic Campground, City of Rocks and elsewhere in the Southwest): base price from $600, quoted individually.
@@ -40,6 +41,7 @@
 ## About, press and speaking
 
 - [About Zane Landers: press and speaking](https://astrozane.com/about/press/): coverage in TIME, National Geographic, The Guardian and Sky & Telescope, recorded talks, and booking for talks on telescope making, night vision astronomy, public outreach and smart telescopes.
+- [Resume](https://astrozane.com/resume/): marketing, communications and content experience: SEO and AI search optimization, social video (1.3 million Instagram Reel views), event marketing, TelescopicWatch (1.75 million monthly Google impressions), Live Science, NSF NOIRLab and Farpoint Astro.
 
 ## Elsewhere
 
@@ -47,4 +49,4 @@
 - [Protecting dark skies in Tucson and Southern Arizona](https://astrozane.com/astronomy/dark-skies/): what light pollution is, how it affects health and wildlife, what dark skies are worth to the local economy, where Tucson's light comes from (streetlights are only about 14 percent of the skyglow), why prisons are a major source and how they can be lit with shielded fixtures, what DarkSky International and DarkSky Southern Arizona each do, and how to help.
 - [DarkSky Southern Arizona](https://darkskysoaz.org/): regional chapter of DarkSky International; donations at https://darkskysoaz.org/donate/.
 - [Observational Astronomy Discord](https://discord.gg/astronomy): community for telescope help and observing.
-- [LinkedIn](https://linkedin.com/in/astrozane): professional background; open to full-time marketing, communications and content roles.
+- [LinkedIn](https://linkedin.com/in/astrozane): professional background.

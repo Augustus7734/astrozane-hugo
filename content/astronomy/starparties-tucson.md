@@ -42,7 +42,7 @@ faq:
 sidebar_hide: true
 ---
 
-# Private Star Parties in Tucson & Southern Arizona
+## Private Star Parties in Tucson & Southern Arizona
 
 {{< promo id="starparty-promo" label="AstroZane star party photos" >}}
 {{< promoslide img="/images/starparty-silhouette-telescope-starry-sky.jpg" eager="true" alt="Silhouette of a guest seated at a telescope under a sky full of stars at an AstroZane star party in Arizona" kicker="Now booking · 2027" title="Your own night under the Tucson stars" text="Private, guided star parties for 2 to 100 guests across Tucson and Southern Arizona." >}}
@@ -59,9 +59,9 @@ sidebar_hide: true
 
 **Tucson is one of the few cities in America where you can still see the Milky Way from the edge of town. Come see what else is up there.**
 
-A star party is a private, guided stargazing tour that comes to you. I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort, or meet you at a dark-sky site near Tucson. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
+A star party is a private, guided stargazing tour that comes to you. I'm Zane Landers, a Tucson astronomer and telescope maker, and I bring telescopes, binoculars and night vision to your backyard, vacation rental or resort, or meet you at a dark-sky site near Tucson. You sit down at my hand-built [14.7" telescope](/projects/147-inch-f29/) and see the craters of the Moon, Saturn's rings, star clusters, the Orion Nebula and galaxies millions of light-years away, picked for what is best that season.
 
-**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
+**Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only: it isn't fully dark until after 9 pm, and with monsoon storms on top of that, most nights don't work. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
 {{< book-cta title="Check your date" subject="Tucson star party" link="/astronomy/starparties/pricing/" linktext="See all prices" >}}
 

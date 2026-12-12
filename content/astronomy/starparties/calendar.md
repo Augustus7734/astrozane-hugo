@@ -13,6 +13,8 @@ zl_breadcrumb:
 zl_faq:
   - q: "When are the best nights for stargazing in Tucson in 2027?"
     a: "The darkest evenings fall in the week around each new Moon. In 2027 the new Moons are on January 7, February 6, March 8, April 6, May 6, June 4, July 3, August 2, August 31, September 29, October 29, November 27 and December 27. For first-timers, the nights a few days after each new Moon are just as good: the Moon is up early as a crescent or half Moon, and its craters and the planets are easy to see."
+  - q: "What is the best time of year for stargazing in Arizona?"
+    a: "October through May is the most reliable stretch: the air is dry, the nights are long, and in Tucson it's fully dark by about 7 pm in winter and 9 pm by late May. Early June is usually clear, but it isn't fully dark until after 9 pm. The summer monsoon, roughly late June through mid-September, brings afternoon and evening thunderstorms. Storms often clear by evening, but August and September bookings should have a backup date. That's why Zane Landers books star parties from January to May and from August to December. June and July are by request only: late sunsets and monsoon storms together leave too few good nights."
   - q: "When can you see Saturn, Jupiter and Mars in the same evening in 2027?"
     a: "In February 2027. Jupiter is at opposition on February 10 and Mars on February 19, so both are at their brightest and closest, and Saturn is still low in the west after dark. Jupiter and Mars stay well placed through June. Saturn returns to the evening sky in late summer and is at opposition on October 17."
   - q: "When can you see Venus in the evening in 2027?"
@@ -34,6 +36,12 @@ The best nights to stargaze in 2027 fall around each new Moon, when the evening 
 {{< book-cta title="Found a night you like?" text="Tap any open night on the calendar to see what's up that night, then email me about it with the date already filled in. Add your group size and where you will be, and I will reply with what is in the sky that night and a firm quote." subject="Star party" link="/astronomy/starparties/pricing/" linktext="See prices" >}}
 
 {{< sky-calendar >}}
+
+## Ticketed nights at Mount Lemmon Lodge
+
+Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lodge](https://mountlemmonlodge.com/mount-lemmon-event-calender/) in Summerhaven, at about 7,700 feet in the Santa Catalina Mountains above Tucson. Tickets are sold by the Lodge.
+
+{{< lodge-nights >}}
 
 ## Highlights of 2027
 

@@ -16,7 +16,7 @@ zl_faq:
   - q: "Can you see the Milky Way from Tucson?"
     a: "Not well from the middle of the city. From the edge of town it shows on a moonless night, and from a dark site like Empire Ranch, Ironwood Forest or Buenos Aires National Wildlife Refuge it is bright enough to see dust lanes with the naked eye. The bright summer part of the Milky Way is in the evening sky from about June through October."
   - q: "When is the best time to go stargazing in Tucson?"
-    a: "The week around new Moon, in any month except the summer monsoon. From late June through early September, storms cancel a lot of nights and it is not fully dark until after 9 pm. October through May has the most clear nights and the earliest sunsets."
+    a: "The week around new Moon, in any month except the summer monsoon. From late June through mid-September, storms cancel a lot of nights and it is not fully dark until after 9 pm. October through May has the most clear nights and the earliest sunsets."
   - q: "Do I need a telescope to go stargazing near Tucson?"
     a: "No. From a dark site your eyes are enough for the Milky Way, meteors and satellites, and ordinary binoculars show star clusters, the Andromeda Galaxy and craters on the Moon. A telescope adds planets, nebulae and galaxies."
   - q: "Do I need a reservation or permit to go stargazing near Tucson?"
@@ -204,7 +204,7 @@ The campground and parking area at Columbine, near the top of the Swift Trail in
 
 ## Getting the most out of a night
 
-- **Check the Moon first.** A bright Moon washes out the Milky Way and faint objects. For dark-sky viewing, go within about a week of new Moon. The Moon itself is best in a telescope around first quarter.
+- **Check the Moon first.** A bright Moon washes out the Milky Way and faint objects. For dark-sky viewing, go within about a week of new Moon. The Moon itself is best in a telescope around first quarter. My [2027 stargazing calendar](/astronomy/starparties/calendar/) marks every night by how dark the evening sky is.
 - **Give your eyes time.** It takes 20 to 30 minutes to adapt to the dark, and one look at a white phone screen undoes it. Use a red light.
 - **Know the season.** The bright summer Milky Way is in the evening sky from about June through October. Winter has Orion, the Pleiades and the brightest stars of the year. Spring is galaxy season.
 - **Watch the monsoon.** From late June through early September, afternoon storms often leave the evening cloudy, and it is not fully dark until after 9 pm.

@@ -1,7 +1,9 @@
 {{- /*
   Stargazing calendar: every night of the year, shaded by how dark the evening
   sky is, with the recommended nights marked and booked nights greyed out.
-  Usage:  {{< sky-calendar >}}
+  Usage:  {{< sky-calendar >}}  or  {{< sky-calendar open="5" >}}
+          open = how many months show before the rest fold into a "Show more months" dropdown (default 5).
+          The folded months stay in the page HTML, so search engines and AI crawlers still read them.
   Data:   data/sky_calendar.yaml   (made by tools/sky_calendar.py)
           data/sky_calendar.yaml   (also lists evening planets: Mars, Jupiter, Saturn)
           data/best_nights.yaml    (best weekends, top Thursdays and special nights, same as the venues page table)
@@ -24,6 +26,7 @@
 {{- $special := $bn.special | default dict -}}
 {{- $mailBody := "Hi Zane,\n\nDate: %s\nGroup size:\nLocation:\n\n" -}}
 {{- $year := $sky.year -}}
+{{- $open := int (.Get "open" | default 5) -}}
 {{- $labels := dict "dark" "Dark sky" "moon" "Moon night" "bright" "Bright Moon" "late" "Dark early, Moon later" -}}
 <div class="sc">
 <ul class="sc-legend" aria-label="Key">
@@ -48,6 +51,12 @@
 {{- $days := ($first.AddDate 0 1 -1).Day }}
 {{- $lead := int $first.Weekday }}
 {{- $req := or (eq $m 6) (eq $m 7) }}
+{{- if and (eq $m (add $open 1)) (lt $open 12) }}
+</div>
+<details class="sc-more">
+<summary>Show {{ $first.Format "January" }} to December {{ $year }}</summary>
+<div class="sc-months">
+{{- end }}
 <section class="sc-month{{ if $req }} sc-request{{ end }}" id="{{ lower ($first.Format "January-2006") }}">
 <table class="sc-cal">
 <caption>{{ $first.Format "January 2006" }}{{ if $req }} <span class="sc-cap-note">by request only</span>{{ end }}</caption>
@@ -85,6 +94,9 @@
 </section>
 {{- end }}
 </div>
+{{- if lt $open 12 }}
+</details>
+{{- end }}
 <div class="sc-detail" role="dialog" aria-live="polite" hidden>
   <button type="button" class="sc-detail-x" aria-label="Close">×</button>
   <p class="sc-detail-date"></p>
@@ -135,6 +147,13 @@ a.sc-lodge,a.sc-evlink{position:relative;z-index:2;color:inherit;text-decoration
 .sc-jump a{padding:.2rem .55rem;border:1px solid var(--sc-line);border-radius:4px;text-decoration:none;color:inherit}
 .sc-jump a:hover,.sc-jump a:focus{border-color:#CF3B33}
 .sc-month{scroll-margin-top:1rem}
+.sc-more{margin:1.1rem 0 0;border-top:1px solid var(--sc-line);border-bottom:1px solid var(--sc-line)}
+.sc-more summary{cursor:pointer;font-weight:600;padding:.75rem 1.6rem .75rem 0;list-style:none;position:relative}
+.sc-more summary::-webkit-details-marker{display:none}
+.sc-more summary::after{content:"+";position:absolute;right:.2rem;top:.6rem;font-size:1.3rem;font-weight:400;color:#E5483F}
+.sc-more[open] summary::after{content:"\2212"}
+.sc-more[open] summary{margin-bottom:.6rem}
+.sc-more>.sc-months{padding-bottom:1rem}
 .sc-detail{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:50;width:min(26rem,calc(100% - 2rem));padding:1rem 1.1rem;border:1px solid rgba(207,59,51,.6);border-left:4px solid #CF3B33;border-radius:8px;background:#1b1418;color:#f3eef5;box-shadow:0 6px 24px rgba(0,0,0,.45)}
 .sc-detail p{margin:0 0 .5rem}
 .sc-detail-date{font-weight:700;font-size:1.05rem;padding-right:1.5rem}
@@ -162,5 +181,16 @@ a.sc-lodge,a.sc-evlink{position:relative;z-index:2;color:inherit;text-decoration
   });
   box.querySelector('.sc-detail-x').addEventListener('click',function(){box.hidden=true;});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')box.hidden=true;});
+  function openFor(id){
+    var t=id&&document.getElementById(id); if(!t)return;
+    var dt=t.closest('details'); if(dt&&!dt.open){dt.open=true;}
+    t.scrollIntoView();
+  }
+  cal.querySelector('.sc-jump').addEventListener('click',function(e){
+    var a=e.target.closest('a'); if(!a)return;
+    var t=document.getElementById(a.getAttribute('href').slice(1));
+    if(t&&t.closest('details')&&!t.closest('details').open){e.preventDefault();openFor(t.id);history.replaceState(null,'','#'+t.id);}
+  });
+  if(location.hash)openFor(decodeURIComponent(location.hash.slice(1)));
 })();
 </script>

@@ -26,7 +26,7 @@ title = "Zane Landers"
     menu = [
     {Name = "Book A Star Party", URL = "/astronomy/starparties/", Link = true, Extra = [{Name = "Star Party Pricing", URL = "/astronomy/starparties/pricing/"}, {Name = "Stargazing Calendar 2027", URL = "/astronomy/starparties/calendar/"}, {Name = "Star Parties in Tucson", URL = "/astronomy/starparties/tucson/"}, {Name = "Star Parties in Phoenix & Scottsdale", URL = "/astronomy/starparties/phoenix/"}, {Name = "Bachelor & Bachelorette Star Parties", URL = "/astronomy/starparties/scottsdale-bachelor-bachelorette/"}, {Name = "Star Parties for Resorts & Venues", URL = "/astronomy/starparties/venues/"}]},
     {Name = "Astronomy", URL = "/astronomy/", HasChildren = true, Limit = 8, Extra = [{Name = "Choose A Telescope", URL = "https://telescopicwatch.com/"}]},
-    {Name = "About", URL = "/about/", HasChildren = true, Limit = 7, Extra = [{Name = "Current Telescopes", URL = "/astronomy/telescopes/"}, {Name = "Contact", URL = "/links/contact/"}]},
+    {Name = "About", URL = "/about/", HasChildren = true, Limit = 7, Extra = [{Name = "Current Telescopes", URL = "/astronomy/telescopes/"}, {Name = "Resume", URL = "/resume/"}, {Name = "Contact", URL = "/links/contact/"}]},
     {Name = "Calculators", URL = "/calculators/", HasChildren = true, Limit = 5},
     {Name = "Projects", URL = "/projects/", HasChildren = true, Limit = 15, Weight = 4, Extra = [{Name = "Telescope Making Links", URL = "/links/atmlinks/"}]},
     ]

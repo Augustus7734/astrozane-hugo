@@ -101,7 +101,10 @@
   <button type="button" class="sc-detail-x" aria-label="Close">×</button>
   <p class="sc-detail-date"></p>
   <p class="sc-detail-sky"></p>
-  <a class="sc-detail-btn" href="#">Ask about this night</a>
+  <a class="sc-detail-btn" href="#">Email me about this night</a>
+  <button type="button" class="sc-detail-sms" data-p="MjAzODk1NzQyNg==" hidden>Text me</button>
+  <p class="sc-detail-alt">No email app? Write to <strong>starparties@astrozane.com</strong>
+    <button type="button" class="sc-detail-copy">Copy a message</button></p>
 </div>
 <p class="sc-foot">Evening sky from Tucson, worked out for the three hours after full dark. Phoenix and the rest of southern Arizona are within a few minutes of it. Weather is the one thing this calendar can't promise: cloudy nights are rescheduled at no charge.</p>
 </div>
@@ -158,6 +161,12 @@ a.sc-lodge,a.sc-evlink{position:relative;z-index:2;color:inherit;text-decoration
 .sc-detail p{margin:0 0 .5rem}
 .sc-detail-date{font-weight:700;font-size:1.05rem;padding-right:1.5rem}
 .sc-detail-sky{font-size:.9rem;opacity:.9}
+.sc-detail-sms{margin:.25rem 0 0 .4rem;padding:.55rem 1rem;border-radius:4px;border:1px solid #CF3B33;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+.sc-detail-alt{margin:.75rem 0 0!important;font-size:.85rem;opacity:.9}
+.sc-detail-copy{margin-left:.3rem;padding:.15rem .5rem;border-radius:3px;border:1px solid rgba(243,238,245,.5);background:transparent;color:inherit;font:inherit;font-size:.8rem;cursor:pointer}
+.sc:not(.sc-show-past) .sc-month.sc-past{display:none}
+.sc-past-btn{display:block;margin:0 0 1rem;padding:.4rem .8rem;border-radius:4px;border:1px solid var(--sc-line);background:transparent;color:inherit;font:inherit;font-size:.9rem;cursor:pointer}
+.sc .sc-cal td.sc-gone{opacity:.4}
 .sc-detail a.sc-detail-btn{display:inline-block;margin-top:.25rem;padding:.55rem 1rem;border-radius:4px;background:#CF3B33;color:#fff;font-weight:700;text-decoration:none}
 .sc-detail-x{position:absolute;top:.4rem;right:.5rem;border:0;background:none;color:inherit;font-size:1.4rem;line-height:1;cursor:pointer;opacity:.8}
 .sc-a:hover,.sc-a:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
@@ -170,26 +179,65 @@ a.sc-lodge,a.sc-evlink{position:relative;z-index:2;color:inherit;text-decoration
 (function(){
   var cal=document.querySelector('.sc'); if(!cal||cal.dataset.ready)return; cal.dataset.ready='1';
   var box=cal.querySelector('.sc-detail'), d=box.querySelector('.sc-detail-date'), k=box.querySelector('.sc-detail-sky'), btn=box.querySelector('.sc-detail-btn');
+  var sms=box.querySelector('.sc-detail-sms'), copy=box.querySelector('.sc-detail-copy'), night='';
+  // Texting is offered on phones only; the number is built here, never written in the page.
+  if(window.matchMedia&&matchMedia('(pointer:coarse)').matches)sms.hidden=false;
+  sms.addEventListener('click',function(){
+    location.href='sms:+1'+atob(sms.dataset.p)+'?&body='+encodeURIComponent('Hi Zane, I\'m interested in a star party on '+night+'. Group size: . Location: .');
+  });
+  copy.addEventListener('click',function(){
+    var t='To: starparties@astrozane.com\nSubject: Star party inquiry: '+night+'\n\nHi Zane,\n\nDate: '+night+'\nGroup size:\nLocation:\n';
+    var done=function(){copy.textContent='Copied';};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){prompt('Copy this message:',t);});}
+    else{prompt('Copy this message:',t);}
+  });
   cal.addEventListener('click',function(e){
     var a=e.target.closest('.sc-a'); if(!a)return;
     e.preventDefault();
     var td=a.closest('td');
-    d.textContent=a.getAttribute('aria-label').replace(/^Ask about /,'');
+    night=a.getAttribute('aria-label').replace(/^Ask about /,'');
+    d.textContent=night;
     k.textContent=td.getAttribute('title');
     btn.href=a.getAttribute('href');
+    copy.textContent='Copy a message';
     box.hidden=false; btn.focus({preventScroll:true});
   });
+  // Months that are over fold away, and nights that have passed can't be picked,
+  // judged by today's date in Arizona.
+  var today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Phoenix'}).format(new Date());
+  var past=[];
+  cal.querySelectorAll('.sc-month').forEach(function(sec){
+    var t=sec.querySelector('time[datetime]'); if(!t)return;
+    var last=sec.querySelectorAll('time[datetime]'); last=last[last.length-1].getAttribute('datetime');
+    if(last<today){sec.classList.add('sc-past');past.push(sec);}
+  });
+  cal.querySelectorAll('td time[datetime]').forEach(function(t){
+    if(t.getAttribute('datetime')<today){
+      var td=t.closest('td'); td.classList.add('sc-gone');
+      var a=td.querySelector('.sc-a'); if(a)a.remove();
+    }
+  });
+  if(past.length){
+    var b=document.createElement('button'); b.type='button'; b.className='sc-past-btn';
+    b.textContent='Show earlier months';
+    b.addEventListener('click',function(){var on=cal.classList.toggle('sc-show-past');b.textContent=on?'Hide earlier months':'Show earlier months';});
+    var grid=cal.querySelector('.sc-months'); grid.parentNode.insertBefore(b,grid);
+    var firstOpen=cal.querySelector('.sc-month:not(.sc-past)');
+    var more=cal.querySelector('.sc-more');
+    if(more&&firstOpen&&more.contains(firstOpen))more.open=true;
+  }
   box.querySelector('.sc-detail-x').addEventListener('click',function(){box.hidden=true;});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')box.hidden=true;});
   function openFor(id){
     var t=id&&document.getElementById(id); if(!t)return;
     var dt=t.closest('details'); if(dt&&!dt.open){dt.open=true;}
+    if(t.classList.contains('sc-past'))cal.classList.add('sc-show-past');
     t.scrollIntoView();
   }
   cal.querySelector('.sc-jump').addEventListener('click',function(e){
     var a=e.target.closest('a'); if(!a)return;
     var t=document.getElementById(a.getAttribute('href').slice(1));
-    if(t&&t.closest('details')&&!t.closest('details').open){e.preventDefault();openFor(t.id);history.replaceState(null,'','#'+t.id);}
+    if(t&&((t.closest('details')&&!t.closest('details').open)||t.classList.contains('sc-past'))){e.preventDefault();openFor(t.id);history.replaceState(null,'','#'+t.id);}
   });
   if(location.hash)openFor(decodeURIComponent(location.hash.slice(1)));
 })();

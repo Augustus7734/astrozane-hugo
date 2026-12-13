@@ -1,0 +1,32 @@
+{{- /*
+  The "Best nights" table on the venues page, built from data/best_nights.yaml
+  (tools/best_nights.py) so it always matches the calendar's red-outlined picks.
+  Usage: {{< best-nights-table >}}
+*/ -}}
+{{- $bn := site.Data.best_nights -}}
+{{- $rows := slice (dict "label" "January to May" "from" 1 "to" 5) (dict "label" "August to December" "from" 8 "to" 12) -}}
+{{- define "partials/bn-list.html" -}}
+  {{- $byMonth := dict -}}{{- $order := slice -}}
+  {{- range .days -}}
+    {{- $t := time . -}}{{- $m := $t.Format "January" -}}
+    {{- if not (index $byMonth $m) }}{{ $order = $order | append $m }}{{ end -}}
+    {{- $byMonth = merge $byMonth (dict $m ((index $byMonth $m | default slice) | append ($t.Format "2"))) -}}
+  {{- end -}}
+  {{- $parts := slice -}}
+  {{- range $order }}{{ $parts = $parts | append (printf "%s %s" . (delimit (index $byMonth .) ", " " and ")) }}{{ end -}}
+  {{- return (delimit $parts ", ") -}}
+{{- end -}}
+<table>
+<thead><tr><th></th><th>Dark-sky weekends, for the Milky Way, nebulae and galaxies</th><th>Moon weekends, for the Moon's craters and big, casual crowds</th><th>Top Thursdays</th></tr></thead>
+<tbody>
+{{- range $rows }}
+{{- $r := . }}
+{{- $pick := slice }}{{ $moon := slice }}{{ $thu := slice }}{{ $spec := slice }}
+{{- range $bn.weekends.dark }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $pick = $pick | append . }}{{ end }}{{ end }}
+{{- range $bn.weekends.moon }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $moon = $moon | append . }}{{ end }}{{ end }}
+{{- range $bn.thursdays }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $thu = $thu | append . }}{{ end }}{{ end }}
+{{- range $d, $name := $bn.special }}{{ $m := (time $d).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $spec = $spec | append (printf "%s (%s)" (replace $name "­" "") ((time $d).Format "January 2")) }}{{ end }}{{ end }}
+<tr><td>{{ $r.label }}</td><td>{{ partial "bn-list.html" (dict "days" $pick) }}</td><td>{{ partial "bn-list.html" (dict "days" $moon) }}{{ with $spec }}, plus {{ delimit . ", " " and " }}{{ end }}</td><td>{{ partial "bn-list.html" (dict "days" $thu) }}</td></tr>
+{{- end }}
+</tbody>
+</table>

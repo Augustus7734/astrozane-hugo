@@ -43,13 +43,13 @@ zl_faq:
   - q: "How many guests can come?"
     a: "A 2-hour evening works well for up to about 40 people. For 40 to 100, Zane Landers brings more telescopes, so nobody spends the night in line. Tell him the number and he will plan around it."
   - q: "Where does Zane Landers host venue star parties?"
-    a: "In Tucson and the rest of Southern Arizona, including Sonoita, Elgin, Sierra Vista and Willcox, plus Phoenix and Scottsdale."
+    a: "Zane Landers hosts them in Tucson and the rest of Southern Arizona, including Sonoita, Elgin, Sierra Vista and Willcox, plus Phoenix and Scottsdale."
   - q: "When are venue dates available?"
-    a: "January through May 2027 and August through December 2027. June and July are by request only because of late sunsets and monsoon storms. Dark evenings are best for the Milky Way, nebulae and galaxies, and Moon nights are best for big, casual crowds."
+    a: "Zane Landers books venue dates January through May 2027 and August through December 2027. June and July are by request only because of late sunsets and monsoon storms. Dark evenings are best for the Milky Way, nebulae and galaxies, and Moon nights are best for big, casual crowds."
   - q: "How far ahead should we book?"
-    a: "Weekends go first. A month or more ahead is best, and a recurring series should be set before the season starts. A deposit holds each date."
+    a: "Weekends go first. A month or more ahead is best, and a recurring series should be set before the season starts. Zane Landers takes a deposit to hold each date."
   - q: "Is this for private groups too?"
-    a: "Private star parties for families and small groups are on the [main star party page](/astronomy/starparties/)."
+    a: "Yes. Zane Landers also hosts private star parties for families and small groups: see the [main star party page](/astronomy/starparties/)."
 ---
 
 If you run a resort, hotel, guest ranch, vineyard or event venue in Arizona, a star party is an easy evening to add. It is a guided stargazing event for your guests: I bring the telescopes and run the night. You don't have to buy or learn anything.

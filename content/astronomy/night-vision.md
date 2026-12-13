@@ -12,9 +12,9 @@ zl_breadcrumb:
   - {name: "Night Vision Astronomy", url: "/astronomy/night-vision/"}
 zl_faq:
   - q: "What is night vision astronomy?"
-    a: "Using an image intensifier, the same kind of device used in night vision goggles, to look at the sky. It amplifies faint light in real time, so nebulae that are invisible or barely visible to the eye show up live, either through a telescope or with the device held up to the sky."
+    a: "Using an image intensifier, the same kind of device used in night vision goggles, to look at the sky. It amplifies faint light in real time, so nebulae that are invisible or barely visible to the eye show up live, either through a telescope or with the device held up to the sky. It's part of every private star party Zane Landers hosts in Tucson and Phoenix."
   - q: "Does night vision work in light pollution or moonlight?"
-    a: "Yes, much better than ordinary observing does, though light pollution and moonlight still hurt it, just less. With a hydrogen-alpha filter, a night vision device shows bright nebulae from a city backyard and with the Moon up. For star clusters and galaxies an infrared-pass filter helps, but it is not as good as a dark sky."
+    a: "Yes, much better than ordinary observing does, though light pollution and moonlight still hurt it, just less. With a hydrogen-alpha filter, a night vision device shows bright nebulae from a city backyard and with the Moon up, so on a star party with Zane Landers it works at a home in town as well as at a dark site. For star clusters and galaxies an infrared-pass filter helps, but it is not as good as a dark sky."
   - q: "Is night vision astronomy the same as using a smart telescope or a camera?"
     a: "No. A smart telescope takes many exposures, stacks them and shows the result on a screen after a few minutes. Night vision is live and analog: light goes in one end and you look into the other with your own eye. Nothing is stacked or processed."
   - q: "What can you see with night vision?"

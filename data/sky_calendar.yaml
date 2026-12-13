@@ -1883,6 +1883,8 @@ nights:
     waxing: false
   '2027-07-29':
     dusk: 8:56 pm
+    events:
+    - Pluto at its brightest
     moon: 15
     note: No Moon in the evening
     sky: dark
@@ -2279,6 +2281,8 @@ nights:
     dusk: 7:34 pm
     evening:
     - Saturn
+    events:
+    - Neptune at its brightest
     moon: 2
     note: No Moon in the evening
     sky: dark
@@ -2865,6 +2869,8 @@ nights:
     dusk: 6:45 pm
     evening:
     - Saturn
+    events:
+    - Uranus at its brightest
     moon: 9
     note: Moon sets 7:31 pm
     planets:

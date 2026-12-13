@@ -21,7 +21,9 @@
 {{- $bn := site.Data.best_nights -}}
 {{- $weekend := slice -}}
 {{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
-  {{- $weekend = $weekend | append . ((time .).AddDate 0 0 1 | time.Format "2006-01-02") -}}
+  {{- $sat := (time .).AddDate 0 0 1 | time.Format "2006-01-02" -}}
+  {{- $weekend = $weekend | append . -}}
+  {{- with index $sky.nights $sat }}{{ if ne .sky "bright" }}{{ $weekend = $weekend | append $sat }}{{ end }}{{ end -}}
 {{- end -}}
 {{- $thu := $bn.thursdays | default slice -}}
 {{- $special := $bn.special | default dict -}}

@@ -8,7 +8,9 @@
 {{- $taken := union (site.Data.booked_dates.dates | default slice) (site.Data.booked_dates.away | default slice) -}}
 {{- $picks := dict -}}
 {{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
-  {{- $picks = merge $picks (dict . "Best weekend" ((time .).AddDate 0 0 1 | time.Format "2006-01-02") "Best weekend") -}}
+  {{- $sat := (time .).AddDate 0 0 1 | time.Format "2006-01-02" -}}
+  {{- $picks = merge $picks (dict . "Best weekend") -}}
+  {{- with index site.Data.sky_calendar.nights $sat }}{{ if ne .sky "bright" }}{{ $picks = merge $picks (dict $sat "Best weekend") }}{{ end }}{{ end -}}
 {{- end -}}
 {{- range $bn.thursdays | default slice }}{{ $picks = merge $picks (dict . "Top pick") }}{{ end -}}
 {{- range $k, $v := $bn.special | default dict }}{{ $picks = merge $picks (dict $k (replace $v "­" "")) }}{{ end -}}

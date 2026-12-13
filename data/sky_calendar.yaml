@@ -454,6 +454,7 @@ nights:
     - Mars
     - Jupiter
     events:
+    - Moon near Jupiter
     - Mars at its brightest
     moon: 99
     note: Moon up all evening
@@ -659,6 +660,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Moon passes the Pleiades
     moon: 33
     note: Moon up all evening
     sky: moon
@@ -706,6 +709,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Moon near Jupiter
     moon: 86
     note: Moon up all evening
     sky: bright
@@ -724,6 +729,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - First day of spring
     moon: 98
     note: Moon up all evening
     sky: bright
@@ -910,6 +917,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Moon passes the Pleiades
     moon: 12
     note: Moon sets 10:07 pm
     sky: moon
@@ -966,6 +975,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Moon near Mars
     moon: 74
     note: Moon up all evening
     sky: moon
@@ -1221,6 +1232,7 @@ nights:
     - Jupiter
     events:
     - First quarter
+    - Moon near Jupiter
     moon: 50
     note: Moon up all evening
     sky: moon
@@ -1470,6 +1482,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Moon near Jupiter
     moon: 25
     note: Moon sets 11:14 pm
     sky: moon
@@ -1587,6 +1601,8 @@ nights:
     dusk: 9:14 pm
     evening:
     - Mars
+    events:
+    - Shortest night of the year
     moon: 91
     note: Dark until 9:49 pm
     sky: late
@@ -2215,6 +2231,8 @@ nights:
     waxing: false
   '2027-09-22':
     dusk: 7:42 pm
+    events:
+    - First day of fall
     moon: 54
     note: No Moon in the evening
     sky: dark
@@ -2959,6 +2977,8 @@ nights:
     dusk: 6:46 pm
     evening:
     - Saturn
+    events:
+    - Moon passes the Pleiades
     moon: 97
     note: Moon up all evening
     planets:
@@ -3065,6 +3085,8 @@ nights:
     dusk: 6:50 pm
     evening:
     - Saturn
+    events:
+    - Longest night of the year
     moon: 32
     note: No Moon in the evening
     planets:
@@ -3159,6 +3181,8 @@ nights:
     dusk: 6:55 pm
     evening:
     - Saturn
+    events:
+    - Moon near Venus
     moon: 9
     note: Moon sets 8:14 pm
     planets:

@@ -51,6 +51,8 @@ Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lod
 - **October to December:** Saturn is at its best, with opposition on October 17.
 - **Planets:** colored dots mark the evenings when Mars, Jupiter or Saturn is at least 30 degrees high as it gets dark, or climbs that high before 10 pm. Jupiter and Mars are up on evenings from February through June, and Saturn from late September through December.
 - **Venus:** a morning planet until early May, it returns low in the west after sunset from early November to the end of the year. It's marked with a white dot on the nights it's up after sunset.
+- **The Moon meets the planets:** the calendar marks the evenings when the Moon passes within a few degrees of a bright planet or the Pleiades, a pretty sight by eye and a good night for a first look through the telescope: Jupiter on February 19, March 18, May 12 and June 8, Mars on April 15, the Pleiades on March 13, April 9 and December 11, and Venus on December 30.
+- **Seasons:** spring starts March 20 and fall September 22. June 21 is the shortest night of the year and December 21 the longest, so a December star party can start early and still have plenty of dark sky.
 - **Meteor showers:** dates are the evening to watch, from the International Meteor Organization's 2027 calendar.
   - **Quadrantids, January 3:** a dark night with only a thin Moon, though they're best before dawn.
   - **Lyrids, April 22:** the Moon doesn't rise until after 9 pm that week, so the early evening is dark, and the weekend of April 23 is a good night to catch a few.

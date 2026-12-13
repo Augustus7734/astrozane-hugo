@@ -11,7 +11,9 @@ star party is actually running):
   moon    Moon up at dusk, a quarter to about 85% lit: craters and planets
   bright  Moon up at dusk and nearly full
   late    Moon rises during the evening: dark first, then moonlight
-It also lists when Venus is up after sunset (at least 8 degrees high at the
+It also marks the equinoxes and solstices, and the evenings when the Moon passes
+close to a bright planet or the Pleiades (within a few degrees, with both up at the
+start of astronomical twilight). It also lists when Venus is up after sunset (at least 8 degrees high at the
 end of civil twilight). Mars, Jupiter and Saturn count as
 evening planets when they are at least 30 degrees high at the start of
 astronomical twilight (Sun 12 degrees down) or climb that high before 10 pm.
@@ -72,6 +74,8 @@ def main():
     outer = ((ephem.Mars(), "Mars"), (ephem.Jupiter(), "Jupiter"), (ephem.Saturn(), "Saturn"))
 
     nights = {}
+    near = {}   # name -> [(date, separation in degrees)], evenings the Moon is close
+    pleiades = ephem.star("Alcyone")
     day = dt.date(YEAR, 1, 1)
     while day.year == YEAR:
         noon_utc = dt.datetime(day.year, day.month, day.day, 12) - UTC_OFFSET
@@ -103,6 +107,20 @@ def main():
                     evening.append(name)
                     break
                 t = ephem.Date(t + 10 * ephem.minute)
+
+        # How close the Moon is to each bright planet (and the Pleiades) at the start of
+        # astronomical twilight, when both are up.
+        obs.date = astro_start
+        moon.compute(obs)
+        if float(moon.alt) > 0:
+            targets = [(b, n) for b, n in outer if n in evening] + [(venus, "Venus")] * ("Venus" in planets) \
+                + [(pleiades, "the Pleiades")]
+            for body, name in targets:
+                body.compute(obs)
+                if float(body.alt) * 57.2958 < 10:
+                    continue
+                sep = float(ephem.separation(moon, body)) * 57.2958
+                near.setdefault(name, []).append((day, sep))
 
         samples = []
         for k in range(13):  # every 15 minutes for 3 hours
@@ -153,6 +171,30 @@ def main():
             if t.year == YEAR:
                 phases.setdefault(t.date().isoformat(), []).append(name)
             d = ephem.Date(d + 1)
+
+    # Equinoxes and solstices, on the local date they happen
+    for fn, label in ((ephem.next_vernal_equinox, "First day of spring"),
+                      (ephem.next_summer_solstice, "Shortest night of the year"),
+                      (ephem.next_autumnal_equinox, "First day of fall"),
+                      (ephem.next_winter_solstice, "Longest night of the year")):
+        t = local(fn(ephem.Date(f"{YEAR}/1/1")))
+        if t.year == YEAR:
+            phases.setdefault(t.date().isoformat(), []).append(label)
+
+    # The Moon near a planet or the Pleiades: the closest evening of each pass,
+    # if it comes within 5 degrees (3 for the Pleiades)
+    for name, pts in near.items():
+        limit = 3 if name == "the Pleiades" else 5
+        run = []
+        for i, (d, sep) in enumerate(pts):
+            run.append((d, sep))
+            last = i == len(pts) - 1 or (pts[i + 1][0] - d).days > 1
+            if last:
+                d0, s0 = min(run, key=lambda x: x[1])
+                if s0 <= limit:
+                    label = "Moon passes the Pleiades" if name == "the Pleiades" else f"Moon near {name}"
+                    phases.setdefault(d0.isoformat(), []).append(label)
+                run = []
 
     events = {}
     for k, v in phases.items():

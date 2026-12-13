@@ -38,6 +38,7 @@ EVENTS = {
     },
     2027: {
         "01-03": "Quadrantid meteors",
+        "01-06": "Ceres at its brightest",
         "02-03": "Mercury at its best at dusk",
         "02-10": "Jupiter at its brightest",
         "02-19": "Mars at its brightest",

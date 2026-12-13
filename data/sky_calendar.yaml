@@ -45,6 +45,8 @@ nights:
     dusk: 7:00 pm
     evening:
     - Saturn
+    events:
+    - Ceres at its brightest
     moon: 1
     note: No Moon in the evening
     sky: dark

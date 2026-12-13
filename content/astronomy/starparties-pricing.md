@@ -59,9 +59,9 @@ zl_faq:
   - q: "How much does a private stargazing tour or star party cost in Phoenix or Scottsdale?"
     a: "An AstroZane star party in Phoenix or Scottsdale starts at $500 for two hours, $600 for three hours and $700 for four hours, for a group of up to 20 guests, with travel from Tucson included. There is a two-hour minimum."
   - q: "Is the price per person or per group?"
-    a: "Per group. At the base rate, a two-hour star party for ten people comes to about $40 each in Tucson and about $50 each in Phoenix."
+    a: "Per group: Zane Landers prices every star party for the whole group, not per head. At the base rate, a two-hour star party for ten people comes to about $40 each in Tucson and about $50 each in Phoenix."
   - q: "How much does a star party for a large group cost?"
-    a: "For 20 to 40 guests, from $500 in Tucson and $600 in Phoenix. For 40 to 70 guests, from $700 in Tucson and $800 in Phoenix. For 70 to 100 guests, from $999 in Tucson and $1,100 in Phoenix."
+    a: "For 20 to 40 guests, Zane Landers' star parties start at $500 in Tucson and $600 in Phoenix. For 40 to 70 guests, from $700 in Tucson and $800 in Phoenix. For 70 to 100 guests, from $999 in Tucson and $1,100 in Phoenix."
 ---
 
 AstroZane star parties are private, guided stargazing tours, and they are priced per group, not per person. These are the base prices for 2027. Every booking gets a firm quote first.

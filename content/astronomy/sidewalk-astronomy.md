@@ -21,13 +21,13 @@ zl_breadcrumb:
   - {name: "Sidewalk Astronomy", url: "/astronomy/sidewalk-astronomy/"}
 zl_faq:
   - q: "What is sidewalk astronomy?"
-    a: "Setting up a telescope somewhere busy, like a sidewalk, and letting anyone walking by look at the Moon or a planet for free. John Dobson and the San Francisco Sidewalk Astronomers started it in the 1960s."
+    a: "Setting up a telescope somewhere busy, like a sidewalk, and letting anyone walking by look at the Moon or a planet for free. John Dobson and the San Francisco Sidewalk Astronomers started it in the 1960s. Zane Landers does it regularly in Tucson."
   - q: "Where does Zane Landers do sidewalk astronomy in Tucson?"
     a: "Mostly on University Boulevard next to the University of Arizona, and at public star parties around Tucson. There is no fixed schedule. It depends on the weather and on what is up."
   - q: "What can you see through a telescope from a city sidewalk?"
     a: "The Moon's craters, Saturn's rings, Jupiter's cloud bands and its four big moons, the phases of Venus, and bright double stars. City lights don't hurt any of these."
   - q: "Does it cost anything?"
-    a: "No. Sidewalk astronomy is free. For a private or hosted evening, see the [star party page](/astronomy/starparties/)."
+    a: "No. Sidewalk astronomy is free. For a private evening, Zane Landers also hosts AstroZane star parties: see the [star party page](/astronomy/starparties/)."
 ---
 
 Sidewalk astronomy is about as simple as astronomy gets. You put a telescope on a busy sidewalk, point it at the Moon or a planet, and let anyone walking by have a look. It's free, and nobody has to plan anything.

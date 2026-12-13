@@ -290,6 +290,8 @@ nights:
     evening:
     - Jupiter
     - Saturn
+    events:
+    - Mercury at its best at dusk
     moon: 6
     note: No Moon in the evening
     sky: dark
@@ -1381,6 +1383,7 @@ nights:
     - Jupiter
     events:
     - Last quarter
+    - Mercury at its best at dusk
     moon: 44
     note: No Moon in the evening
     sky: dark
@@ -1435,6 +1438,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Mars most gibbous
     moon: 1
     note: No Moon in the evening
     sky: dark
@@ -2249,6 +2254,8 @@ nights:
     waxing: false
   '2027-09-24':
     dusk: 7:39 pm
+    events:
+    - Mercury at its best at dusk
     moon: 31
     note: No Moon in the evening
     sky: dark

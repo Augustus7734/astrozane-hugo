@@ -600,6 +600,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Messier Marathon night
     moon: 2
     note: No Moon in the evening
     sky: dark
@@ -1368,6 +1370,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Omega Centauri highest around 9:30 pm
     moon: 64
     note: No Moon in the evening
     sky: dark

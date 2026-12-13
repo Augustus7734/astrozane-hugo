@@ -14,7 +14,7 @@ star party is actually running):
   moon      waxing Moon 35% to 85% lit: craters and planets, faint objects washed out
   bright    Moon 85% or more lit, waxing, full or waning, and up in the evening
 Bright nights with no Mars, Jupiter or Saturn up get skip: true and are shown
-crossed out, since there's nothing worth a star party in the sky.
+crossed out as not recommended, since there's nothing worth a star party in the sky.
 It also marks the equinoxes and solstices, and the evenings when the Moon passes
 close to a bright planet or the Pleiades (within a few degrees, with both up at the
 start of astronomical twilight). It also lists when Venus is up after sunset (at least 8 degrees high at the
@@ -175,8 +175,7 @@ def main():
             "note": note,
             "dusk": hhmm(local(dusk)),
         }
-        label = EVENTS.get(YEAR, {}).get(day.strftime("%m-%d"), "")
-        if cls == "bright" and not evening and "eclipse" not in label.lower():
+        if cls == "bright" and not evening:
             nights[day.isoformat()]["skip"] = True  # bright Moon and no Mars, Jupiter or Saturn
         if planets:
             nights[day.isoformat()]["planets"] = planets

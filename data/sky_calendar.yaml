@@ -2027,6 +2027,7 @@ nights:
     - Faint lunar eclipse after 10 pm
     moon: 100
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-08-17':

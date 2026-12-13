@@ -582,8 +582,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 10
     note: No Moon in the evening
     sky: dark
@@ -593,8 +591,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 5
     note: No Moon in the evening
     sky: dark
@@ -604,8 +600,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 2
     note: No Moon in the evening
     sky: dark
@@ -615,8 +609,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 0
     note: No Moon in the evening
     sky: dark
@@ -628,7 +620,6 @@ nights:
     - Jupiter
     events:
     - New Moon
-    - Messier Marathon window
     moon: 1
     note: No Moon in the evening
     sky: dark
@@ -638,8 +629,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 3
     note: No Moon in the evening
     sky: dark
@@ -649,8 +638,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 8
     note: Moon sets 8:59 pm
     sky: moon
@@ -660,8 +647,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Messier Marathon window
     moon: 15
     note: Moon sets 10:03 pm
     sky: moon
@@ -1383,8 +1368,6 @@ nights:
     evening:
     - Mars
     - Jupiter
-    events:
-    - Omega Centauri highest around 9:30 pm
     moon: 64
     note: No Moon in the evening
     sky: dark

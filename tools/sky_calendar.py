@@ -7,10 +7,16 @@ on every night of a year, for the stargazing calendar page.
 
 Each night is judged over the three hours after astronomical dusk (when a
 star party is actually running):
-  dark    Moon below the horizon the whole time, or a thin sliver
-  moon    Moon up at dusk, a quarter to about 85% lit: craters and planets
-  bright  Moon up at dusk and nearly full
-  late    Moon rises during the evening: dark first, then moonlight
+  dark      no Moon, a waxing crescent under 15% lit, or a waning Moon that stays
+            below the horizon for the first two hours after full dark
+  crescent  waxing crescent 15% to 35% lit: craters early, still dark enough
+            for star clusters, nebulae and galaxies
+  moon      waxing Moon 35% to 85% lit, or a waning Moon of 85% or less that rises
+            within two hours of full dark: craters and planets, faint objects dimmed
+  bright    waxing Moon 85% or more lit, or a waning Moon over 85% up within two
+            hours of full dark
+Bright nights with no Mars, Jupiter or Saturn up get skip: true and are shown
+crossed out as not recommended, since there's nothing worth a star party in the sky.
 It also marks the equinoxes and solstices, and the evenings when the Moon passes
 close to a bright planet or the Pleiades (within a few degrees, with both up at the
 start of astronomical twilight). It also lists when Venus is up after sunset (at least 8 degrees high at the
@@ -145,18 +151,28 @@ def main():
         waxing = ephem.next_full_moon(dusk) < ephem.next_new_moon(dusk)
 
         up_at_dusk = samples[0]
-        if not any(samples) or illum < 6:
-            cls, note = "dark", "No Moon in the evening"
-        elif up_at_dusk and not all(samples):
-            cls, note = ("moon" if illum < 85 else "bright"), "Moon sets " + hhmm(local(obs.next_setting(moon)))
-        elif up_at_dusk:
-            cls = "moon" if illum < 85 else "bright"
-            note = "Moon up all evening"
+        if up_at_dusk:
+            moon_note = "Moon up all evening" if all(samples) else "Moon sets " + hhmm(local(obs.next_setting(moon)))
         else:
-            cls = "late"
-            note = "Dark until " + hhmm(local(obs.next_rising(moon)))
-        if cls == "moon" and not waxing:
-            cls = "late"  # an old Moon up at dusk is rare; treat as mixed
+            moon_note = "Moon rises " + hhmm(local(obs.next_rising(moon)))
+        if not any(samples):
+            cls, note = "dark", "No Moon in the evening"
+        elif waxing:
+            if illum >= 85:
+                cls = "bright"   # too bright for faint objects, and the Moon itself is flat
+            elif illum < 15:
+                cls = "dark"
+            elif illum < 35:
+                cls = "crescent"
+            else:
+                cls = "moon"
+            note = moon_note if cls != "dark" else "Thin crescent Moon, " + moon_note[0].lower() + moon_note[1:]
+        elif not any(samples[:9]):
+            # A waning Moon that stays down for the first two hours after full dark
+            # leaves a whole star party dark, whatever its phase.
+            cls, note = "dark", moon_note
+        else:
+            cls, note = ("bright" if illum > 85 else "moon"), moon_note
         nights[day.isoformat()] = {
             "sky": cls,
             "moon": illum,
@@ -164,6 +180,8 @@ def main():
             "note": note,
             "dusk": hhmm(local(dusk)),
         }
+        if cls == "bright" and not evening:
+            nights[day.isoformat()]["skip"] = True  # bright Moon and no Mars, Jupiter or Saturn
         if planets:
             nights[day.isoformat()]["planets"] = planets
         if evening:

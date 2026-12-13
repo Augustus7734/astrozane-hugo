@@ -1,7 +1,7 @@
 ---
 title: "Stargazing Calendar 2027: Best Nights for a Star Party in Tucson and Phoenix"
 linkTitle: "Stargazing Calendar 2027"
-description: "Every night of 2027 from Tucson, marked by how dark the evening sky is: dark nights for the Milky Way and galaxies, Moon nights for planets and craters, the best weekends and Thursdays for a star party, and the nights already booked."
+description: "Every night of 2027 from Tucson, marked by how dark the evening sky is: dark nights for the Milky Way and galaxies, crescent and Moon nights for the Moon's craters, the best weekends and Thursdays for a star party, and the nights already booked."
 layout: "single"
 url: "/astronomy/starparties/calendar/"
 images: ["/images/starparty-hero-wide.jpg"]
@@ -12,7 +12,7 @@ zl_breadcrumb:
   - {name: "Stargazing Calendar 2027", url: "/astronomy/starparties/calendar/"}
 zl_faq:
   - q: "When are the best nights for stargazing in Tucson in 2027?"
-    a: "The darkest evenings fall in the week around each new Moon. In 2027 the new Moons are on January 7, February 6, March 8, April 6, May 6, June 4, July 3, August 2, August 31, September 29, October 29, November 27 and December 27. For first-timers, the nights a few days after each new Moon are just as good: the Moon is up early as a crescent or half Moon, and its craters and the planets are easy to see. The calendar on this page marks Zane Landers' top picks for a star party with a red outline."
+    a: "The darkest evenings fall in the week around each new Moon. In 2027 the new Moons are on January 7, February 6, March 8, April 6, May 6, June 4, July 3, August 2, August 31, September 29, October 29, November 27 and December 27. For first-timers, the best nights are a few days after each new Moon, when a crescent Moon shows off its craters early in the evening and the sky is still dark enough for nebulae and galaxies, so you get both. The calendar on this page marks Zane Landers' top picks for a star party with a red outline."
   - q: "What is the best time of year for stargazing in Arizona?"
     a: "October through May is the most reliable stretch: the air is dry, the nights are long, and in Tucson it's fully dark by about 7 pm in winter and 9 pm by late May. Early June is usually clear, but it isn't fully dark until after 9 pm. The summer monsoon, roughly late June through mid-September, brings afternoon and evening thunderstorms. Storms often clear by evening, but August and September bookings should have a backup date. That's why Zane Landers books star parties from January to May and from August to December. June and July are by request only: late sunsets and monsoon storms together leave too few good nights."
   - q: "When can you see Saturn, Jupiter and Mars in the same evening in 2027?"
@@ -22,7 +22,7 @@ zl_faq:
   - q: "What time does it get dark in Tucson?"
     a: "Fully dark, meaning the end of astronomical twilight, comes at about 6:45 to 7:20 pm from November through January, about 7:40 pm in early March, about 8:30 pm by late April, and just after 9 pm in June and July. It moves back to about 7:30 pm by late September and 7 pm by mid-October. Arizona doesn't use daylight saving time, so these times don't jump in March or November. The Moon and bright planets are visible well before full dark."
   - q: "When is the full Moon in 2027?"
-    a: "In Arizona time, the 2027 full Moons are on January 22, February 20, March 22, April 20, May 20, June 18, July 18, August 17, September 15, October 15, November 13 and December 13. Through a telescope the Moon looks its best a few days before or after full, when shadows along the edge of the lit part show the craters and mountains in relief. Full Moon nights are bright, so they're better for the Moon and planets than for faint galaxies and nebulae."
+    a: "In Arizona time, the 2027 full Moons are on January 22, February 20, March 22, April 20, May 20, June 18, July 18, August 17, September 15, October 15, November 13 and December 13. Through a telescope the Moon looks its best from a crescent to a few days past first quarter, when shadows along the edge of the lit part show the craters and mountains in relief. Around full Moon it looks flat and glaring, and faint galaxies and nebulae are washed out, so full Moon nights are best for the planets."
   - q: "When is Mars closest to Earth in 2027?"
     a: "Mars is at opposition on February 19, 2027, and closest to Earth on February 20, about 63 million miles away. Mars oppositions come only about every 26 months: the last was in January 2025 and the next is in March 2029. This one is a distant opposition, so Mars looks smaller than at its best, about 14 arcseconds across, but from Tucson it climbs to about 73 degrees, close to overhead, where the air is steadiest. It stays bright in the evening sky through spring, and it's a highlight of Zane Landers' February star parties."
   - q: "When is Jupiter at its best in 2027?"
@@ -59,13 +59,15 @@ zl_faq:
     a: "The Ring Nebula in Lyra is up in the evening from June to early December, and it's highest after dark in August. It's the glowing shell of gas thrown off by a dying star, small but bright, and it shows its ring shape clearly in a telescope, even on nights with some moonlight. July through September is monsoon season in Tucson, so a backup date is a good idea in those months. It's a regular stop on Zane Landers' summer and fall star parties."
   - q: "When can you see the Hercules Cluster from Tucson?"
     a: "The Great Hercules Cluster, also called M13, is in the evening sky from late April through early November, and it's highest after dark in July. It's a ball of several hundred thousand stars, the finest globular cluster for most of the Northern Hemisphere, and a telescope resolves its edges into individual stars. It's a summer favorite on Zane Landers' star parties."
+  - q: "Can you go stargazing during a full Moon?"
+    a: "Yes, but it changes what's worth looking at. For the few nights around full Moon, from about 85% lit before full to 85% after, moonlight washes out the Milky Way, faint nebulae and galaxies, and the Moon itself looks flat because there are no shadows to show its craters. Those are planet nights: Jupiter, Mars and Saturn look just as sharp under a full Moon. A waxing Moon 35% to 85% lit is great for craters and planets, a crescent under 35% still leaves the sky dark enough for nebulae and galaxies, and after full Moon the sky stays dark for a whole star party once the Moon rises two hours or more after full dark. In summer and fall that takes a thinner Moon than in winter and spring, because it gets dark later and the waning Moon rises only a little later each night. On Zane Landers' stargazing calendar, bright Moon nights with no planets up are crossed out as not recommended."
   - q: "Which nights can I book for a star party in 2027?"
     a: "Any night that isn't greyed out or crossed out on the calendar, from January to May and from August to December. Weeknights work as well as weekends. June and July are by request only, because it isn't fully dark until after 9 pm and monsoon storms cancel a lot of nights. Tap any open night on the calendar to ask Zane Landers about it."
   - q: "What happens if it's cloudy?"
     a: "Zane Landers watches the forecast in the days before, and a cloudy night is moved to another date at no charge. It's a good idea to pick a backup date when you book, especially in August and September."
 ---
 
-The best nights to stargaze in 2027 fall around each new Moon, when the evening sky is dark enough for the Milky Way, nebulae and galaxies. The easiest nights for first-timers come a few days later, when a crescent or half Moon and the planets are up right after sunset. This calendar shows every night of 2027 from Tucson, which nights I recommend for a star party, and which are already booked.
+The best nights to stargaze in 2027 fall around each new Moon, when the evening sky is dark enough for the Milky Way, nebulae and galaxies. The best nights for first-timers come a few days after each new Moon, when a crescent Moon shows off its craters early in the evening and the sky is still dark enough for nebulae and galaxies, so you get both. This calendar shows every night of 2027 from Tucson, which nights I recommend for a star party, and which are already booked.
 
 {{< book-cta title="Found a night you like?" text="Tap any open night on the calendar to see what's up that night, then email me about it with the date already filled in. Add your group size and where you will be, and I will reply with what is in the sky that night and a firm quote." subject="Star party" link="/astronomy/starparties/pricing/" linktext="See prices" >}}
 
@@ -115,10 +117,12 @@ Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lod
 
 ## How to pick a night
 
-- **Dark-sky nights** (violet) are best for the Milky Way, star clusters, nebulae and galaxies, and for night vision.
-- **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
+- **Dark-sky nights** (violet) are best for the Milky Way, star clusters, nebulae and galaxies, and for night vision. They include the evenings with a thin crescent under 15% lit, and the evenings after full Moon when the Moon stays below the horizon for at least two hours after full dark, enough for a whole star party.
+- **Crescent Moon nights** (half violet, half lilac) have a waxing crescent 15% to 35% lit: its craters are sharp early in the evening, and the sky is still dark enough for star clusters, nebulae and galaxies. They're the best nights for first-timers: the Moon and faint objects in one evening.
+- **Moon nights** (pale lilac) have a waxing Moon 35% to 85% lit, up right after sunset, or a waning Moon that rises within two hours of full dark. The Moon's craters and mountains still look great, but faint galaxies and nebulae are dimmed, so there's no need to drive to a dark site. They suit big, casual crowds where the Moon is the main event.
+- **Bright Moon nights** (faint lilac) are the few evenings around full Moon, when it's more than about 85% lit and up during the evening. The Moon itself is flat and glaring and faint objects are washed out, so they're only worth it for the planets. Bright Moon nights with no planets up are crossed out as not recommended.
 - **Planets** (colored dots): red for Mars, tan for Jupiter and gold for Saturn on the evenings they're well up. A white dot marks Venus, which is low in the west for a short while after sunset.
-- **Best weekends, top Thursdays and Valentine's Day** (red outline) are the nights I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
+- **Best weekends, top Thursdays and Valentine's Day** (red outline) are the nights I would choose. A best weekend is a Friday and Saturday that are both dark or crescent nights, or a Moon weekend with the Moon up on Friday, and top Thursdays are dark or crescent nights, a couple a month. None of them fall on a bright Moon night or a night that's already booked. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
 - **Booked nights** are greyed out, and nights I'm not available are crossed out. Nights I'm away at the Texas Star Party or Okie-Tex, and the Grand Canyon and Oregon star parties, link to those star parties. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets. Star parties at other venues, like Aridus Wine Co. in Willcox on February 13, link to the venue.
 
 ## Common questions

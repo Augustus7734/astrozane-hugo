@@ -29,13 +29,13 @@
 {{- $mailBody := "Hi Zane,\n\nDate: %s\nGroup size:\nLocation:\n\n" -}}
 {{- $year := $sky.year -}}
 {{- $open := int (.Get "open" | default 5) -}}
-{{- $labels := dict "dark" "Dark sky" "moon" "Moon night" "bright" "Bright Moon" "late" "Dark early, Moon later" -}}
+{{- $labels := dict "dark" "Dark sky" "crescent" "Crescent Moon" "moon" "Moon night" "bright" "Bright Moon" "late" "Dark early, Moon later" -}}
 <div class="sc">
 <ul class="sc-legend" aria-label="Key">
   <li><span class="sc-sw sc-dark"></span>Dark sky: Milky Way, nebulae, galaxies</li>
+  <li><span class="sc-sw sc-crescent"></span>Crescent Moon: craters, and still dark enough for nebulae and galaxies</li>
   <li><span class="sc-sw sc-moon"></span>Moon night: craters and planets, great for first-timers</li>
-  <li><span class="sc-sw sc-late"></span>Dark early, Moon rises later</li>
-  <li><span class="sc-sw sc-bright"></span>Bright Moon</li>
+  <li><span class="sc-sw sc-bright"></span>Bright Moon: planets</li>
   <li><span class="sc-dot sc-dot-r"></span>Mars</li>
   <li><span class="sc-dot sc-dot-j"></span>Jupiter</li>
   <li><span class="sc-dot sc-dot-s"></span>Saturn</li>
@@ -68,7 +68,8 @@
 {{- range $d := seq $days }}
 {{- $date := printf "%d-%02d-%02d" $year $m $d }}
 {{- $n := index $sky.nights $date }}
-{{- $isAway := in $away $date }}
+{{- $isSkip := and $n.skip (not (in $booked $date)) (not (in $away $date)) }}
+{{- $isAway := or (in $away $date) $isSkip }}
 {{- $isBooked := and (in $booked $date) (not $isAway) }}
 {{- $open := and (not $isBooked) (not $isAway) }}
 {{- $tag := "" }}
@@ -77,7 +78,7 @@
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
 {{- $ev := $n.evening | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }}{{ with index $venues $date }} Star party with {{ .name }}{{ with .where }} in {{ . }}{{ end }}.{{ else }} Booked.{{ end }}{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }}{{ with index $venues $date }} Star party with {{ .name }}{{ with .where }} in {{ . }}{{ end }}.{{ else }} Booked.{{ end }}{{ end }}{{ end }}{{ if $isAway }} Not available{{ if $isSkip }}: bright Moon and no planets up{{ end }}{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
 {{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}</span>{{ end }}
@@ -133,7 +134,7 @@
 .sc .sc-cal td.sc-dark,.sc-sw.sc-dark{background:var(--sc-dark)!important}
 .sc .sc-cal td.sc-moon,.sc-sw.sc-moon{background:var(--sc-moon)!important}
 .sc .sc-cal td.sc-bright,.sc-sw.sc-bright{background:var(--sc-bright)!important}
-.sc .sc-cal td.sc-late,.sc-sw.sc-late{background:linear-gradient(135deg,var(--sc-dark) 50%,var(--sc-moon) 50%)!important}
+.sc .sc-cal td.sc-late,.sc-sw.sc-late,.sc .sc-cal td.sc-crescent,.sc-sw.sc-crescent{background:linear-gradient(135deg,var(--sc-dark) 50%,var(--sc-moon) 50%)!important}
 .sc-pick{box-shadow:inset 0 0 0 2px #CF3B33}
 .sc-pick-sw{box-shadow:inset 0 0 0 2px #CF3B33}
 .sc .sc-cal td.sc-booked,.sc-booked-sw{background:repeating-linear-gradient(135deg,rgba(128,128,128,.38) 0 5px,rgba(128,128,128,.22) 5px 10px)!important}

@@ -74,7 +74,7 @@ nights:
     evening:
     - Saturn
     moon: 4
-    note: No Moon in the evening
+    note: Thin crescent Moon, moon sets 7:24 pm
     sky: dark
     waxing: true
   '2027-01-10':
@@ -82,8 +82,8 @@ nights:
     evening:
     - Saturn
     moon: 9
-    note: Moon sets 8:21 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 8:21 pm
+    sky: dark
     waxing: true
   '2027-01-11':
     dusk: 7:04 pm
@@ -91,7 +91,7 @@ nights:
     - Saturn
     moon: 15
     note: Moon sets 9:17 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-01-12':
     dusk: 7:05 pm
@@ -99,7 +99,7 @@ nights:
     - Saturn
     moon: 23
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-01-13':
     dusk: 7:06 pm
@@ -107,7 +107,7 @@ nights:
     - Saturn
     moon: 32
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-01-14':
     dusk: 7:06 pm
@@ -192,8 +192,8 @@ nights:
     - Jupiter
     - Saturn
     moon: 96
-    note: Dark until 7:36 pm
-    sky: late
+    note: Moon rises 7:36 pm
+    sky: bright
     waxing: false
   '2027-01-24':
     dusk: 7:14 pm
@@ -201,8 +201,8 @@ nights:
     - Jupiter
     - Saturn
     moon: 91
-    note: Dark until 8:45 pm
-    sky: late
+    note: Moon rises 8:45 pm
+    sky: bright
     waxing: false
   '2027-01-25':
     dusk: 7:15 pm
@@ -210,8 +210,8 @@ nights:
     - Jupiter
     - Saturn
     moon: 83
-    note: Dark until 9:51 pm
-    sky: late
+    note: Moon rises 9:51 pm
+    sky: dark
     waxing: false
   '2027-01-26':
     dusk: 7:16 pm
@@ -347,8 +347,8 @@ nights:
     - Jupiter
     - Saturn
     moon: 6
-    note: Moon sets 8:09 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 8:09 pm
+    sky: dark
     waxing: true
   '2027-02-09':
     dusk: 7:27 pm
@@ -357,8 +357,8 @@ nights:
     - Jupiter
     - Saturn
     moon: 11
-    note: Moon sets 9:06 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 9:06 pm
+    sky: dark
     waxing: true
   '2027-02-10':
     dusk: 7:28 pm
@@ -370,7 +370,7 @@ nights:
     - Jupiter at its brightest
     moon: 18
     note: Moon sets 10:04 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-02-11':
     dusk: 7:29 pm
@@ -380,7 +380,7 @@ nights:
     - Saturn
     moon: 27
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-02-12':
     dusk: 7:29 pm
@@ -491,8 +491,8 @@ nights:
     - Mars
     - Jupiter
     moon: 94
-    note: Dark until 8:34 pm
-    sky: late
+    note: Moon rises 8:34 pm
+    sky: bright
     waxing: false
   '2027-02-23':
     dusk: 7:38 pm
@@ -500,8 +500,8 @@ nights:
     - Mars
     - Jupiter
     moon: 87
-    note: Dark until 9:39 pm
-    sky: late
+    note: Moon rises 9:39 pm
+    sky: bright
     waxing: false
   '2027-02-24':
     dusk: 7:39 pm
@@ -630,7 +630,7 @@ nights:
     - Mars
     - Jupiter
     moon: 3
-    note: No Moon in the evening
+    note: Thin crescent Moon, moon sets 7:58 pm
     sky: dark
     waxing: true
   '2027-03-10':
@@ -639,8 +639,8 @@ nights:
     - Mars
     - Jupiter
     moon: 8
-    note: Moon sets 8:59 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 8:59 pm
+    sky: dark
     waxing: true
   '2027-03-11':
     dusk: 7:50 pm
@@ -649,7 +649,7 @@ nights:
     - Jupiter
     moon: 15
     note: Moon sets 10:03 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-03-12':
     dusk: 7:51 pm
@@ -658,7 +658,7 @@ nights:
     - Jupiter
     moon: 23
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-03-13':
     dusk: 7:51 pm
@@ -669,7 +669,7 @@ nights:
     - Moon passes the Pleiades
     moon: 33
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-03-14':
     dusk: 7:52 pm
@@ -766,8 +766,8 @@ nights:
     - Mars
     - Jupiter
     moon: 96
-    note: Dark until 8:23 pm
-    sky: late
+    note: Moon rises 8:23 pm
+    sky: bright
     waxing: false
   '2027-03-24':
     dusk: 8:00 pm
@@ -775,8 +775,8 @@ nights:
     - Mars
     - Jupiter
     moon: 91
-    note: Dark until 9:28 pm
-    sky: late
+    note: Moon rises 9:28 pm
+    sky: bright
     waxing: false
   '2027-03-25':
     dusk: 8:01 pm
@@ -784,8 +784,8 @@ nights:
     - Mars
     - Jupiter
     moon: 85
-    note: Dark until 10:31 pm
-    sky: late
+    note: Moon rises 10:31 pm
+    sky: dark
     waxing: false
   '2027-03-26':
     dusk: 8:01 pm
@@ -916,8 +916,8 @@ nights:
     - Mars
     - Jupiter
     moon: 6
-    note: Moon sets 8:59 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 8:59 pm
+    sky: dark
     waxing: true
   '2027-04-09':
     dusk: 8:13 pm
@@ -927,8 +927,8 @@ nights:
     events:
     - Moon passes the Pleiades
     moon: 12
-    note: Moon sets 10:07 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 10:07 pm
+    sky: dark
     waxing: true
   '2027-04-10':
     dusk: 8:14 pm
@@ -937,7 +937,7 @@ nights:
     - Jupiter
     moon: 20
     note: Moon sets 11:14 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-04-11':
     dusk: 8:15 pm
@@ -946,7 +946,7 @@ nights:
     - Jupiter
     moon: 30
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-04-12':
     dusk: 8:16 pm
@@ -1052,8 +1052,8 @@ nights:
     events:
     - Lyrid meteors
     moon: 95
-    note: Dark until 9:17 pm
-    sky: late
+    note: Moon rises 9:17 pm
+    sky: bright
     waxing: false
   '2027-04-23':
     dusk: 8:26 pm
@@ -1061,8 +1061,8 @@ nights:
     - Mars
     - Jupiter
     moon: 89
-    note: Dark until 10:17 pm
-    sky: late
+    note: Moon rises 10:17 pm
+    sky: bright
     waxing: false
   '2027-04-24':
     dusk: 8:27 pm
@@ -1070,8 +1070,8 @@ nights:
     - Mars
     - Jupiter
     moon: 82
-    note: Dark until 11:11 pm
-    sky: late
+    note: Moon rises 11:11 pm
+    sky: dark
     waxing: false
   '2027-04-25':
     dusk: 8:28 pm
@@ -1193,7 +1193,7 @@ nights:
     - Mars
     - Jupiter
     moon: 4
-    note: No Moon in the evening
+    note: Thin crescent Moon, moon sets 9:01 pm
     sky: dark
     waxing: true
   '2027-05-08':
@@ -1202,8 +1202,8 @@ nights:
     - Mars
     - Jupiter
     moon: 10
-    note: Moon sets 10:06 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 10:06 pm
+    sky: dark
     waxing: true
   '2027-05-09':
     dusk: 8:42 pm
@@ -1212,7 +1212,7 @@ nights:
     - Jupiter
     moon: 18
     note: Moon sets 11:05 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-05-10':
     dusk: 8:43 pm
@@ -1221,7 +1221,7 @@ nights:
     - Jupiter
     moon: 27
     note: Moon up all evening
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-05-11':
     dusk: 8:44 pm
@@ -1324,8 +1324,8 @@ nights:
     - Mars
     - Jupiter
     moon: 97
-    note: Dark until 9:02 pm
-    sky: late
+    note: Moon rises 9:02 pm
+    sky: bright
     waxing: false
   '2027-05-22':
     dusk: 8:55 pm
@@ -1333,8 +1333,8 @@ nights:
     - Mars
     - Jupiter
     moon: 93
-    note: Dark until 9:53 pm
-    sky: late
+    note: Moon rises 9:53 pm
+    sky: bright
     waxing: false
   '2027-05-23':
     dusk: 8:56 pm
@@ -1342,8 +1342,8 @@ nights:
     - Mars
     - Jupiter
     moon: 87
-    note: Dark until 10:37 pm
-    sky: late
+    note: Moon rises 10:37 pm
+    sky: bright
     waxing: false
   '2027-05-24':
     dusk: 8:57 pm
@@ -1351,8 +1351,8 @@ nights:
     - Mars
     - Jupiter
     moon: 80
-    note: Dark until 11:16 pm
-    sky: late
+    note: Moon rises 11:16 pm
+    sky: dark
     waxing: false
   '2027-05-25':
     dusk: 8:58 pm
@@ -1360,8 +1360,8 @@ nights:
     - Mars
     - Jupiter
     moon: 72
-    note: Dark until 11:49 pm
-    sky: late
+    note: Moon rises 11:49 pm
+    sky: dark
     waxing: false
   '2027-05-26':
     dusk: 8:59 pm
@@ -1475,8 +1475,8 @@ nights:
     - Mars
     - Jupiter
     moon: 8
-    note: Moon sets 9:48 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 9:48 pm
+    sky: dark
     waxing: true
   '2027-06-07':
     dusk: 9:08 pm
@@ -1485,7 +1485,7 @@ nights:
     - Jupiter
     moon: 16
     note: Moon sets 10:35 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-06-08':
     dusk: 9:09 pm
@@ -1496,7 +1496,7 @@ nights:
     - Moon near Jupiter
     moon: 25
     note: Moon sets 11:14 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-06-09':
     dusk: 9:09 pm
@@ -1604,8 +1604,8 @@ nights:
     evening:
     - Mars
     moon: 96
-    note: Dark until 9:14 pm
-    sky: late
+    note: Moon rises 9:14 pm
+    sky: bright
     waxing: false
   '2027-06-21':
     dusk: 9:14 pm
@@ -1614,40 +1614,40 @@ nights:
     events:
     - Shortest night of the year
     moon: 91
-    note: Dark until 9:49 pm
-    sky: late
+    note: Moon rises 9:49 pm
+    sky: bright
     waxing: false
   '2027-06-22':
     dusk: 9:14 pm
     evening:
     - Mars
     moon: 85
-    note: Dark until 10:20 pm
-    sky: late
+    note: Moon rises 10:20 pm
+    sky: dark
     waxing: false
   '2027-06-23':
     dusk: 9:14 pm
     evening:
     - Mars
     moon: 78
-    note: Dark until 10:48 pm
-    sky: late
+    note: Moon rises 10:48 pm
+    sky: dark
     waxing: false
   '2027-06-24':
     dusk: 9:14 pm
     evening:
     - Mars
     moon: 70
-    note: Dark until 11:14 pm
-    sky: late
+    note: Moon rises 11:14 pm
+    sky: dark
     waxing: false
   '2027-06-25':
     dusk: 9:14 pm
     evening:
     - Mars
     moon: 60
-    note: Dark until 11:40 pm
-    sky: late
+    note: Moon rises 11:40 pm
+    sky: dark
     waxing: false
   '2027-06-26':
     dusk: 9:14 pm
@@ -1656,8 +1656,8 @@ nights:
     events:
     - Last quarter
     moon: 50
-    note: Dark until 12:07 am
-    sky: late
+    note: Moon rises 12:07 am
+    sky: dark
     waxing: false
   '2027-06-27':
     dusk: 9:14 pm
@@ -1738,8 +1738,8 @@ nights:
     evening:
     - Mars
     moon: 13
-    note: Moon sets 9:46 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 9:46 pm
+    sky: dark
     waxing: true
   '2027-07-07':
     dusk: 9:13 pm
@@ -1747,7 +1747,7 @@ nights:
     - Mars
     moon: 22
     note: Moon sets 10:20 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-07-08':
     dusk: 9:12 pm
@@ -1755,7 +1755,7 @@ nights:
     - Mars
     moon: 33
     note: Moon sets 10:50 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-07-09':
     dusk: 9:12 pm
@@ -1801,24 +1801,28 @@ nights:
     dusk: 9:09 pm
     moon: 89
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-07-15':
     dusk: 9:08 pm
     moon: 94
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-07-16':
     dusk: 9:08 pm
     moon: 98
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-07-17':
     dusk: 9:07 pm
     moon: 100
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-07-18':
@@ -1827,57 +1831,61 @@ nights:
     - Full Moon
     moon: 100
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-07-19':
     dusk: 9:06 pm
     moon: 98
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-07-20':
     dusk: 9:05 pm
     moon: 94
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-07-21':
     dusk: 9:04 pm
     moon: 89
-    note: Dark until 9:18 pm
-    sky: late
+    note: Moon rises 9:18 pm
+    skip: true
+    sky: bright
     waxing: false
   '2027-07-22':
     dusk: 9:03 pm
     moon: 83
-    note: Dark until 9:43 pm
-    sky: late
+    note: Moon rises 9:43 pm
+    sky: dark
     waxing: false
   '2027-07-23':
     dusk: 9:02 pm
     moon: 75
-    note: Dark until 10:09 pm
-    sky: late
+    note: Moon rises 10:09 pm
+    sky: dark
     waxing: false
   '2027-07-24':
     dusk: 9:01 pm
     moon: 66
-    note: Dark until 10:37 pm
-    sky: late
+    note: Moon rises 10:37 pm
+    sky: dark
     waxing: false
   '2027-07-25':
     dusk: 9:00 pm
     moon: 56
-    note: Dark until 11:07 pm
-    sky: late
+    note: Moon rises 11:07 pm
+    sky: dark
     waxing: false
   '2027-07-26':
     dusk: 8:59 pm
     events:
     - Last quarter
     moon: 45
-    note: Dark until 11:42 pm
-    sky: late
+    note: Moon rises 11:42 pm
+    sky: dark
     waxing: false
   '2027-07-27':
     dusk: 8:59 pm
@@ -1943,13 +1951,13 @@ nights:
     dusk: 8:49 pm
     moon: 19
     note: Moon sets 9:20 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-08-06':
     dusk: 8:48 pm
     moon: 29
     note: Moon sets 9:52 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-08-07':
     dusk: 8:46 pm
@@ -1989,24 +1997,28 @@ nights:
     - Perseid meteors
     moon: 85
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-08-13':
     dusk: 8:39 pm
     moon: 91
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-08-14':
     dusk: 8:37 pm
     moon: 96
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-08-15':
     dusk: 8:36 pm
     moon: 99
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-08-16':
@@ -2023,51 +2035,55 @@ nights:
     - Full Moon
     moon: 99
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-08-18':
     dusk: 8:32 pm
     moon: 97
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-08-19':
     dusk: 8:31 pm
     moon: 93
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-08-20':
     dusk: 8:29 pm
     moon: 87
-    note: Dark until 8:40 pm
-    sky: late
+    note: Moon rises 8:40 pm
+    skip: true
+    sky: bright
     waxing: false
   '2027-08-21':
     dusk: 8:28 pm
     moon: 79
-    note: Dark until 9:09 pm
-    sky: late
+    note: Moon rises 9:09 pm
+    sky: dark
     waxing: false
   '2027-08-22':
     dusk: 8:27 pm
     moon: 70
-    note: Dark until 9:42 pm
-    sky: late
+    note: Moon rises 9:42 pm
+    sky: dark
     waxing: false
   '2027-08-23':
     dusk: 8:25 pm
     moon: 60
-    note: Dark until 10:21 pm
-    sky: late
+    note: Moon rises 10:21 pm
+    sky: dark
     waxing: false
   '2027-08-24':
     dusk: 8:24 pm
     events:
     - Last quarter
     moon: 50
-    note: Dark until 11:06 pm
-    sky: late
+    note: Moon rises 11:06 pm
+    sky: dark
     waxing: false
   '2027-08-25':
     dusk: 8:22 pm
@@ -2129,19 +2145,19 @@ nights:
     dusk: 8:09 pm
     moon: 15
     note: Moon sets 8:23 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-09-04':
     dusk: 8:08 pm
     moon: 24
     note: Moon sets 8:59 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-09-05':
     dusk: 8:06 pm
     moon: 34
     note: Moon sets 9:40 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-09-06':
     dusk: 8:05 pm
@@ -2179,24 +2195,28 @@ nights:
     dusk: 7:58 pm
     moon: 87
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-09-12':
     dusk: 7:56 pm
     moon: 93
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-09-13':
     dusk: 7:55 pm
     moon: 97
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-09-14':
     dusk: 7:53 pm
     moon: 99
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: true
   '2027-09-15':
@@ -2205,45 +2225,49 @@ nights:
     - Full Moon
     moon: 100
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-09-16':
     dusk: 7:50 pm
     moon: 99
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-09-17':
     dusk: 7:49 pm
     moon: 95
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-09-18':
     dusk: 7:47 pm
     moon: 90
     note: Moon up all evening
+    skip: true
     sky: bright
     waxing: false
   '2027-09-19':
     dusk: 7:46 pm
     moon: 83
-    note: Dark until 8:21 pm
-    sky: late
+    note: Moon rises 8:21 pm
+    sky: dark
     waxing: false
   '2027-09-20':
     dusk: 7:45 pm
     events:
     - Moon covers Pleiades stars around 9:40 pm
     moon: 74
-    note: Dark until 9:05 pm
-    sky: late
+    note: Moon rises 9:05 pm
+    sky: dark
     waxing: false
   '2027-09-21':
     dusk: 7:43 pm
     moon: 65
-    note: Dark until 9:56 pm
-    sky: late
+    note: Moon rises 9:56 pm
+    sky: dark
     waxing: false
   '2027-09-22':
     dusk: 7:42 pm
@@ -2334,8 +2358,8 @@ nights:
     evening:
     - Saturn
     moon: 11
-    note: Moon sets 7:33 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 7:33 pm
+    sky: dark
     waxing: true
   '2027-10-03':
     dusk: 7:27 pm
@@ -2343,7 +2367,7 @@ nights:
     - Saturn
     moon: 19
     note: Moon sets 8:17 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-10-04':
     dusk: 7:26 pm
@@ -2351,7 +2375,7 @@ nights:
     - Saturn
     moon: 28
     note: Moon sets 9:07 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-10-05':
     dusk: 7:24 pm
@@ -2470,24 +2494,24 @@ nights:
     evening:
     - Saturn
     moon: 86
-    note: Dark until 7:53 pm
-    sky: late
+    note: Moon rises 7:53 pm
+    sky: bright
     waxing: false
   '2027-10-19':
     dusk: 7:08 pm
     evening:
     - Saturn
     moon: 78
-    note: Dark until 8:50 pm
-    sky: late
+    note: Moon rises 8:50 pm
+    sky: dark
     waxing: false
   '2027-10-20':
     dusk: 7:07 pm
     evening:
     - Saturn
     moon: 68
-    note: Dark until 9:53 pm
-    sky: late
+    note: Moon rises 9:53 pm
+    sky: dark
     waxing: false
   '2027-10-21':
     dusk: 7:06 pm
@@ -2588,8 +2612,8 @@ nights:
     evening:
     - Saturn
     moon: 14
-    note: Moon sets 7:49 pm
-    sky: moon
+    note: Thin crescent Moon, moon sets 7:49 pm
+    sky: dark
     waxing: true
   '2027-11-02':
     dusk: 6:55 pm
@@ -2597,7 +2621,7 @@ nights:
     - Saturn
     moon: 21
     note: Moon sets 8:45 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-11-03':
     dusk: 6:55 pm
@@ -2605,7 +2629,7 @@ nights:
     - Saturn
     moon: 29
     note: Moon sets 9:43 pm
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-11-04':
     dusk: 6:54 pm
@@ -2740,10 +2764,10 @@ nights:
     evening:
     - Saturn
     moon: 89
-    note: Dark until 7:45 pm
+    note: Moon rises 7:45 pm
     planets:
     - Venus
-    sky: late
+    sky: bright
     waxing: false
   '2027-11-17':
     dusk: 6:47 pm
@@ -2752,10 +2776,10 @@ nights:
     events:
     - Leonid meteors
     moon: 81
-    note: Dark until 8:53 pm
+    note: Moon rises 8:53 pm
     planets:
     - Venus
-    sky: late
+    sky: dark
     waxing: false
   '2027-11-18':
     dusk: 6:47 pm
@@ -2888,10 +2912,10 @@ nights:
     events:
     - Uranus at its brightest
     moon: 9
-    note: Moon sets 7:31 pm
+    note: Thin crescent Moon, moon sets 7:31 pm
     planets:
     - Venus
-    sky: moon
+    sky: dark
     waxing: true
   '2027-12-01':
     dusk: 6:45 pm
@@ -2901,7 +2925,7 @@ nights:
     note: Moon sets 8:29 pm
     planets:
     - Venus
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-12-02':
     dusk: 6:45 pm
@@ -2911,7 +2935,7 @@ nights:
     note: Moon sets 9:27 pm
     planets:
     - Venus
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-12-03':
     dusk: 6:45 pm
@@ -2921,7 +2945,7 @@ nights:
     note: Moon up all evening
     planets:
     - Venus
-    sky: moon
+    sky: crescent
     waxing: true
   '2027-12-04':
     dusk: 6:45 pm
@@ -3046,20 +3070,20 @@ nights:
     evening:
     - Saturn
     moon: 92
-    note: Dark until 7:49 pm
+    note: Moon rises 7:49 pm
     planets:
     - Venus
-    sky: late
+    sky: bright
     waxing: false
   '2027-12-16':
     dusk: 6:48 pm
     evening:
     - Saturn
     moon: 85
-    note: Dark until 9:01 pm
+    note: Moon rises 9:01 pm
     planets:
     - Venus
-    sky: late
+    sky: dark
     waxing: false
   '2027-12-17':
     dusk: 6:48 pm
@@ -3194,7 +3218,7 @@ nights:
     evening:
     - Saturn
     moon: 5
-    note: No Moon in the evening
+    note: Thin crescent Moon, moon sets 7:17 pm
     planets:
     - Venus
     sky: dark
@@ -3206,10 +3230,10 @@ nights:
     events:
     - Moon near Venus
     moon: 9
-    note: Moon sets 8:14 pm
+    note: Thin crescent Moon, moon sets 8:14 pm
     planets:
     - Venus
-    sky: moon
+    sky: dark
     waxing: true
   '2027-12-31':
     dusk: 6:56 pm
@@ -3219,7 +3243,7 @@ nights:
     note: Moon sets 9:09 pm
     planets:
     - Venus
-    sky: moon
+    sky: crescent
     waxing: true
 place: Tucson, Arizona
 year: 2027

@@ -35,7 +35,7 @@ h1{font-size:19px;margin:2px 0 10px;font-weight:700}
 .now{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;gap:12px;align-items:flex-start}
 .sw{width:42px;height:42px;border-radius:8px;flex:none;border:1px solid var(--line)}
 .dark{background:var(--dark)}.moon{background:var(--moon)}.bright{background:var(--bright)}
-.late{background:linear-gradient(135deg,var(--dark) 50%,var(--moon) 50%)}
+.late,.crescent{background:linear-gradient(135deg,var(--dark) 50%,var(--moon) 50%)}
 .now b{font-size:17px;display:block}
 .now p{margin:3px 0 0;color:var(--mute);font-size:14px}
 .tag{display:inline-block;margin-top:6px;font-size:12px;font-weight:700;color:var(--accent)}
@@ -70,11 +70,12 @@ li .p{color:var(--accent);font-weight:700;font-size:12px;flex:none}
   if(q.get('cta')==='off')document.getElementById('cta').style.display='none';
   var place=(q.get('place')||'').replace(/[^\w .,'-]/g,'').slice(0,40);
   if(place)document.getElementById('h').textContent="Tonight's sky over "+place;
-  var L={dark:'Dark sky',moon:'Moon night',late:'Dark early, Moon later',bright:'Bright Moon'};
+  var L={dark:'Dark sky',crescent:'Crescent Moon',moon:'Moon night',late:'Dark early, Moon later',bright:'Bright Moon'};
   var S={dark:'Best for the Milky Way, star clusters, nebulae and galaxies.',
-         moon:'The Moon’s craters and the bright planets, right after sunset.',
+         crescent:'A crescent Moon’s craters early on, and still dark enough for star clusters, nebulae and galaxies.',
+         moon:'The Moon’s craters and the bright planets. Faint galaxies and nebulae are dimmed.',
          late:'Dark in the early evening for faint objects, then the Moon rises.',
-         bright:'The Moon and bright planets look great; faint objects are washed out.'};
+         bright:'A nearly full Moon: a night for the bright planets. Faint objects are washed out.'};
   function az(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Phoenix',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
   function add(iso,n){var t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)}
   function nice(iso,long){return new Date(iso+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric'}).replace(',','')}

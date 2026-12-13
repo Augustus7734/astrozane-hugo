@@ -90,6 +90,7 @@ Larger groups run two hours or longer.
 | Option | Base price |
 |---|---|
 | Destination star party (Sedona, Flagstaff, Grand Canyon and beyond), up to 20 guests | From $600 |
+| [Valentine's Day 2027 star party for two](/astronomy/starparties/valentines-day/), Tucson area, February 14 only | $650, or $800 with the proposal add-on |
 | [Resorts, hotels, ranches and venues](/astronomy/starparties/venues/), a 2-hour evening for up to 40 guests | From $400 |
 
 ## What the price covers

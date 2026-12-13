@@ -63,6 +63,8 @@ A star party is a private, guided stargazing tour that comes to you. I'm Zane La
 
 **Now booking private events for January through May 2027 and August through December 2027.** June and July are by request only: it isn't fully dark until after 9 pm, and with monsoon storms on top of that, most nights don't work. The [2027 stargazing calendar](/astronomy/starparties/calendar/) shows the best nights and which dates are already taken.
 
+**Valentine's Day 2027:** one private star party for two on Sunday, February 14, with the Moon, Saturn, Jupiter and Mars all up. [See the Valentine's Day package](/astronomy/starparties/valentines-day/).
+
 {{< book-cta title="Check your date" subject="Tucson star party" link="/astronomy/starparties/pricing/" linktext="See all prices" >}}
 
 ## Made for Small Groups

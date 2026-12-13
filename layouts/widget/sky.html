@@ -72,10 +72,10 @@ li .p{color:var(--accent);font-weight:700;font-size:12px;flex:none}
   if(place)document.getElementById('h').textContent="Tonight's sky over "+place;
   var L={dark:'Dark sky',crescent:'Crescent Moon',moon:'Moon night',late:'Dark early, Moon later',bright:'Bright Moon'};
   var S={dark:'Best for the Milky Way, star clusters, nebulae and galaxies.',
-         crescent:'A crescent Moon’s craters early on, and still dark enough for star clusters, nebulae and galaxies.',
-         moon:'The Moon’s craters and the bright planets. Faint galaxies and nebulae are dimmed.',
+         crescent:'A crescent Moon’s craters early on, and still dark enough for star clusters, nebulae and galaxies. The best of both.',
+         moon:'The Moon’s craters and mountains. Faint galaxies and nebulae are dimmed.',
          late:'Dark in the early evening for faint objects, then the Moon rises.',
-         bright:'A nearly full Moon: a night for the bright planets. Faint objects are washed out.'};
+         bright:'A nearly full Moon: flat and glaring, and faint objects are washed out.'};
   function az(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Phoenix',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
   function add(iso,n){var t=new Date(iso+'T12:00:00Z');t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10)}
   function nice(iso,long){return new Date(iso+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric'}).replace(',','')}

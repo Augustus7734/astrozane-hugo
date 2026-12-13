@@ -3,6 +3,7 @@ title: "Current Telescopes"
 sidebar_hide: true
 layout: "single"
 url: "/astronomy/telescopes"
+description: "The telescopes Zane Landers observes with in Tucson: a hand-built 14.7-inch f/2.9 Dobsonian, a 6-inch f/4.3 Newtonian, a shared 30-inch Starsplitter and more, from 500+ owned."
 date: 2024-01-01
 ---
 

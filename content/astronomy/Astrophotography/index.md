@@ -3,6 +3,7 @@ title: "Astrophotography"
 weight: 6
 layout: "single"
 url: "/astronomy/astrophotography"
+description: "Astrophotography by Zane Landers from Arizona: nebulae, galaxies, supernova remnants and planets, many taken with smart telescopes he has reviewed for TelescopicWatch."
 date: 2024-01-01
 draft: false
 ---

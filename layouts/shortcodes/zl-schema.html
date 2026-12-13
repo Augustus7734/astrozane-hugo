@@ -22,6 +22,7 @@
   "description" .Page.Description
   "inLanguage" "en-US"
   "isPartOf" (dict "@id" (printf "%s/#website" $site))
+  "dateModified" (.Page.Lastmod.Format "2006-01-02")
 }}
 
 {{ with .Page.Params.zl_service }}

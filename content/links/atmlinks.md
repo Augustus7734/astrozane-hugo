@@ -2,6 +2,7 @@
 title: "Telescope Making Links"
 layout: "single"
 url: "/links/atmlinks/"
+description: "Telescope making links collected by Zane Landers: mirror making, coating, star testing, Dobsonian design resources, forums and a free telescope making library."
 ---
 
 ## Telescope Making Links

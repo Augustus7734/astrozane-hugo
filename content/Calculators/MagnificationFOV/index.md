@@ -11,6 +11,7 @@ zl_faq:
   - q: "What is the highest useful magnification for a telescope?"
     a: "A common rule of thumb is about 50x per inch of aperture, or 2x per millimeter. In practice the steadiness of the air limits most nights to around 200x to 300x, even with a large telescope, so a sharp view at lower power usually beats a blurry one at higher power."
 url: "/calculators/FOV"
+description: "Free telescope calculator: enter a telescope and eyepiece to get magnification, true field of view and exit pupil, and see the view of the Moon, Jupiter, M13, M82 or Andromeda."
 ---
 {{< fovcalc >}}
 ## How the numbers work

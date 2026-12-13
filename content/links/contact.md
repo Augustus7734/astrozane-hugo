@@ -2,6 +2,7 @@
 title: "Contact"
 layout: "single"
 url: "/links/contact/"
+description: "Contact Zane Landers in Tucson to book a star party, get telescope repair or setup help, or ask about writing and marketing work."
 ---
 ## Get in Touch
 

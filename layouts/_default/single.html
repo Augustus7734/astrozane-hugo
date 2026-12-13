@@ -1,0 +1,23 @@
+{{- /* astrozane.com copy of the Poison theme's single.html, with a "Last updated" line after the
+     content. The date is the last git commit that changed the page (enableGitInfo in hugo.toml). */ -}}
+{{ define "main" -}}
+<div class="post">
+  {{ partial "post/info.html" . }}
+  {{ .Content }}
+  {{ if not .Lastmod.IsZero }}
+  <p class="zl-updated" style="margin-top:2.5rem;font-size:.85rem;opacity:.7">Last updated <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "January 2, 2006" }}</time>.</p>
+  {{ end }}
+  {{ if (.Site.Params.listmonk) }}
+    {{ partial "post/listmonk_email_newsletters.html" . }}
+  {{ end }}
+  {{ partial "post/navigation.html" . }}
+  {{ if or (.Site.Params.remark42) (.Site.Config.Services.Disqus.Shortname) }}
+    {{ partial "post/comments.html" . }}
+  {{ end }}
+</div>
+{{- end }}
+{{ define "sidebar" }}
+  {{ if and (not .Params.hideToc) (not .Site.Params.hideToc) }}
+    {{ partial "table_of_contents.html" . }}
+  {{ end }}
+{{ end }}

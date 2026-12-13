@@ -99,7 +99,7 @@ Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lod
 - **Moon nights** (pale lilac) put the Moon's craters and the bright planets up right after sunset. They're great for families, first-timers and bigger groups.
 - **Planets** (colored dots): red for Mars, tan for Jupiter and gold for Saturn on the evenings they're well up. A white dot marks Venus, which is low in the west for a short while after sunset.
 - **Best weekends, top Thursdays and Valentine's Day** (red outline) are the nights I would choose. They match the [best nights list](/astronomy/starparties/venues/#best-nights-in-2027) on the venues page.
-- **Booked nights** are greyed out, and nights I'm not available are crossed out. Nights I'm away at the Texas Star Party or Okie-Tex, and the Grand Canyon and Oregon star parties, link to those star parties. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets.
+- **Booked nights** are greyed out, and nights I'm not available are crossed out. Nights I'm away at the Texas Star Party or Okie-Tex, and the Grand Canyon and Oregon star parties, link to those star parties. Everything else is open, weeknights included. Tap any open night to see what's in the sky and ask me about it. My ticketed stargazing nights at Mount Lemmon Lodge link to the Lodge's events calendar, where you can get tickets. Star parties at other venues, like Aridus Wine Co. in Willcox on February 13, link to the venue.
 
 ## Common questions
 

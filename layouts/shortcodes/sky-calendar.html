@@ -15,6 +15,7 @@
 {{- $away := site.Data.booked_dates.away | default slice -}}
 {{- $lodge := site.Data.booked_dates.lodge | default slice -}}
 {{- $lodgeURL := "https://mountlemmonlodge.com/mount-lemmon-event-calender/" -}}
+{{- $venues := dict }}{{ range site.Data.booked_dates.venues | default slice }}{{ $v := . }}{{ range .dates }}{{ $venues = merge $venues (dict . $v) }}{{ end }}{{ end -}}
 {{- $events := dict -}}
 {{- range site.Data.booked_dates.events | default slice }}{{ $ev := . }}{{ range .dates }}{{ $events = merge $events (dict . $ev) }}{{ end }}{{ end -}}
 {{- $bn := site.Data.best_nights -}}
@@ -75,13 +76,13 @@
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
 {{- $ev := $n.evening | default slice }}
-<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }} Booked.{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
+<td class="sc-d sc-{{ $n.sky }}{{ if $isBooked }} sc-booked{{ end }}{{ if $isAway }} sc-away{{ end }}{{ if $isPick }} sc-pick{{ end }}" title="{{ index $labels $n.sky }}. {{ $n.note }}.{{ if ne $n.sky "dark" }} Moon {{ $n.moon }}% lit.{{ end }}{{ with $n.events }} {{ delimit . ", " }}.{{ end }}{{ with $ev }} {{ delimit . ", " " and " }} up in the evening.{{ end }}{{ with $pl }} {{ delimit . " and " }} after sunset.{{ end }}{{ if $isBooked }}{{ if in $lodge $date }} Ticketed stargazing night at Mount Lemmon Lodge.{{ else }}{{ with index $venues $date }} Star party with {{ .name }}{{ with .where }} in {{ . }}{{ end }}.{{ else }} Booked.{{ end }}{{ end }}{{ end }}{{ if $isAway }} Not available{{ with index $events $date }}: at the {{ .name }}{{ end }}.{{ end }}{{ if $isPick }} {{ $tag }}.{{ end }}{{ if not $isAway }}{{ with index $events $date }} {{ .name }}.{{ end }}{{ end }}">
 {{- if $open }}{{ $href := printf "mailto:starparties@astrozane.com?subject=%s&body=%s" (replace (urlquery (printf "Star party inquiry: %s" $long)) "+" "%20") (replace (urlquery (printf $mailBody $long)) "+" "%20") }}<a class="sc-a" href="{{ $href | safeURL }}" aria-label="Ask about {{ $long }}"></a>{{ end }}
 <time datetime="{{ $date }}">{{ $d }}</time>
 {{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}</span>{{ end }}
 {{- $sp := index $events $date }}
 {{- if and $isAway $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>
-{{- else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
+{{- else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if and $isBooked (index $venues $date) }}{{ with index $venues $date }}<a class="sc-tag sc-lodge" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPick }}<span class="sc-tag">{{ $tag }}</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
 <span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $ev }}, {{ delimit . ", " " and " }} up in the evening{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>

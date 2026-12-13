@@ -45,6 +45,8 @@ nights:
     dusk: 7:00 pm
     evening:
     - Saturn
+    events:
+    - Ceres at its brightest
     moon: 1
     note: No Moon in the evening
     sky: dark
@@ -469,6 +471,7 @@ nights:
     - Jupiter
     events:
     - Full Moon
+    - Mars closest to Earth
     moon: 100
     note: Moon up all evening
     sky: bright
@@ -836,6 +839,8 @@ nights:
     evening:
     - Mars
     - Jupiter
+    events:
+    - Mars and Jupiter side by side
     moon: 31
     note: No Moon in the evening
     sky: dark
@@ -2006,6 +2011,8 @@ nights:
     waxing: true
   '2027-08-16':
     dusk: 8:35 pm
+    events:
+    - Faint lunar eclipse after 10 pm
     moon: 100
     note: Moon up all evening
     sky: bright
@@ -2226,6 +2233,8 @@ nights:
     waxing: false
   '2027-09-20':
     dusk: 7:45 pm
+    events:
+    - Moon covers Pleiades stars around 9:40 pm
     moon: 74
     note: Dark until 9:05 pm
     sky: late

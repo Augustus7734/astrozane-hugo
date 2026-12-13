@@ -47,7 +47,8 @@ Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lod
 
 ## Highlights of 2027
 
-- **February:** Saturn, Jupiter and Mars are all up in the same evening. Jupiter is at opposition on February 10 and Mars on February 19.
+- **February, Jupiter and Mars at their best:** Jupiter is at opposition on February 10 and Mars on February 19, when each is up all night and at its brightest. Both are in Leo, and from Tucson both climb to about 73 degrees, close to overhead, where the air is steadiest. Saturn is still up in the evening until mid-February, so all three share the sky.
+- **Mars doesn't do this every year:** Mars reaches opposition only about every 26 months. The last was January 2025 and the next is March 2029. This one comes with Mars near the far end of its orbit, so its disk is as small as an opposition gets, about 14 arcseconds, a little over half its size at the closest oppositions. Being so high in the sky makes up for some of that, since the steadier air shows more detail. It's closest to Earth on February 20, about 63 million miles away, and it stays bright in the evening sky through spring.
 - **Winter into early April:** the Orion Nebula is high in the evening sky.
 - **August and September:** the summer Milky Way is overhead after dark. It's monsoon season, so pick a backup date.
 - **October to December:** Saturn is at its best, with opposition on October 17.
@@ -55,7 +56,6 @@ Not hosting your own? I also run ticketed stargazing nights at [Mount Lemmon Lod
 - **Venus:** a morning planet until early May, it returns low in the west after sunset from early November to the end of the year. It's marked with a white dot on the nights it's up after sunset.
 - **The Moon meets the planets:** the calendar marks the evenings when the Moon passes within a few degrees of a bright planet or the Pleiades, a pretty sight by eye and a good night for a first look through the telescope: Jupiter on February 19, March 18, May 12 and June 8, Mars on April 15, the Pleiades on March 13, April 9 and December 11, and Venus on December 30.
 - **Mercury:** it's farthest from the Sun in the evening sky around February 3, May 28 and September 24, low in the west right after sunset. It sets soon after dark, so it's one to catch at the very start of an evening star party. Venus doesn't reach its farthest evening point until 2028.
-- **Mars at its most gibbous:** on June 3 Mars shows its most lopsided phase of the year, about 89% lit, a subtle detail on a small disk for anyone who has seen it round.
 - **Uranus, Neptune and Pluto:** each is marked on the night it's closest to Earth: Pluto on July 29, Neptune on September 28 and Uranus on November 30. Uranus and Neptune show as tiny blue disks, and Pluto is a faint dot that takes a chart and a dark night. Ask ahead if you'd like to try for one.
 - **Mars and Jupiter side by side, March 31:** six weeks after their oppositions, the two planets are about 4 degrees apart in Leo, close enough to share one view in binoculars.
 - **Zodiacal light, March and early April:** from a properly dark site, a faint cone of light rises from the western horizon after dusk in the weeks around the March 8 and April 6 new Moons. It's sunlight scattered by dust in the plane of the solar system, and most people have never seen it.

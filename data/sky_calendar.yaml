@@ -501,7 +501,7 @@ nights:
     - Jupiter
     moon: 87
     note: Moon rises 9:39 pm
-    sky: bright
+    sky: dark
     waxing: false
   '2027-02-24':
     dusk: 7:39 pm
@@ -1623,7 +1623,7 @@ nights:
     - Mars
     moon: 85
     note: Moon rises 10:20 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-06-23':
     dusk: 9:14 pm
@@ -1631,7 +1631,7 @@ nights:
     - Mars
     moon: 78
     note: Moon rises 10:48 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-06-24':
     dusk: 9:14 pm
@@ -1859,19 +1859,19 @@ nights:
     dusk: 9:03 pm
     moon: 83
     note: Moon rises 9:43 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-07-23':
     dusk: 9:02 pm
     moon: 75
     note: Moon rises 10:09 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-07-24':
     dusk: 9:01 pm
     moon: 66
     note: Moon rises 10:37 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-07-25':
     dusk: 9:00 pm
@@ -2064,19 +2064,19 @@ nights:
     dusk: 8:28 pm
     moon: 79
     note: Moon rises 9:09 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-08-22':
     dusk: 8:27 pm
     moon: 70
     note: Moon rises 9:42 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-08-23':
     dusk: 8:25 pm
     moon: 60
     note: Moon rises 10:21 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-08-24':
     dusk: 8:24 pm
@@ -2254,7 +2254,7 @@ nights:
     dusk: 7:46 pm
     moon: 83
     note: Moon rises 8:21 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-09-20':
     dusk: 7:45 pm
@@ -2262,7 +2262,7 @@ nights:
     - Moon covers Pleiades stars around 9:40 pm
     moon: 74
     note: Moon rises 9:05 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-09-21':
     dusk: 7:43 pm
@@ -2504,7 +2504,7 @@ nights:
     - Saturn
     moon: 78
     note: Moon rises 8:50 pm
-    sky: dark
+    sky: moon
     waxing: false
   '2027-10-20':
     dusk: 7:07 pm

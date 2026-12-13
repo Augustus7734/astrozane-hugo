@@ -7,12 +7,14 @@ on every night of a year, for the stargazing calendar page.
 
 Each night is judged over the three hours after astronomical dusk (when a
 star party is actually running):
-  dark      no Moon, a waxing crescent under 15% lit, or a waning Moon under 85%
-            (it rises late enough to leave most of the evening dark)
+  dark      no Moon, a waxing crescent under 15% lit, or a waning Moon that stays
+            below the horizon for the first two hours after full dark
   crescent  waxing crescent 15% to 35% lit: craters early, still dark enough
             for star clusters, nebulae and galaxies
-  moon      waxing Moon 35% to 85% lit: craters and planets, faint objects washed out
-  bright    Moon 85% or more lit, waxing, full or waning, and up in the evening
+  moon      waxing Moon 35% to 85% lit, or a waning Moon of 85% or less that rises
+            within two hours of full dark: craters and planets, faint objects dimmed
+  bright    waxing Moon 85% or more lit, or a waning Moon over 85% up within two
+            hours of full dark
 Bright nights with no Mars, Jupiter or Saturn up get skip: true and are shown
 crossed out as not recommended, since there's nothing worth a star party in the sky.
 It also marks the equinoxes and solstices, and the evenings when the Moon passes
@@ -155,19 +157,22 @@ def main():
             moon_note = "Moon rises " + hhmm(local(obs.next_rising(moon)))
         if not any(samples):
             cls, note = "dark", "No Moon in the evening"
-        elif illum >= 85 if waxing else illum > 85:
-            # From about 85% waxing, through full, to about 85% waning: too bright for faint
-            # objects, and the Moon itself is flat and glaring.
-            cls, note = "bright", moon_note
-        elif not waxing:
-            # A waning Moon under 85% rises late enough to leave most of an evening dark.
+        elif waxing:
+            if illum >= 85:
+                cls = "bright"   # too bright for faint objects, and the Moon itself is flat
+            elif illum < 15:
+                cls = "dark"
+            elif illum < 35:
+                cls = "crescent"
+            else:
+                cls = "moon"
+            note = moon_note if cls != "dark" else "Thin crescent Moon, " + moon_note[0].lower() + moon_note[1:]
+        elif not any(samples[:9]):
+            # A waning Moon that stays down for the first two hours after full dark
+            # leaves a whole star party dark, whatever its phase.
             cls, note = "dark", moon_note
-        elif illum < 15:
-            cls, note = "dark", "Thin crescent Moon, " + moon_note[0].lower() + moon_note[1:]
-        elif illum < 35:
-            cls, note = "crescent", moon_note
         else:
-            cls, note = "moon", moon_note
+            cls, note = ("bright" if illum > 85 else "moon"), moon_note
         nights[day.isoformat()] = {
             "sky": cls,
             "moon": illum,

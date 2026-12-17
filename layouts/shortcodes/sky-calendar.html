@@ -80,7 +80,7 @@
 {{- $askable := or $open $isSkip }}
 {{- $tag := "" }}
 {{- with index $special $date }}{{ $tag = . }}{{ else }}{{ if in $weekend $date }}{{ $tag = "Best weekend" }}{{ else if in $thu $date }}{{ $tag = "Top pick" }}{{ end }}{{ end }}
-{{- $isPick := and $open (not $isPending) (ne $tag "") }}
+{{- $isPick := and $open (ne $tag "") }}
 {{- $long := (time $date).Format "Monday, January 2, 2006" }}
 {{- $pl := $n.planets | default slice }}
 {{- $ev := $n.evening | default slice }}
@@ -90,7 +90,7 @@
 {{- if or $pl $ev }}<span class="sc-pl" aria-hidden="true">{{ if in $ev "Mars" }}<i class="sc-dot sc-dot-r"></i>{{ end }}{{ if in $ev "Jupiter" }}<i class="sc-dot sc-dot-j"></i>{{ end }}{{ if in $ev "Saturn" }}<i class="sc-dot sc-dot-s"></i>{{ end }}{{ if in $pl "Venus" }}<i class="sc-dot sc-dot-v"></i>{{ end }}</span>{{ end }}
 {{- $sp := index $events $date }}
 {{- if and $isAway $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>
-{{- else if $isSkip }}<span class="sc-sr">Not recommended: bright Moon and no planets up</span>{{ else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if and $isBooked (index $venues $date) }}{{ with index $venues $date }}<a class="sc-tag sc-lodge" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPending }}<span class="sc-tag">Pending</span>{{ else if $isPick }}{{ with index $specialLinks $date }}<a class="sc-tag sc-evlink" href="{{ . }}">{{ $tag }}</a>{{ else }}<span class="sc-tag">{{ $tag }}</span>{{ end }}{{ end }}
+{{- else if $isSkip }}<span class="sc-sr">Not recommended: bright Moon and no planets up</span>{{ else if $isAway }}<span class="sc-sr">Not available</span>{{ else if and $isBooked (in $lodge $date) }}<a class="sc-tag sc-lodge" href="{{ $lodgeURL }}" target="_blank" rel="noopener">Mt. Lemmon Lodge</a>{{ else if and $isBooked (index $venues $date) }}{{ with index $venues $date }}<a class="sc-tag sc-lodge" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}{{ else if $isBooked }}<span class="sc-tag">Booked</span>{{ else if $sp }}<a class="sc-tag sc-evlink" href="{{ $sp.url }}" target="_blank" rel="noopener">{{ $sp.name }}</a>{{ else if $isPick }}{{ with index $specialLinks $date }}<a class="sc-tag sc-evlink" href="{{ . }}">{{ $tag }}</a>{{ else }}<span class="sc-tag">{{ $tag }}</span>{{ end }}{{ if $isPending }}<span class="sc-tag sc-ptag">Pending</span>{{ end }}{{ else if $isPending }}<span class="sc-tag">Pending</span>{{ end }}
 {{- with $n.events }}<span class="sc-ev">{{ delimit . ", " }}</span>{{ end }}
 <span class="sc-sr">{{ index $labels $n.sky }}, {{ lower $n.note }}{{ if ne $n.sky "dark" }}, Moon {{ $n.moon }}% lit{{ end }}{{ with $ev }}, {{ delimit . ", " " and " }} up in the evening{{ end }}{{ with $pl }}, {{ delimit . " and " }} after sunset{{ end }}</span>
 </td>
@@ -147,6 +147,7 @@
 .sc-booked time{text-decoration:line-through;opacity:.6}
 .sc .sc-cal td.sc-pending,.sc-pending-sw{box-shadow:inset 0 0 0 2px rgba(128,128,128,.75);background-image:repeating-linear-gradient(135deg,rgba(128,128,128,.18) 0 5px,transparent 5px 10px)}
 .sc-pending .sc-tag{opacity:.8}
+.sc .sc-pick .sc-ptag{color:inherit;opacity:.8}
 .sc .sc-cal td.sc-away,.sc-away-sw{background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),linear-gradient(to top left,transparent calc(50% - 1px),rgba(128,128,128,.75) 50%,transparent calc(50% + 1px)),rgba(128,128,128,.14)!important}
 .sc-away time{text-decoration:line-through;opacity:.55}
 .sc-away .sc-ev,.sc-away .sc-pl{opacity:.45}

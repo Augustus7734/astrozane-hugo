@@ -4,6 +4,8 @@
 #   away:  nights I'm unavailable (trips, star parties), shown crossed out
 # Add a date when a booking is confirmed; remove it if one cancels.
 #   lodge: booked nights that are Mount Lemmon Lodge stargazing nights; they link to the Lodge's events calendar
+#   pending: nights tentatively held while someone decides; shown as "Pending" and still open to ask about.
+#            Move a date to dates when it's confirmed, or delete it if it falls through, then re-run tools/best_nights.py.
 dates:
   - "2027-01-01"
   - "2027-01-05"
@@ -18,6 +20,7 @@ dates:
   - "2027-03-13"
   - "2027-04-10"
 lodge: ["2027-01-16", "2027-02-27", "2027-03-13", "2027-04-10"]
+pending: ["2027-02-16", "2027-03-11", "2027-04-23", "2027-04-24"]
 # Booked nights at a named venue that is happy to be listed; the label links to the venue
 venues:
   - name: "Aridus Wine Co."

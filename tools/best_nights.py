@@ -16,7 +16,7 @@ Rules, for January to May and August to December (June and July are by request):
                  (the Moon plus a dark sky), then the most planets, then the darkest,
                  plus any extra_thursdays added by hand
 A Friday whose Saturday is away or a holiday counts as a weekend on its own.
-Never picked: bright Moon nights, nights I'm away or already booked, Thanksgiving,
+Never picked: bright Moon nights, nights I'm away, already booked or pending, Thanksgiving,
 December 24, 25 and 31, and January 1. A weekend stays in if either night is still open.
 Re-run after adding a booking.
 """
@@ -27,7 +27,7 @@ nights = yaml.safe_load((root / "data/sky_calendar.yaml").read_text())["nights"]
 booked = yaml.safe_load((root / "data/booked_dates.yaml").read_text())
 current = yaml.safe_load((root / "data/best_nights.yaml").read_text()) or {}
 away = set(booked.get("away") or [])
-taken = set(booked.get("dates") or []) | set(booked.get("lodge") or [])
+taken = set(booked.get("dates") or []) | set(booked.get("lodge") or []) | set(booked.get("pending") or [])
 for v in booked.get("venues") or []:
     taken |= set(v.get("dates") or [])
 year = int(min(nights)[:4])

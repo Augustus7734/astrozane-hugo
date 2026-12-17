@@ -5,7 +5,7 @@
   The page is noindexed; the embed code on /astronomy/starparties/sky-widget/ adds a plain link back.
 */ -}}
 {{- $bn := site.Data.best_nights -}}
-{{- $taken := union (site.Data.booked_dates.dates | default slice) (site.Data.booked_dates.away | default slice) -}}
+{{- $taken := union (union (site.Data.booked_dates.dates | default slice) (site.Data.booked_dates.away | default slice)) (site.Data.booked_dates.pending | default slice) -}}
 {{- $picks := dict -}}
 {{- range union ($bn.weekends.dark | default slice) ($bn.weekends.moon | default slice) -}}
   {{- $sat := (time .).AddDate 0 0 1 | time.Format "2006-01-02" -}}

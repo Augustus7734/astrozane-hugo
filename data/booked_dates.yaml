@@ -21,7 +21,7 @@ dates:
   - "2027-04-10"
   - "2027-04-23"
 lodge: ["2027-01-16", "2027-02-27", "2027-03-13", "2027-04-10"]
-pending: ["2027-02-11", "2027-03-11"]
+pending: ["2027-02-11", "2027-03-11", "2027-03-25", "2027-04-08"]
 # Booked nights at a named venue that is happy to be listed; the label links to the venue
 venues:
   - name: "Aridus Wine Co."

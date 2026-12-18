@@ -4,6 +4,7 @@
   Usage: {{< best-nights-table >}}
 */ -}}
 {{- $bn := site.Data.best_nights -}}
+{{- $booked := site.Data.booked_dates.dates | default slice -}}
 {{- $rows := slice (dict "label" "January to May" "from" 1 "to" 5) (dict "label" "August to December" "from" 8 "to" 12) -}}
 {{- define "partials/bn-list.html" -}}
   {{- $byMonth := dict -}}{{- $order := slice -}}
@@ -22,7 +23,7 @@
 {{- range $rows }}
 {{- $r := . }}
 {{- $pick := slice }}{{ $moon := slice }}{{ $thu := slice }}{{ $spec := slice }}
-{{- range $bn.weekends.dark }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $pick = $pick | append . }}{{ end }}{{ end }}
+{{- range $bn.weekends.dark }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $d := . }}{{ if in $booked . }}{{ $d = (time .).AddDate 0 0 1 | time.Format "2006-01-02" }}{{ end }}{{ $pick = $pick | append $d }}{{ end }}{{ end }}
 {{- range $bn.weekends.moon }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $moon = $moon | append . }}{{ end }}{{ end }}
 {{- range $bn.thursdays }}{{ $m := (time .).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $thu = $thu | append . }}{{ end }}{{ end }}
 {{- range $d, $name := $bn.special }}{{ $m := (time $d).Month | int }}{{ if and (ge $m $r.from) (le $m $r.to) }}{{ $spec = $spec | append (printf "%s (%s)" (replace $name "­" "") ((time $d).Format "January 2")) }}{{ end }}{{ end }}
